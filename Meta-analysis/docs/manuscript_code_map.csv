@@ -1,0 +1,13 @@
+Manuscript_or_SI,Code,Role
+Text S2.3-S2.4,R/01_effect_size_variance.R,Effect-size and variance arithmetic
+Text S2.5,R/02_distribution_screen.R,Historical distribution screen
+Text S2.6,R/00_setup.R;R/12_empirical_cv.R,Frozen track construction and CV method
+Text S3.1 and Table S9,R/03_model_selection.R;R/04_meta_analysis.R,Random structure and heterogeneity
+Text S3.2 and Table S11,R/05_moderators.R;R/05b_joint_contrasts.R,Moderators and matched medium contrasts
+Soil subgroup analyses and Tables S5-S7,R/06_soil_subgroups.R;R/06b_sparse_B_intervals.R,Track-labelled soil-by-metal categories and intervals
+Text S3.3 and Figure S3,R/07_publication_bias.R,Source-level Egger and funnel data
+Text S3.3 supplementary independence diagnostics,R/11_observation_independence.R,Separate observation-level diagnostics
+Text S3.4,R/08_influence_diagnostics.R;R/09_sensitivity.R,Influence and restriction sensitivity
+Figure S4 and Table S13,R/10_leave_one_source_out.R,Whole-original-ID deletion
+Figure S5 and Table S13,R/09_sensitivity.R,Sensitivity summaries
+Pooled-effect and medium plots,R/13_figures.R,Base-R plot generation

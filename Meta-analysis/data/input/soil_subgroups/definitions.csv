@@ -1,0 +1,1081 @@
+Group_ID,Track,Scope,Variable,Variable_order,Series,Unit,Interval,Lower,Upper,Interval_order,Allow_model,Scope_note,Metal,Abbreviation,Kind,Frozen_input_field
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,AcCop,,,1,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,AgCoP,,,2,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,Cal,,,3,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,CoP,,,4,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,HyCop,,,5,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,Hyd,,,6,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,IE,,,7,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,Mechanical processing,,,8,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,NCI,,,9,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,SN,,,10,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.SM.Category,A,Soil,Synthesis_Method,1,Soil,Category,SaCop,,,11,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,AcCop,,,1,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,AgCoP,,,2,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,Cal,,,3,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,CoP,,,4,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,HyCop,,,5,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,Hyd,,,6,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,IE,,,7,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,Mechanical processing,,,8,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,NCI,,,9,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,SN,,,10,1,,As,SM,Category,Synthesis_Method_std
+B.As.Soil.SM.Category,B,Soil,Synthesis_Method,2,Soil,Category,SaCop,,,11,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,AcCop,,,1,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,AgCoP,,,2,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,Cal,,,3,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,CoP,,,4,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,HyCop,,,5,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,Hyd,,,6,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,IE,,,7,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,Mechanical processing,,,8,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,NCI,,,9,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,SN,,,10,1,,As,SM,Category,Synthesis_Method_std
+C.As.Soil.SM.Category,C,Soil,Synthesis_Method,3,Soil,Category,SaCop,,,11,1,,As,SM,Category,Synthesis_Method_std
+A.As.Soil.INT.Category,A,Soil,Intercalated_Ions,4,Soil,Category,Acetate,,,1,1,,As,INT,Category,Intercalated_Ions_std
+A.As.Soil.INT.Category,A,Soil,Intercalated_Ions,4,Soil,Category,CK,,,2,1,,As,INT,Category,Intercalated_Ions_std
+A.As.Soil.INT.Category,A,Soil,Intercalated_Ions,4,Soil,Category,H2PO4⁻,,,3,1,,As,INT,Category,Intercalated_Ions_std
+A.As.Soil.INT.Category,A,Soil,Intercalated_Ions,4,Soil,Category,Polyborate,,,4,1,,As,INT,Category,Intercalated_Ions_std
+B.As.Soil.INT.Category,B,Soil,Intercalated_Ions,5,Soil,Category,Acetate,,,1,1,,As,INT,Category,Intercalated_Ions_std
+B.As.Soil.INT.Category,B,Soil,Intercalated_Ions,5,Soil,Category,CK,,,2,1,,As,INT,Category,Intercalated_Ions_std
+B.As.Soil.INT.Category,B,Soil,Intercalated_Ions,5,Soil,Category,H2PO4⁻,,,3,1,,As,INT,Category,Intercalated_Ions_std
+B.As.Soil.INT.Category,B,Soil,Intercalated_Ions,5,Soil,Category,Polyborate,,,4,1,,As,INT,Category,Intercalated_Ions_std
+C.As.Soil.INT.Category,C,Soil,Intercalated_Ions,6,Soil,Category,Acetate,,,1,1,,As,INT,Category,Intercalated_Ions_std
+C.As.Soil.INT.Category,C,Soil,Intercalated_Ions,6,Soil,Category,CK,,,2,1,,As,INT,Category,Intercalated_Ions_std
+C.As.Soil.INT.Category,C,Soil,Intercalated_Ions,6,Soil,Category,H2PO4⁻,,,3,1,,As,INT,Category,Intercalated_Ions_std
+C.As.Soil.INT.Category,C,Soil,Intercalated_Ions,6,Soil,Category,Polyborate,,,4,1,,As,INT,Category,Intercalated_Ions_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,Biochar,,,1,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,CK,,,2,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,FA,,,3,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,Graphite/siliceous particles,,,4,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,Magnetic Biochar,,,5,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,Oyster shell,,,6,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,WM,,,7,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.CMT.Category,A,Soil,Composite_Material_Type,7,Soil,Category,WT,,,8,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,Biochar,,,1,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,CK,,,2,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,FA,,,3,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,Graphite/siliceous particles,,,4,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,Magnetic Biochar,,,5,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,Oyster shell,,,6,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,WM,,,7,1,,As,CMT,Category,Composite_Material_Type_std
+B.As.Soil.CMT.Category,B,Soil,Composite_Material_Type,8,Soil,Category,WT,,,8,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,Biochar,,,1,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,CK,,,2,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,FA,,,3,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,Graphite/siliceous particles,,,4,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,Magnetic Biochar,,,5,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,Oyster shell,,,6,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,WM,,,7,1,,As,CMT,Category,Composite_Material_Type_std
+C.As.Soil.CMT.Category,C,Soil,Composite_Material_Type,9,Soil,Category,WT,,,8,1,,As,CMT,Category,Composite_Material_Type_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Ca2+,,,1,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Ca2+、Mg2+,,,2,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Mg2+,,,3,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Mn2+、Mg2+,,,4,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Mn2+、Ni2+,,,5,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.DC.Category,A,Soil,Divalent_Cation,10,Soil,Category,Zn2+,,,6,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Ca2+,,,1,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Ca2+、Mg2+,,,2,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Mg2+,,,3,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Mn2+、Mg2+,,,4,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Mn2+、Ni2+,,,5,1,,As,DC,Category,Divalent_Cation_std
+B.As.Soil.DC.Category,B,Soil,Divalent_Cation,11,Soil,Category,Zn2+,,,6,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Ca2+,,,1,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Ca2+、Mg2+,,,2,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Mg2+,,,3,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Mn2+、Mg2+,,,4,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Mn2+、Ni2+,,,5,1,,As,DC,Category,Divalent_Cation_std
+C.As.Soil.DC.Category,C,Soil,Divalent_Cation,12,Soil,Category,Zn2+,,,6,1,,As,DC,Category,Divalent_Cation_std
+A.As.Soil.TC.Category,A,Soil,Trivalent_Cation,13,Soil,Category,Al3+,,,1,1,,As,TC,Category,Trivalent_Cation_std
+A.As.Soil.TC.Category,A,Soil,Trivalent_Cation,13,Soil,Category,Cr3+,,,2,1,,As,TC,Category,Trivalent_Cation_std
+A.As.Soil.TC.Category,A,Soil,Trivalent_Cation,13,Soil,Category,Fe3+,,,3,1,,As,TC,Category,Trivalent_Cation_std
+A.As.Soil.TC.Category,A,Soil,Trivalent_Cation,13,Soil,Category,Fe3+、Al3+,,,4,1,,As,TC,Category,Trivalent_Cation_std
+B.As.Soil.TC.Category,B,Soil,Trivalent_Cation,14,Soil,Category,Al3+,,,1,1,,As,TC,Category,Trivalent_Cation_std
+B.As.Soil.TC.Category,B,Soil,Trivalent_Cation,14,Soil,Category,Cr3+,,,2,1,,As,TC,Category,Trivalent_Cation_std
+B.As.Soil.TC.Category,B,Soil,Trivalent_Cation,14,Soil,Category,Fe3+,,,3,1,,As,TC,Category,Trivalent_Cation_std
+B.As.Soil.TC.Category,B,Soil,Trivalent_Cation,14,Soil,Category,Fe3+、Al3+,,,4,1,,As,TC,Category,Trivalent_Cation_std
+C.As.Soil.TC.Category,C,Soil,Trivalent_Cation,15,Soil,Category,Al3+,,,1,1,,As,TC,Category,Trivalent_Cation_std
+C.As.Soil.TC.Category,C,Soil,Trivalent_Cation,15,Soil,Category,Cr3+,,,2,1,,As,TC,Category,Trivalent_Cation_std
+C.As.Soil.TC.Category,C,Soil,Trivalent_Cation,15,Soil,Category,Fe3+,,,3,1,,As,TC,Category,Trivalent_Cation_std
+C.As.Soil.TC.Category,C,Soil,Trivalent_Cation,15,Soil,Category,Fe3+、Al3+,,,4,1,,As,TC,Category,Trivalent_Cation_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,Acetate,,,1,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,B4O5(OH)4^2-,,,2,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,CO32-,,,3,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,Cl-,,,4,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,H2PO4⁻,,,5,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,NO3-,,,6,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,OH-,,,7,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,16,Soil,Category,SO42-,,,8,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,Acetate,,,1,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,B4O5(OH)4^2-,,,2,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,CO32-,,,3,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,Cl-,,,4,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,H2PO4⁻,,,5,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,NO3-,,,6,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,OH-,,,7,1,,As,IAT,Category,Interlayer_Anion_Type_std
+B.As.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,17,Soil,Category,SO42-,,,8,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,Acetate,,,1,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,B4O5(OH)4^2-,,,2,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,CO32-,,,3,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,Cl-,,,4,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,H2PO4⁻,,,5,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,NO3-,,,6,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,OH-,,,7,1,,As,IAT,Category,Interlayer_Anion_Type_std
+C.As.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,18,Soil,Category,SO42-,,,8,1,,As,IAT,Category,Interlayer_Anion_Type_std
+A.As.Soil.TEMP.Category,A,Soil,Experimental_Temperature,19,Soil,Category,25 °C,,,1,1,,As,TEMP,Category,Temperature_level
+A.As.Soil.TEMP.Category,A,Soil,Experimental_Temperature,19,Soil,Category,30 °C,,,2,1,,As,TEMP,Category,Temperature_level
+B.As.Soil.TEMP.Category,B,Soil,Experimental_Temperature,20,Soil,Category,25 °C,,,1,1,,As,TEMP,Category,Temperature_level
+B.As.Soil.TEMP.Category,B,Soil,Experimental_Temperature,20,Soil,Category,30 °C,,,2,1,,As,TEMP,Category,Temperature_level
+C.As.Soil.TEMP.Category,C,Soil,Experimental_Temperature,21,Soil,Category,25 °C,,,1,1,,As,TEMP,Category,Temperature_level
+C.As.Soil.TEMP.Category,C,Soil,Experimental_Temperature,21,Soil,Category,30 °C,,,2,1,,As,TEMP,Category,Temperature_level
+A.As.Soil.CI.Category,A,Soil,Competing_Ions,22,Soil,Category,Multiple named ions,,,1,1,,As,CI,Category,Competition_group_model
+A.As.Soil.CI.Category,A,Soil,Competing_Ions,22,Soil,Category,Native background,,,2,1,,As,CI,Category,Competition_group_model
+A.As.Soil.CI.Category,A,Soil,Competing_Ions,22,Soil,Category,Single named ion,,,3,1,,As,CI,Category,Competition_group_model
+B.As.Soil.CI.Category,B,Soil,Competing_Ions,23,Soil,Category,Multiple named ions,,,1,1,,As,CI,Category,Competition_group_model
+B.As.Soil.CI.Category,B,Soil,Competing_Ions,23,Soil,Category,Native background,,,2,1,,As,CI,Category,Competition_group_model
+B.As.Soil.CI.Category,B,Soil,Competing_Ions,23,Soil,Category,Single named ion,,,3,1,,As,CI,Category,Competition_group_model
+C.As.Soil.CI.Category,C,Soil,Competing_Ions,24,Soil,Category,Multiple named ions,,,1,1,,As,CI,Category,Competition_group_model
+C.As.Soil.CI.Category,C,Soil,Competing_Ions,24,Soil,Category,Native background,,,2,1,,As,CI,Category,Competition_group_model
+C.As.Soil.CI.Category,C,Soil,Competing_Ions,24,Soil,Category,Single named ion,,,3,1,,As,CI,Category,Competition_group_model
+A.As.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,25,Soil,m²/g,<10,,10,1,1,,As,SSA,Interval,Specific_Surface_Area
+A.As.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,25,Soil,m²/g,10–<50,10,50,2,1,,As,SSA,Interval,Specific_Surface_Area
+A.As.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,25,Soil,m²/g,50–<100,50,100,3,1,,As,SSA,Interval,Specific_Surface_Area
+A.As.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,25,Soil,m²/g,≥100,100,,4,1,,As,SSA,Interval,Specific_Surface_Area
+A.As.Soil.PV.Interval,A,Soil,Pore_Volume,26,Soil,cm³/g,<0.05,,0.05,1,1,,As,PV,Interval,Pore_Volume
+A.As.Soil.PV.Interval,A,Soil,Pore_Volume,26,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,As,PV,Interval,Pore_Volume
+A.As.Soil.PV.Interval,A,Soil,Pore_Volume,26,Soil,cm³/g,≥0.2,0.2,,3,1,,As,PV,Interval,Pore_Volume
+A.As.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,27,Soil,nm,<5,,5,1,1,,As,APD,Interval,Average_Pore_Diameter
+A.As.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,27,Soil,nm,5–<10,5,10,2,1,,As,APD,Interval,Average_Pore_Diameter
+A.As.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,27,Soil,nm,≥10,10,,3,1,,As,APD,Interval,Average_Pore_Diameter
+A.As.Soil.IS.Interval,A,Soil,Interlayer_Spacing,28,Soil,nm,<0.78,,0.78,1,1,,As,IS,Interval,Interlayer_Spacing
+A.As.Soil.IS.Interval,A,Soil,Interlayer_Spacing,28,Soil,nm,≥0.78,0.78,,2,1,,As,IS,Interval,Interlayer_Spacing
+A.As.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,29,Soil,mol M(II)/mol M(III),<2,,2,1,1,,As,DTR,Interval,Divalent_Trivalent
+A.As.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,29,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,As,DTR,Interval,Divalent_Trivalent
+A.As.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,29,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,As,DTR,Interval,Divalent_Trivalent
+A.As.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,29,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,As,DTR,Interval,Divalent_Trivalent
+A.As.Soil.IPH.Interval,A,Soil,Initial_pH,30,Soil,pH,<5.5,,5.5,1,1,,As,IPH,Interval,Initial_pH
+A.As.Soil.IPH.Interval,A,Soil,Initial_pH,30,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,As,IPH,Interval,Initial_pH
+A.As.Soil.IPH.Interval,A,Soil,Initial_pH,30,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,As,IPH,Interval,Initial_pH
+A.As.Soil.IPH.Interval,A,Soil,Initial_pH,30,Soil,pH,≥7.5,7.5,,4,1,,As,IPH,Interval,Initial_pH
+A.As.Soil.RT.Interval,A,Soil,Reaction_Time,31,Soil,d,<1,,1,1,1,,As,RT,Interval,Time_d
+A.As.Soil.RT.Interval,A,Soil,Reaction_Time,31,Soil,d,1–<7,1,7,2,1,,As,RT,Interval,Time_d
+A.As.Soil.RT.Interval,A,Soil,Reaction_Time,31,Soil,d,7–<30,7,30,3,1,,As,RT,Interval,Time_d
+A.As.Soil.RT.Interval,A,Soil,Reaction_Time,31,Soil,d,30–<90,30,90,4,1,,As,RT,Interval,Time_d
+A.As.Soil.RT.Interval,A,Soil,Reaction_Time,31,Soil,d,≥90,90,,5,1,,As,RT,Interval,Time_d
+A.As.Soil.SMO.Interval,A,Soil,Soil_Moisture,32,Soil,%WHC,<60,,60,1,1,,As,SMO,Interval,Moisture_WHCPct
+A.As.Soil.SMO.Interval,A,Soil,Soil_Moisture,32,Soil,%WHC,60–<70,60,70,2,1,,As,SMO,Interval,Moisture_WHCPct
+A.As.Soil.SMO.Interval,A,Soil,Soil_Moisture,32,Soil,%WHC,≥70,70,,3,1,,As,SMO,Interval,Moisture_WHCPct
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,15,15.0,15.0,1,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,20,20.0,20.0,2,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,23,23.0,23.0,3,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,25,25.0,25.0,4,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,28,28.0,28.0,5,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,30,30.0,30.0,6,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,33,Soil,°C,35,35.0,35.0,7,1,,As,TEMP,Interval,Experimental_Temperature
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,<0.5,,0.5,1,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,1–<2,1,2,3,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,2–<3,2,3,4,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,3–<5,3,5,5,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.MC.Interval,A,Soil,Material_Concentration,34,Soil,g/100 g soil,≥5,5,,6,1,,As,MC,Interval,Dose_numeric
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,35,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,36,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,37,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,38,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+A.As.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,39,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,40,Soil,m²/g,<10,,10,1,1,,As,SSA,Interval,Specific_Surface_Area
+B.As.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,40,Soil,m²/g,10–<50,10,50,2,1,,As,SSA,Interval,Specific_Surface_Area
+B.As.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,40,Soil,m²/g,50–<100,50,100,3,1,,As,SSA,Interval,Specific_Surface_Area
+B.As.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,40,Soil,m²/g,≥100,100,,4,1,,As,SSA,Interval,Specific_Surface_Area
+B.As.Soil.PV.Interval,B,Soil,Pore_Volume,41,Soil,cm³/g,<0.05,,0.05,1,1,,As,PV,Interval,Pore_Volume
+B.As.Soil.PV.Interval,B,Soil,Pore_Volume,41,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,As,PV,Interval,Pore_Volume
+B.As.Soil.PV.Interval,B,Soil,Pore_Volume,41,Soil,cm³/g,≥0.2,0.2,,3,1,,As,PV,Interval,Pore_Volume
+B.As.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,42,Soil,nm,<5,,5,1,1,,As,APD,Interval,Average_Pore_Diameter
+B.As.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,42,Soil,nm,5–<10,5,10,2,1,,As,APD,Interval,Average_Pore_Diameter
+B.As.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,42,Soil,nm,≥10,10,,3,1,,As,APD,Interval,Average_Pore_Diameter
+B.As.Soil.IS.Interval,B,Soil,Interlayer_Spacing,43,Soil,nm,<0.78,,0.78,1,1,,As,IS,Interval,Interlayer_Spacing
+B.As.Soil.IS.Interval,B,Soil,Interlayer_Spacing,43,Soil,nm,≥0.78,0.78,,2,1,,As,IS,Interval,Interlayer_Spacing
+B.As.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,44,Soil,mol M(II)/mol M(III),<2,,2,1,1,,As,DTR,Interval,Divalent_Trivalent
+B.As.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,44,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,As,DTR,Interval,Divalent_Trivalent
+B.As.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,44,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,As,DTR,Interval,Divalent_Trivalent
+B.As.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,44,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,As,DTR,Interval,Divalent_Trivalent
+B.As.Soil.IPH.Interval,B,Soil,Initial_pH,45,Soil,pH,<5.5,,5.5,1,1,,As,IPH,Interval,Initial_pH
+B.As.Soil.IPH.Interval,B,Soil,Initial_pH,45,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,As,IPH,Interval,Initial_pH
+B.As.Soil.IPH.Interval,B,Soil,Initial_pH,45,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,As,IPH,Interval,Initial_pH
+B.As.Soil.IPH.Interval,B,Soil,Initial_pH,45,Soil,pH,≥7.5,7.5,,4,1,,As,IPH,Interval,Initial_pH
+B.As.Soil.RT.Interval,B,Soil,Reaction_Time,46,Soil,d,<1,,1,1,1,,As,RT,Interval,Time_d
+B.As.Soil.RT.Interval,B,Soil,Reaction_Time,46,Soil,d,1–<7,1,7,2,1,,As,RT,Interval,Time_d
+B.As.Soil.RT.Interval,B,Soil,Reaction_Time,46,Soil,d,7–<30,7,30,3,1,,As,RT,Interval,Time_d
+B.As.Soil.RT.Interval,B,Soil,Reaction_Time,46,Soil,d,30–<90,30,90,4,1,,As,RT,Interval,Time_d
+B.As.Soil.RT.Interval,B,Soil,Reaction_Time,46,Soil,d,≥90,90,,5,1,,As,RT,Interval,Time_d
+B.As.Soil.SMO.Interval,B,Soil,Soil_Moisture,47,Soil,%WHC,<60,,60,1,1,,As,SMO,Interval,Moisture_WHCPct
+B.As.Soil.SMO.Interval,B,Soil,Soil_Moisture,47,Soil,%WHC,60–<70,60,70,2,1,,As,SMO,Interval,Moisture_WHCPct
+B.As.Soil.SMO.Interval,B,Soil,Soil_Moisture,47,Soil,%WHC,≥70,70,,3,1,,As,SMO,Interval,Moisture_WHCPct
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,15,15.0,15.0,1,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,20,20.0,20.0,2,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,23,23.0,23.0,3,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,25,25.0,25.0,4,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,28,28.0,28.0,5,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,30,30.0,30.0,6,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,48,Soil,°C,35,35.0,35.0,7,1,,As,TEMP,Interval,Experimental_Temperature
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,<0.5,,0.5,1,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,1–<2,1,2,3,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,2–<3,2,3,4,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,3–<5,3,5,5,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.MC.Interval,B,Soil,Material_Concentration,49,Soil,g/100 g soil,≥5,5,,6,1,,As,MC,Interval,Dose_numeric
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,50,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,51,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,52,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,53,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+B.As.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,54,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,55,Soil,m²/g,<10,,10,1,1,,As,SSA,Interval,Specific_Surface_Area
+C.As.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,55,Soil,m²/g,10–<50,10,50,2,1,,As,SSA,Interval,Specific_Surface_Area
+C.As.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,55,Soil,m²/g,50–<100,50,100,3,1,,As,SSA,Interval,Specific_Surface_Area
+C.As.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,55,Soil,m²/g,≥100,100,,4,1,,As,SSA,Interval,Specific_Surface_Area
+C.As.Soil.PV.Interval,C,Soil,Pore_Volume,56,Soil,cm³/g,<0.05,,0.05,1,1,,As,PV,Interval,Pore_Volume
+C.As.Soil.PV.Interval,C,Soil,Pore_Volume,56,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,As,PV,Interval,Pore_Volume
+C.As.Soil.PV.Interval,C,Soil,Pore_Volume,56,Soil,cm³/g,≥0.2,0.2,,3,1,,As,PV,Interval,Pore_Volume
+C.As.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,57,Soil,nm,<5,,5,1,1,,As,APD,Interval,Average_Pore_Diameter
+C.As.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,57,Soil,nm,5–<10,5,10,2,1,,As,APD,Interval,Average_Pore_Diameter
+C.As.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,57,Soil,nm,≥10,10,,3,1,,As,APD,Interval,Average_Pore_Diameter
+C.As.Soil.IS.Interval,C,Soil,Interlayer_Spacing,58,Soil,nm,<0.78,,0.78,1,1,,As,IS,Interval,Interlayer_Spacing
+C.As.Soil.IS.Interval,C,Soil,Interlayer_Spacing,58,Soil,nm,≥0.78,0.78,,2,1,,As,IS,Interval,Interlayer_Spacing
+C.As.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,59,Soil,mol M(II)/mol M(III),<2,,2,1,1,,As,DTR,Interval,Divalent_Trivalent
+C.As.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,59,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,As,DTR,Interval,Divalent_Trivalent
+C.As.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,59,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,As,DTR,Interval,Divalent_Trivalent
+C.As.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,59,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,As,DTR,Interval,Divalent_Trivalent
+C.As.Soil.IPH.Interval,C,Soil,Initial_pH,60,Soil,pH,<5.5,,5.5,1,1,,As,IPH,Interval,Initial_pH
+C.As.Soil.IPH.Interval,C,Soil,Initial_pH,60,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,As,IPH,Interval,Initial_pH
+C.As.Soil.IPH.Interval,C,Soil,Initial_pH,60,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,As,IPH,Interval,Initial_pH
+C.As.Soil.IPH.Interval,C,Soil,Initial_pH,60,Soil,pH,≥7.5,7.5,,4,1,,As,IPH,Interval,Initial_pH
+C.As.Soil.RT.Interval,C,Soil,Reaction_Time,61,Soil,d,<1,,1,1,1,,As,RT,Interval,Time_d
+C.As.Soil.RT.Interval,C,Soil,Reaction_Time,61,Soil,d,1–<7,1,7,2,1,,As,RT,Interval,Time_d
+C.As.Soil.RT.Interval,C,Soil,Reaction_Time,61,Soil,d,7–<30,7,30,3,1,,As,RT,Interval,Time_d
+C.As.Soil.RT.Interval,C,Soil,Reaction_Time,61,Soil,d,30–<90,30,90,4,1,,As,RT,Interval,Time_d
+C.As.Soil.RT.Interval,C,Soil,Reaction_Time,61,Soil,d,≥90,90,,5,1,,As,RT,Interval,Time_d
+C.As.Soil.SMO.Interval,C,Soil,Soil_Moisture,62,Soil,%WHC,<60,,60,1,1,,As,SMO,Interval,Moisture_WHCPct
+C.As.Soil.SMO.Interval,C,Soil,Soil_Moisture,62,Soil,%WHC,60–<70,60,70,2,1,,As,SMO,Interval,Moisture_WHCPct
+C.As.Soil.SMO.Interval,C,Soil,Soil_Moisture,62,Soil,%WHC,≥70,70,,3,1,,As,SMO,Interval,Moisture_WHCPct
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,15,15.0,15.0,1,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,20,20.0,20.0,2,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,23,23.0,23.0,3,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,25,25.0,25.0,4,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,28,28.0,28.0,5,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,30,30.0,30.0,6,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,63,Soil,°C,35,35.0,35.0,7,1,,As,TEMP,Interval,Experimental_Temperature
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,<0.5,,0.5,1,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,1–<2,1,2,3,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,2–<3,2,3,4,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,3–<5,3,5,5,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.MC.Interval,C,Soil,Material_Concentration,64,Soil,g/100 g soil,≥5,5,,6,1,,As,MC,Interval,Dose_numeric
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,65,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,66,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,67,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,68,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,As,C0,Interval,C0_mass_soil
+C.As.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,69,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,As,C0,Interval,C0_mass_soil
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,AcCop,,,1,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,AgCoP,,,2,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,Cal,,,3,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,CoP,,,4,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,FIE,,,5,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,HyCop,,,6,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,Hyd,,,7,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,IE,,,8,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,Mechanical processing,,,9,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,NCI,,,10,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,SN,,,11,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.SM.Category,A,Soil,Synthesis_Method,70,Soil,Category,SaCop,,,12,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,AcCop,,,1,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,AgCoP,,,2,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,Cal,,,3,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,CoP,,,4,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,FIE,,,5,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,HyCop,,,6,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,Hyd,,,7,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,IE,,,8,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,Mechanical processing,,,9,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,NCI,,,10,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,SN,,,11,1,,Cd,SM,Category,Synthesis_Method_std
+B.Cd.Soil.SM.Category,B,Soil,Synthesis_Method,71,Soil,Category,SaCop,,,12,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,AcCop,,,1,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,AgCoP,,,2,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,Cal,,,3,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,CoP,,,4,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,FIE,,,5,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,HyCop,,,6,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,Hyd,,,7,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,IE,,,8,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,Mechanical processing,,,9,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,NCI,,,10,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,SN,,,11,1,,Cd,SM,Category,Synthesis_Method_std
+C.Cd.Soil.SM.Category,C,Soil,Synthesis_Method,72,Soil,Category,SaCop,,,12,1,,Cd,SM,Category,Synthesis_Method_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,CK,,,1,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,CO3²⁻,,,2,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,Formamide,,,3,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,GLDA,,,4,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,MPTMS,,,5,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,MSA,,,6,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,Polyborate,,,7,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.INT.Category,A,Soil,Intercalated_Ions,73,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,CK,,,1,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,CO3²⁻,,,2,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,Formamide,,,3,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,GLDA,,,4,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,MPTMS,,,5,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,MSA,,,6,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,Polyborate,,,7,1,,Cd,INT,Category,Intercalated_Ions_std
+B.Cd.Soil.INT.Category,B,Soil,Intercalated_Ions,74,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,CK,,,1,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,CO3²⁻,,,2,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,Formamide,,,3,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,GLDA,,,4,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,MPTMS,,,5,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,MSA,,,6,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,Polyborate,,,7,1,,Cd,INT,Category,Intercalated_Ions_std
+C.Cd.Soil.INT.Category,C,Soil,Intercalated_Ions,75,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,INT,Category,Intercalated_Ions_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,ATP,,,1,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Biochar,,,2,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,CK,,,3,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,FA,,,4,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Fe3O4,,,5,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Inorganic mineral/silica supports,,,6,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Magnetic Biochar,,,7,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Polymer-based matrices,,,8,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,SAA,,,9,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.CMT.Category,A,Soil,Composite_Material_Type,76,Soil,Category,Waste red mud,,,10,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,ATP,,,1,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Biochar,,,2,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,CK,,,3,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,FA,,,4,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Fe3O4,,,5,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Inorganic mineral/silica supports,,,6,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Magnetic Biochar,,,7,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Polymer-based matrices,,,8,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,SAA,,,9,1,,Cd,CMT,Category,Composite_Material_Type_std
+B.Cd.Soil.CMT.Category,B,Soil,Composite_Material_Type,77,Soil,Category,Waste red mud,,,10,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,ATP,,,1,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Biochar,,,2,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,CK,,,3,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,FA,,,4,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Fe3O4,,,5,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Inorganic mineral/silica supports,,,6,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Magnetic Biochar,,,7,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Polymer-based matrices,,,8,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,SAA,,,9,1,,Cd,CMT,Category,Composite_Material_Type_std
+C.Cd.Soil.CMT.Category,C,Soil,Composite_Material_Type,78,Soil,Category,Waste red mud,,,10,1,,Cd,CMT,Category,Composite_Material_Type_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Ca2+,,,1,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Ca2+、Mg2+,,,2,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Mg2+,,,3,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Mn2+,,,4,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Mn2+、Ni2+,,,5,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.DC.Category,A,Soil,Divalent_Cation,79,Soil,Category,Zn2+,,,6,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Ca2+,,,1,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Ca2+、Mg2+,,,2,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Mg2+,,,3,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Mn2+,,,4,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Mn2+、Ni2+,,,5,1,,Cd,DC,Category,Divalent_Cation_std
+B.Cd.Soil.DC.Category,B,Soil,Divalent_Cation,80,Soil,Category,Zn2+,,,6,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Ca2+,,,1,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Ca2+、Mg2+,,,2,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Mg2+,,,3,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Mn2+,,,4,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Mn2+、Ni2+,,,5,1,,Cd,DC,Category,Divalent_Cation_std
+C.Cd.Soil.DC.Category,C,Soil,Divalent_Cation,81,Soil,Category,Zn2+,,,6,1,,Cd,DC,Category,Divalent_Cation_std
+A.Cd.Soil.TC.Category,A,Soil,Trivalent_Cation,82,Soil,Category,Al3+,,,1,1,,Cd,TC,Category,Trivalent_Cation_std
+A.Cd.Soil.TC.Category,A,Soil,Trivalent_Cation,82,Soil,Category,Fe3+,,,2,1,,Cd,TC,Category,Trivalent_Cation_std
+A.Cd.Soil.TC.Category,A,Soil,Trivalent_Cation,82,Soil,Category,Fe3+、Al3+,,,3,1,,Cd,TC,Category,Trivalent_Cation_std
+B.Cd.Soil.TC.Category,B,Soil,Trivalent_Cation,83,Soil,Category,Al3+,,,1,1,,Cd,TC,Category,Trivalent_Cation_std
+B.Cd.Soil.TC.Category,B,Soil,Trivalent_Cation,83,Soil,Category,Fe3+,,,2,1,,Cd,TC,Category,Trivalent_Cation_std
+B.Cd.Soil.TC.Category,B,Soil,Trivalent_Cation,83,Soil,Category,Fe3+、Al3+,,,3,1,,Cd,TC,Category,Trivalent_Cation_std
+C.Cd.Soil.TC.Category,C,Soil,Trivalent_Cation,84,Soil,Category,Al3+,,,1,1,,Cd,TC,Category,Trivalent_Cation_std
+C.Cd.Soil.TC.Category,C,Soil,Trivalent_Cation,84,Soil,Category,Fe3+,,,2,1,,Cd,TC,Category,Trivalent_Cation_std
+C.Cd.Soil.TC.Category,C,Soil,Trivalent_Cation,84,Soil,Category,Fe3+、Al3+,,,3,1,,Cd,TC,Category,Trivalent_Cation_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,B4O5(OH)4^2-,,,1,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,CO32-,,,2,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,Cl-,,,3,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,Cl-;CO32-,,,4,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,MSA,,,5,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,NO3-,,,6,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,SO42-,,,7,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,85,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,B4O5(OH)4^2-,,,1,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,CO32-,,,2,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,Cl-,,,3,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,Cl-;CO32-,,,4,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,MSA,,,5,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,NO3-,,,6,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,SO42-,,,7,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+B.Cd.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,86,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,B4O5(OH)4^2-,,,1,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,CO32-,,,2,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,Cl-,,,3,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,Cl-;CO32-,,,4,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,MSA,,,5,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,NO3-,,,6,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,SO42-,,,7,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+C.Cd.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,87,Soil,Category,Thiomolybdate-based species,,,8,1,,Cd,IAT,Category,Interlayer_Anion_Type_std
+A.Cd.Soil.TEMP.Category,A,Soil,Experimental_Temperature,88,Soil,Category,25 °C,,,1,1,,Cd,TEMP,Category,Temperature_level
+A.Cd.Soil.TEMP.Category,A,Soil,Experimental_Temperature,88,Soil,Category,30 °C,,,2,1,,Cd,TEMP,Category,Temperature_level
+B.Cd.Soil.TEMP.Category,B,Soil,Experimental_Temperature,89,Soil,Category,25 °C,,,1,1,,Cd,TEMP,Category,Temperature_level
+B.Cd.Soil.TEMP.Category,B,Soil,Experimental_Temperature,89,Soil,Category,30 °C,,,2,1,,Cd,TEMP,Category,Temperature_level
+C.Cd.Soil.TEMP.Category,C,Soil,Experimental_Temperature,90,Soil,Category,25 °C,,,1,1,,Cd,TEMP,Category,Temperature_level
+C.Cd.Soil.TEMP.Category,C,Soil,Experimental_Temperature,90,Soil,Category,30 °C,,,2,1,,Cd,TEMP,Category,Temperature_level
+A.Cd.Soil.CI.Category,A,Soil,Competing_Ions,91,Soil,Category,Multiple named ions,,,1,1,,Cd,CI,Category,Competition_group_model
+A.Cd.Soil.CI.Category,A,Soil,Competing_Ions,91,Soil,Category,Native background,,,2,1,,Cd,CI,Category,Competition_group_model
+A.Cd.Soil.CI.Category,A,Soil,Competing_Ions,91,Soil,Category,Single named ion,,,3,1,,Cd,CI,Category,Competition_group_model
+B.Cd.Soil.CI.Category,B,Soil,Competing_Ions,92,Soil,Category,Multiple named ions,,,1,1,,Cd,CI,Category,Competition_group_model
+B.Cd.Soil.CI.Category,B,Soil,Competing_Ions,92,Soil,Category,Native background,,,2,1,,Cd,CI,Category,Competition_group_model
+B.Cd.Soil.CI.Category,B,Soil,Competing_Ions,92,Soil,Category,Single named ion,,,3,1,,Cd,CI,Category,Competition_group_model
+C.Cd.Soil.CI.Category,C,Soil,Competing_Ions,93,Soil,Category,Multiple named ions,,,1,1,,Cd,CI,Category,Competition_group_model
+C.Cd.Soil.CI.Category,C,Soil,Competing_Ions,93,Soil,Category,Native background,,,2,1,,Cd,CI,Category,Competition_group_model
+C.Cd.Soil.CI.Category,C,Soil,Competing_Ions,93,Soil,Category,Single named ion,,,3,1,,Cd,CI,Category,Competition_group_model
+A.Cd.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,94,Soil,m²/g,<10,,10,1,1,,Cd,SSA,Interval,Specific_Surface_Area
+A.Cd.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,94,Soil,m²/g,10–<50,10,50,2,1,,Cd,SSA,Interval,Specific_Surface_Area
+A.Cd.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,94,Soil,m²/g,50–<100,50,100,3,1,,Cd,SSA,Interval,Specific_Surface_Area
+A.Cd.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,94,Soil,m²/g,≥100,100,,4,1,,Cd,SSA,Interval,Specific_Surface_Area
+A.Cd.Soil.PV.Interval,A,Soil,Pore_Volume,95,Soil,cm³/g,<0.05,,0.05,1,1,,Cd,PV,Interval,Pore_Volume
+A.Cd.Soil.PV.Interval,A,Soil,Pore_Volume,95,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Cd,PV,Interval,Pore_Volume
+A.Cd.Soil.PV.Interval,A,Soil,Pore_Volume,95,Soil,cm³/g,≥0.2,0.2,,3,1,,Cd,PV,Interval,Pore_Volume
+A.Cd.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,96,Soil,nm,<5,,5,1,1,,Cd,APD,Interval,Average_Pore_Diameter
+A.Cd.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,96,Soil,nm,5–<10,5,10,2,1,,Cd,APD,Interval,Average_Pore_Diameter
+A.Cd.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,96,Soil,nm,≥10,10,,3,1,,Cd,APD,Interval,Average_Pore_Diameter
+A.Cd.Soil.IS.Interval,A,Soil,Interlayer_Spacing,97,Soil,nm,<0.78,,0.78,1,1,,Cd,IS,Interval,Interlayer_Spacing
+A.Cd.Soil.IS.Interval,A,Soil,Interlayer_Spacing,97,Soil,nm,≥0.78,0.78,,2,1,,Cd,IS,Interval,Interlayer_Spacing
+A.Cd.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,98,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Cd,DTR,Interval,Divalent_Trivalent
+A.Cd.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,98,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Cd,DTR,Interval,Divalent_Trivalent
+A.Cd.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,98,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Cd,DTR,Interval,Divalent_Trivalent
+A.Cd.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,98,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Cd,DTR,Interval,Divalent_Trivalent
+A.Cd.Soil.IPH.Interval,A,Soil,Initial_pH,99,Soil,pH,<5.5,,5.5,1,1,,Cd,IPH,Interval,Initial_pH
+A.Cd.Soil.IPH.Interval,A,Soil,Initial_pH,99,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Cd,IPH,Interval,Initial_pH
+A.Cd.Soil.IPH.Interval,A,Soil,Initial_pH,99,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Cd,IPH,Interval,Initial_pH
+A.Cd.Soil.IPH.Interval,A,Soil,Initial_pH,99,Soil,pH,≥7.5,7.5,,4,1,,Cd,IPH,Interval,Initial_pH
+A.Cd.Soil.RT.Interval,A,Soil,Reaction_Time,100,Soil,d,<1,,1,1,1,,Cd,RT,Interval,Time_d
+A.Cd.Soil.RT.Interval,A,Soil,Reaction_Time,100,Soil,d,1–<7,1,7,2,1,,Cd,RT,Interval,Time_d
+A.Cd.Soil.RT.Interval,A,Soil,Reaction_Time,100,Soil,d,7–<30,7,30,3,1,,Cd,RT,Interval,Time_d
+A.Cd.Soil.RT.Interval,A,Soil,Reaction_Time,100,Soil,d,30–<90,30,90,4,1,,Cd,RT,Interval,Time_d
+A.Cd.Soil.RT.Interval,A,Soil,Reaction_Time,100,Soil,d,≥90,90,,5,1,,Cd,RT,Interval,Time_d
+A.Cd.Soil.SMO.Interval,A,Soil,Soil_Moisture,101,Soil,%WHC,<60,,60,1,1,,Cd,SMO,Interval,Moisture_WHCPct
+A.Cd.Soil.SMO.Interval,A,Soil,Soil_Moisture,101,Soil,%WHC,60–<70,60,70,2,1,,Cd,SMO,Interval,Moisture_WHCPct
+A.Cd.Soil.SMO.Interval,A,Soil,Soil_Moisture,101,Soil,%WHC,≥70,70,,3,1,,Cd,SMO,Interval,Moisture_WHCPct
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,15,15.0,15.0,1,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,20,20.0,20.0,2,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,23,23.0,23.0,3,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,25,25.0,25.0,4,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,28,28.0,28.0,5,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,30,30.0,30.0,6,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,102,Soil,°C,35,35.0,35.0,7,1,,Cd,TEMP,Interval,Experimental_Temperature
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,<0.5,,0.5,1,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,1–<2,1,2,3,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,2–<3,2,3,4,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,3–<5,3,5,5,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.MC.Interval,A,Soil,Material_Concentration,103,Soil,g/100 g soil,≥5,5,,6,1,,Cd,MC,Interval,Dose_numeric
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,104,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,105,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,106,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,107,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+A.Cd.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,108,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,109,Soil,m²/g,<10,,10,1,1,,Cd,SSA,Interval,Specific_Surface_Area
+B.Cd.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,109,Soil,m²/g,10–<50,10,50,2,1,,Cd,SSA,Interval,Specific_Surface_Area
+B.Cd.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,109,Soil,m²/g,50–<100,50,100,3,1,,Cd,SSA,Interval,Specific_Surface_Area
+B.Cd.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,109,Soil,m²/g,≥100,100,,4,1,,Cd,SSA,Interval,Specific_Surface_Area
+B.Cd.Soil.PV.Interval,B,Soil,Pore_Volume,110,Soil,cm³/g,<0.05,,0.05,1,1,,Cd,PV,Interval,Pore_Volume
+B.Cd.Soil.PV.Interval,B,Soil,Pore_Volume,110,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Cd,PV,Interval,Pore_Volume
+B.Cd.Soil.PV.Interval,B,Soil,Pore_Volume,110,Soil,cm³/g,≥0.2,0.2,,3,1,,Cd,PV,Interval,Pore_Volume
+B.Cd.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,111,Soil,nm,<5,,5,1,1,,Cd,APD,Interval,Average_Pore_Diameter
+B.Cd.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,111,Soil,nm,5–<10,5,10,2,1,,Cd,APD,Interval,Average_Pore_Diameter
+B.Cd.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,111,Soil,nm,≥10,10,,3,1,,Cd,APD,Interval,Average_Pore_Diameter
+B.Cd.Soil.IS.Interval,B,Soil,Interlayer_Spacing,112,Soil,nm,<0.78,,0.78,1,1,,Cd,IS,Interval,Interlayer_Spacing
+B.Cd.Soil.IS.Interval,B,Soil,Interlayer_Spacing,112,Soil,nm,≥0.78,0.78,,2,1,,Cd,IS,Interval,Interlayer_Spacing
+B.Cd.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,113,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Cd,DTR,Interval,Divalent_Trivalent
+B.Cd.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,113,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Cd,DTR,Interval,Divalent_Trivalent
+B.Cd.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,113,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Cd,DTR,Interval,Divalent_Trivalent
+B.Cd.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,113,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Cd,DTR,Interval,Divalent_Trivalent
+B.Cd.Soil.IPH.Interval,B,Soil,Initial_pH,114,Soil,pH,<5.5,,5.5,1,1,,Cd,IPH,Interval,Initial_pH
+B.Cd.Soil.IPH.Interval,B,Soil,Initial_pH,114,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Cd,IPH,Interval,Initial_pH
+B.Cd.Soil.IPH.Interval,B,Soil,Initial_pH,114,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Cd,IPH,Interval,Initial_pH
+B.Cd.Soil.IPH.Interval,B,Soil,Initial_pH,114,Soil,pH,≥7.5,7.5,,4,1,,Cd,IPH,Interval,Initial_pH
+B.Cd.Soil.RT.Interval,B,Soil,Reaction_Time,115,Soil,d,<1,,1,1,1,,Cd,RT,Interval,Time_d
+B.Cd.Soil.RT.Interval,B,Soil,Reaction_Time,115,Soil,d,1–<7,1,7,2,1,,Cd,RT,Interval,Time_d
+B.Cd.Soil.RT.Interval,B,Soil,Reaction_Time,115,Soil,d,7–<30,7,30,3,1,,Cd,RT,Interval,Time_d
+B.Cd.Soil.RT.Interval,B,Soil,Reaction_Time,115,Soil,d,30–<90,30,90,4,1,,Cd,RT,Interval,Time_d
+B.Cd.Soil.RT.Interval,B,Soil,Reaction_Time,115,Soil,d,≥90,90,,5,1,,Cd,RT,Interval,Time_d
+B.Cd.Soil.SMO.Interval,B,Soil,Soil_Moisture,116,Soil,%WHC,<60,,60,1,1,,Cd,SMO,Interval,Moisture_WHCPct
+B.Cd.Soil.SMO.Interval,B,Soil,Soil_Moisture,116,Soil,%WHC,60–<70,60,70,2,1,,Cd,SMO,Interval,Moisture_WHCPct
+B.Cd.Soil.SMO.Interval,B,Soil,Soil_Moisture,116,Soil,%WHC,≥70,70,,3,1,,Cd,SMO,Interval,Moisture_WHCPct
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,15,15.0,15.0,1,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,20,20.0,20.0,2,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,23,23.0,23.0,3,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,25,25.0,25.0,4,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,28,28.0,28.0,5,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,30,30.0,30.0,6,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,117,Soil,°C,35,35.0,35.0,7,1,,Cd,TEMP,Interval,Experimental_Temperature
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,<0.5,,0.5,1,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,1–<2,1,2,3,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,2–<3,2,3,4,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,3–<5,3,5,5,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.MC.Interval,B,Soil,Material_Concentration,118,Soil,g/100 g soil,≥5,5,,6,1,,Cd,MC,Interval,Dose_numeric
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,119,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,120,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,121,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,122,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+B.Cd.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,123,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,124,Soil,m²/g,<10,,10,1,1,,Cd,SSA,Interval,Specific_Surface_Area
+C.Cd.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,124,Soil,m²/g,10–<50,10,50,2,1,,Cd,SSA,Interval,Specific_Surface_Area
+C.Cd.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,124,Soil,m²/g,50–<100,50,100,3,1,,Cd,SSA,Interval,Specific_Surface_Area
+C.Cd.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,124,Soil,m²/g,≥100,100,,4,1,,Cd,SSA,Interval,Specific_Surface_Area
+C.Cd.Soil.PV.Interval,C,Soil,Pore_Volume,125,Soil,cm³/g,<0.05,,0.05,1,1,,Cd,PV,Interval,Pore_Volume
+C.Cd.Soil.PV.Interval,C,Soil,Pore_Volume,125,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Cd,PV,Interval,Pore_Volume
+C.Cd.Soil.PV.Interval,C,Soil,Pore_Volume,125,Soil,cm³/g,≥0.2,0.2,,3,1,,Cd,PV,Interval,Pore_Volume
+C.Cd.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,126,Soil,nm,<5,,5,1,1,,Cd,APD,Interval,Average_Pore_Diameter
+C.Cd.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,126,Soil,nm,5–<10,5,10,2,1,,Cd,APD,Interval,Average_Pore_Diameter
+C.Cd.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,126,Soil,nm,≥10,10,,3,1,,Cd,APD,Interval,Average_Pore_Diameter
+C.Cd.Soil.IS.Interval,C,Soil,Interlayer_Spacing,127,Soil,nm,<0.78,,0.78,1,1,,Cd,IS,Interval,Interlayer_Spacing
+C.Cd.Soil.IS.Interval,C,Soil,Interlayer_Spacing,127,Soil,nm,≥0.78,0.78,,2,1,,Cd,IS,Interval,Interlayer_Spacing
+C.Cd.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,128,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Cd,DTR,Interval,Divalent_Trivalent
+C.Cd.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,128,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Cd,DTR,Interval,Divalent_Trivalent
+C.Cd.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,128,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Cd,DTR,Interval,Divalent_Trivalent
+C.Cd.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,128,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Cd,DTR,Interval,Divalent_Trivalent
+C.Cd.Soil.IPH.Interval,C,Soil,Initial_pH,129,Soil,pH,<5.5,,5.5,1,1,,Cd,IPH,Interval,Initial_pH
+C.Cd.Soil.IPH.Interval,C,Soil,Initial_pH,129,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Cd,IPH,Interval,Initial_pH
+C.Cd.Soil.IPH.Interval,C,Soil,Initial_pH,129,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Cd,IPH,Interval,Initial_pH
+C.Cd.Soil.IPH.Interval,C,Soil,Initial_pH,129,Soil,pH,≥7.5,7.5,,4,1,,Cd,IPH,Interval,Initial_pH
+C.Cd.Soil.RT.Interval,C,Soil,Reaction_Time,130,Soil,d,<1,,1,1,1,,Cd,RT,Interval,Time_d
+C.Cd.Soil.RT.Interval,C,Soil,Reaction_Time,130,Soil,d,1–<7,1,7,2,1,,Cd,RT,Interval,Time_d
+C.Cd.Soil.RT.Interval,C,Soil,Reaction_Time,130,Soil,d,7–<30,7,30,3,1,,Cd,RT,Interval,Time_d
+C.Cd.Soil.RT.Interval,C,Soil,Reaction_Time,130,Soil,d,30–<90,30,90,4,1,,Cd,RT,Interval,Time_d
+C.Cd.Soil.RT.Interval,C,Soil,Reaction_Time,130,Soil,d,≥90,90,,5,1,,Cd,RT,Interval,Time_d
+C.Cd.Soil.SMO.Interval,C,Soil,Soil_Moisture,131,Soil,%WHC,<60,,60,1,1,,Cd,SMO,Interval,Moisture_WHCPct
+C.Cd.Soil.SMO.Interval,C,Soil,Soil_Moisture,131,Soil,%WHC,60–<70,60,70,2,1,,Cd,SMO,Interval,Moisture_WHCPct
+C.Cd.Soil.SMO.Interval,C,Soil,Soil_Moisture,131,Soil,%WHC,≥70,70,,3,1,,Cd,SMO,Interval,Moisture_WHCPct
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,15,15.0,15.0,1,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,20,20.0,20.0,2,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,23,23.0,23.0,3,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,25,25.0,25.0,4,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,28,28.0,28.0,5,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,30,30.0,30.0,6,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,132,Soil,°C,35,35.0,35.0,7,1,,Cd,TEMP,Interval,Experimental_Temperature
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,<0.5,,0.5,1,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,1–<2,1,2,3,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,2–<3,2,3,4,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,3–<5,3,5,5,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.MC.Interval,C,Soil,Material_Concentration,133,Soil,g/100 g soil,≥5,5,,6,1,,Cd,MC,Interval,Dose_numeric
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,134,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,135,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,136,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,137,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Cd,C0,Interval,C0_mass_soil
+C.Cd.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,138,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Cd,C0,Interval,C0_mass_soil
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,AcCop,,,1,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,CoP,,,2,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,HyCop,,,3,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,Hyd,,,4,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,IE,,,5,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,Mechanical processing,,,6,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,SN,,,7,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.SM.Category,A,Soil,Synthesis_Method,139,Soil,Category,UaCop,,,8,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,AcCop,,,1,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,CoP,,,2,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,HyCop,,,3,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,Hyd,,,4,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,IE,,,5,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,Mechanical processing,,,6,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,SN,,,7,1,,Pb,SM,Category,Synthesis_Method_std
+B.Pb.Soil.SM.Category,B,Soil,Synthesis_Method,140,Soil,Category,UaCop,,,8,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,AcCop,,,1,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,CoP,,,2,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,HyCop,,,3,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,Hyd,,,4,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,IE,,,5,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,Mechanical processing,,,6,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,SN,,,7,1,,Pb,SM,Category,Synthesis_Method_std
+C.Pb.Soil.SM.Category,C,Soil,Synthesis_Method,141,Soil,Category,UaCop,,,8,1,,Pb,SM,Category,Synthesis_Method_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,Acetate,,,1,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,CK,,,2,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,GLDA,,,3,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,H2PO4⁻,,,4,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,S-CDs,,,5,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,SDS,,,6,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,TMT,,,7,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.INT.Category,A,Soil,Intercalated_Ions,142,Soil,Category,Thiomolybdate-based species,,,8,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,Acetate,,,1,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,CK,,,2,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,GLDA,,,3,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,H2PO4⁻,,,4,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,S-CDs,,,5,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,SDS,,,6,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,TMT,,,7,1,,Pb,INT,Category,Intercalated_Ions_std
+B.Pb.Soil.INT.Category,B,Soil,Intercalated_Ions,143,Soil,Category,Thiomolybdate-based species,,,8,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,Acetate,,,1,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,CK,,,2,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,GLDA,,,3,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,H2PO4⁻,,,4,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,S-CDs,,,5,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,SDS,,,6,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,TMT,,,7,1,,Pb,INT,Category,Intercalated_Ions_std
+C.Pb.Soil.INT.Category,C,Soil,Intercalated_Ions,144,Soil,Category,Thiomolybdate-based species,,,8,1,,Pb,INT,Category,Intercalated_Ions_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,ATP,,,1,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Biochar,,,2,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,CK,,,3,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Graphite/siliceous particles,,,4,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Inorganic mineral/silica supports,,,5,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Oyster shell,,,6,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,S-CDs,,,7,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Silica; KH2PO4; urea,,,8,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,WM,,,9,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.CMT.Category,A,Soil,Composite_Material_Type,145,Soil,Category,Waste red mud,,,10,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,ATP,,,1,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Biochar,,,2,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,CK,,,3,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Graphite/siliceous particles,,,4,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Inorganic mineral/silica supports,,,5,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Oyster shell,,,6,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,S-CDs,,,7,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Silica; KH2PO4; urea,,,8,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,WM,,,9,1,,Pb,CMT,Category,Composite_Material_Type_std
+B.Pb.Soil.CMT.Category,B,Soil,Composite_Material_Type,146,Soil,Category,Waste red mud,,,10,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,ATP,,,1,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Biochar,,,2,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,CK,,,3,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Graphite/siliceous particles,,,4,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Inorganic mineral/silica supports,,,5,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Oyster shell,,,6,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,S-CDs,,,7,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Silica; KH2PO4; urea,,,8,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,WM,,,9,1,,Pb,CMT,Category,Composite_Material_Type_std
+C.Pb.Soil.CMT.Category,C,Soil,Composite_Material_Type,147,Soil,Category,Waste red mud,,,10,1,,Pb,CMT,Category,Composite_Material_Type_std
+A.Pb.Soil.DC.Category,A,Soil,Divalent_Cation,148,Soil,Category,Ca2+,,,1,1,,Pb,DC,Category,Divalent_Cation_std
+A.Pb.Soil.DC.Category,A,Soil,Divalent_Cation,148,Soil,Category,Ca2+、Mg2+,,,2,1,,Pb,DC,Category,Divalent_Cation_std
+A.Pb.Soil.DC.Category,A,Soil,Divalent_Cation,148,Soil,Category,Mg2+,,,3,1,,Pb,DC,Category,Divalent_Cation_std
+A.Pb.Soil.DC.Category,A,Soil,Divalent_Cation,148,Soil,Category,Mn2+、Ni2+,,,4,1,,Pb,DC,Category,Divalent_Cation_std
+A.Pb.Soil.DC.Category,A,Soil,Divalent_Cation,148,Soil,Category,Zn2+,,,5,1,,Pb,DC,Category,Divalent_Cation_std
+B.Pb.Soil.DC.Category,B,Soil,Divalent_Cation,149,Soil,Category,Ca2+,,,1,1,,Pb,DC,Category,Divalent_Cation_std
+B.Pb.Soil.DC.Category,B,Soil,Divalent_Cation,149,Soil,Category,Ca2+、Mg2+,,,2,1,,Pb,DC,Category,Divalent_Cation_std
+B.Pb.Soil.DC.Category,B,Soil,Divalent_Cation,149,Soil,Category,Mg2+,,,3,1,,Pb,DC,Category,Divalent_Cation_std
+B.Pb.Soil.DC.Category,B,Soil,Divalent_Cation,149,Soil,Category,Mn2+、Ni2+,,,4,1,,Pb,DC,Category,Divalent_Cation_std
+B.Pb.Soil.DC.Category,B,Soil,Divalent_Cation,149,Soil,Category,Zn2+,,,5,1,,Pb,DC,Category,Divalent_Cation_std
+C.Pb.Soil.DC.Category,C,Soil,Divalent_Cation,150,Soil,Category,Ca2+,,,1,1,,Pb,DC,Category,Divalent_Cation_std
+C.Pb.Soil.DC.Category,C,Soil,Divalent_Cation,150,Soil,Category,Ca2+、Mg2+,,,2,1,,Pb,DC,Category,Divalent_Cation_std
+C.Pb.Soil.DC.Category,C,Soil,Divalent_Cation,150,Soil,Category,Mg2+,,,3,1,,Pb,DC,Category,Divalent_Cation_std
+C.Pb.Soil.DC.Category,C,Soil,Divalent_Cation,150,Soil,Category,Mn2+、Ni2+,,,4,1,,Pb,DC,Category,Divalent_Cation_std
+C.Pb.Soil.DC.Category,C,Soil,Divalent_Cation,150,Soil,Category,Zn2+,,,5,1,,Pb,DC,Category,Divalent_Cation_std
+A.Pb.Soil.TC.Category,A,Soil,Trivalent_Cation,151,Soil,Category,Al3+,,,1,1,,Pb,TC,Category,Trivalent_Cation_std
+A.Pb.Soil.TC.Category,A,Soil,Trivalent_Cation,151,Soil,Category,Fe3+,,,2,1,,Pb,TC,Category,Trivalent_Cation_std
+A.Pb.Soil.TC.Category,A,Soil,Trivalent_Cation,151,Soil,Category,Fe3+、Al3+,,,3,1,,Pb,TC,Category,Trivalent_Cation_std
+B.Pb.Soil.TC.Category,B,Soil,Trivalent_Cation,152,Soil,Category,Al3+,,,1,1,,Pb,TC,Category,Trivalent_Cation_std
+B.Pb.Soil.TC.Category,B,Soil,Trivalent_Cation,152,Soil,Category,Fe3+,,,2,1,,Pb,TC,Category,Trivalent_Cation_std
+B.Pb.Soil.TC.Category,B,Soil,Trivalent_Cation,152,Soil,Category,Fe3+、Al3+,,,3,1,,Pb,TC,Category,Trivalent_Cation_std
+C.Pb.Soil.TC.Category,C,Soil,Trivalent_Cation,153,Soil,Category,Al3+,,,1,1,,Pb,TC,Category,Trivalent_Cation_std
+C.Pb.Soil.TC.Category,C,Soil,Trivalent_Cation,153,Soil,Category,Fe3+,,,2,1,,Pb,TC,Category,Trivalent_Cation_std
+C.Pb.Soil.TC.Category,C,Soil,Trivalent_Cation,153,Soil,Category,Fe3+、Al3+,,,3,1,,Pb,TC,Category,Trivalent_Cation_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,Acetate,,,1,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,CO32-,,,2,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,Cl-,,,3,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,Cl-;CO32-,,,4,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,H2PO4⁻,,,5,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,NO3-,,,6,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,OH-,,,7,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,SO42-,,,8,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,TMT,,,9,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.IAT.Category,A,Soil,Interlayer_Anion_Type,154,Soil,Category,Thiomolybdate-based species,,,10,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,Acetate,,,1,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,CO32-,,,2,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,Cl-,,,3,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,Cl-;CO32-,,,4,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,H2PO4⁻,,,5,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,NO3-,,,6,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,OH-,,,7,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,SO42-,,,8,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,TMT,,,9,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+B.Pb.Soil.IAT.Category,B,Soil,Interlayer_Anion_Type,155,Soil,Category,Thiomolybdate-based species,,,10,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,Acetate,,,1,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,CO32-,,,2,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,Cl-,,,3,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,Cl-;CO32-,,,4,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,H2PO4⁻,,,5,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,NO3-,,,6,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,OH-,,,7,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,SO42-,,,8,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,TMT,,,9,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+C.Pb.Soil.IAT.Category,C,Soil,Interlayer_Anion_Type,156,Soil,Category,Thiomolybdate-based species,,,10,1,,Pb,IAT,Category,Interlayer_Anion_Type_std
+A.Pb.Soil.TEMP.Category,A,Soil,Experimental_Temperature,157,Soil,Category,23 °C,,,1,1,,Pb,TEMP,Category,Temperature_level
+A.Pb.Soil.TEMP.Category,A,Soil,Experimental_Temperature,157,Soil,Category,25 °C,,,2,1,,Pb,TEMP,Category,Temperature_level
+B.Pb.Soil.TEMP.Category,B,Soil,Experimental_Temperature,158,Soil,Category,23 °C,,,1,1,,Pb,TEMP,Category,Temperature_level
+B.Pb.Soil.TEMP.Category,B,Soil,Experimental_Temperature,158,Soil,Category,25 °C,,,2,1,,Pb,TEMP,Category,Temperature_level
+C.Pb.Soil.TEMP.Category,C,Soil,Experimental_Temperature,159,Soil,Category,23 °C,,,1,1,,Pb,TEMP,Category,Temperature_level
+C.Pb.Soil.TEMP.Category,C,Soil,Experimental_Temperature,159,Soil,Category,25 °C,,,2,1,,Pb,TEMP,Category,Temperature_level
+A.Pb.Soil.CI.Category,A,Soil,Competing_Ions,160,Soil,Category,Multiple named ions,,,1,1,,Pb,CI,Category,Competition_group_model
+A.Pb.Soil.CI.Category,A,Soil,Competing_Ions,160,Soil,Category,Native background,,,2,1,,Pb,CI,Category,Competition_group_model
+A.Pb.Soil.CI.Category,A,Soil,Competing_Ions,160,Soil,Category,Single named ion,,,3,1,,Pb,CI,Category,Competition_group_model
+B.Pb.Soil.CI.Category,B,Soil,Competing_Ions,161,Soil,Category,Multiple named ions,,,1,1,,Pb,CI,Category,Competition_group_model
+B.Pb.Soil.CI.Category,B,Soil,Competing_Ions,161,Soil,Category,Native background,,,2,1,,Pb,CI,Category,Competition_group_model
+B.Pb.Soil.CI.Category,B,Soil,Competing_Ions,161,Soil,Category,Single named ion,,,3,1,,Pb,CI,Category,Competition_group_model
+C.Pb.Soil.CI.Category,C,Soil,Competing_Ions,162,Soil,Category,Multiple named ions,,,1,1,,Pb,CI,Category,Competition_group_model
+C.Pb.Soil.CI.Category,C,Soil,Competing_Ions,162,Soil,Category,Native background,,,2,1,,Pb,CI,Category,Competition_group_model
+C.Pb.Soil.CI.Category,C,Soil,Competing_Ions,162,Soil,Category,Single named ion,,,3,1,,Pb,CI,Category,Competition_group_model
+A.Pb.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,163,Soil,m²/g,<10,,10,1,1,,Pb,SSA,Interval,Specific_Surface_Area
+A.Pb.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,163,Soil,m²/g,10–<50,10,50,2,1,,Pb,SSA,Interval,Specific_Surface_Area
+A.Pb.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,163,Soil,m²/g,50–<100,50,100,3,1,,Pb,SSA,Interval,Specific_Surface_Area
+A.Pb.Soil.SSA.Interval,A,Soil,Specific_Surface_Area,163,Soil,m²/g,≥100,100,,4,1,,Pb,SSA,Interval,Specific_Surface_Area
+A.Pb.Soil.PV.Interval,A,Soil,Pore_Volume,164,Soil,cm³/g,<0.05,,0.05,1,1,,Pb,PV,Interval,Pore_Volume
+A.Pb.Soil.PV.Interval,A,Soil,Pore_Volume,164,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Pb,PV,Interval,Pore_Volume
+A.Pb.Soil.PV.Interval,A,Soil,Pore_Volume,164,Soil,cm³/g,≥0.2,0.2,,3,1,,Pb,PV,Interval,Pore_Volume
+A.Pb.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,165,Soil,nm,<5,,5,1,1,,Pb,APD,Interval,Average_Pore_Diameter
+A.Pb.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,165,Soil,nm,5–<10,5,10,2,1,,Pb,APD,Interval,Average_Pore_Diameter
+A.Pb.Soil.APD.Interval,A,Soil,Average_Pore_Diameter,165,Soil,nm,≥10,10,,3,1,,Pb,APD,Interval,Average_Pore_Diameter
+A.Pb.Soil.IS.Interval,A,Soil,Interlayer_Spacing,166,Soil,nm,<0.78,,0.78,1,1,,Pb,IS,Interval,Interlayer_Spacing
+A.Pb.Soil.IS.Interval,A,Soil,Interlayer_Spacing,166,Soil,nm,≥0.78,0.78,,2,1,,Pb,IS,Interval,Interlayer_Spacing
+A.Pb.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,167,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Pb,DTR,Interval,Divalent_Trivalent
+A.Pb.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,167,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Pb,DTR,Interval,Divalent_Trivalent
+A.Pb.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,167,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Pb,DTR,Interval,Divalent_Trivalent
+A.Pb.Soil.DTR.Interval,A,Soil,Divalent_Trivalent,167,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Pb,DTR,Interval,Divalent_Trivalent
+A.Pb.Soil.IPH.Interval,A,Soil,Initial_pH,168,Soil,pH,<5.5,,5.5,1,1,,Pb,IPH,Interval,Initial_pH
+A.Pb.Soil.IPH.Interval,A,Soil,Initial_pH,168,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Pb,IPH,Interval,Initial_pH
+A.Pb.Soil.IPH.Interval,A,Soil,Initial_pH,168,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Pb,IPH,Interval,Initial_pH
+A.Pb.Soil.IPH.Interval,A,Soil,Initial_pH,168,Soil,pH,≥7.5,7.5,,4,1,,Pb,IPH,Interval,Initial_pH
+A.Pb.Soil.RT.Interval,A,Soil,Reaction_Time,169,Soil,d,<1,,1,1,1,,Pb,RT,Interval,Time_d
+A.Pb.Soil.RT.Interval,A,Soil,Reaction_Time,169,Soil,d,1–<7,1,7,2,1,,Pb,RT,Interval,Time_d
+A.Pb.Soil.RT.Interval,A,Soil,Reaction_Time,169,Soil,d,7–<30,7,30,3,1,,Pb,RT,Interval,Time_d
+A.Pb.Soil.RT.Interval,A,Soil,Reaction_Time,169,Soil,d,30–<90,30,90,4,1,,Pb,RT,Interval,Time_d
+A.Pb.Soil.RT.Interval,A,Soil,Reaction_Time,169,Soil,d,≥90,90,,5,1,,Pb,RT,Interval,Time_d
+A.Pb.Soil.SMO.Interval,A,Soil,Soil_Moisture,170,Soil,%WHC,<60,,60,1,1,,Pb,SMO,Interval,Moisture_WHCPct
+A.Pb.Soil.SMO.Interval,A,Soil,Soil_Moisture,170,Soil,%WHC,60–<70,60,70,2,1,,Pb,SMO,Interval,Moisture_WHCPct
+A.Pb.Soil.SMO.Interval,A,Soil,Soil_Moisture,170,Soil,%WHC,≥70,70,,3,1,,Pb,SMO,Interval,Moisture_WHCPct
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,15,15.0,15.0,1,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,20,20.0,20.0,2,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,23,23.0,23.0,3,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,25,25.0,25.0,4,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,28,28.0,28.0,5,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,30,30.0,30.0,6,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.TEMP.Interval,A,Soil,Experimental_Temperature,171,Soil,°C,35,35.0,35.0,7,1,,Pb,TEMP,Interval,Experimental_Temperature
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,<0.5,,0.5,1,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,1–<2,1,2,3,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,2–<3,2,3,4,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,3–<5,3,5,5,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.MC.Interval,A,Soil,Material_Concentration,172,Soil,g/100 g soil,≥5,5,,6,1,,Pb,MC,Interval,Dose_numeric
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.d314534d,A,Soil,Initial_Concentration,173,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.15b32486,A,Soil,Initial_Concentration,174,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.ec7e3cf6,A,Soil,Initial_Concentration,175,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.33c25744,A,Soil,Initial_Concentration,176,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+A.Pb.Soil.C0.Interval.6d630af3,A,Soil,Initial_Concentration,177,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,178,Soil,m²/g,<10,,10,1,1,,Pb,SSA,Interval,Specific_Surface_Area
+B.Pb.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,178,Soil,m²/g,10–<50,10,50,2,1,,Pb,SSA,Interval,Specific_Surface_Area
+B.Pb.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,178,Soil,m²/g,50–<100,50,100,3,1,,Pb,SSA,Interval,Specific_Surface_Area
+B.Pb.Soil.SSA.Interval,B,Soil,Specific_Surface_Area,178,Soil,m²/g,≥100,100,,4,1,,Pb,SSA,Interval,Specific_Surface_Area
+B.Pb.Soil.PV.Interval,B,Soil,Pore_Volume,179,Soil,cm³/g,<0.05,,0.05,1,1,,Pb,PV,Interval,Pore_Volume
+B.Pb.Soil.PV.Interval,B,Soil,Pore_Volume,179,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Pb,PV,Interval,Pore_Volume
+B.Pb.Soil.PV.Interval,B,Soil,Pore_Volume,179,Soil,cm³/g,≥0.2,0.2,,3,1,,Pb,PV,Interval,Pore_Volume
+B.Pb.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,180,Soil,nm,<5,,5,1,1,,Pb,APD,Interval,Average_Pore_Diameter
+B.Pb.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,180,Soil,nm,5–<10,5,10,2,1,,Pb,APD,Interval,Average_Pore_Diameter
+B.Pb.Soil.APD.Interval,B,Soil,Average_Pore_Diameter,180,Soil,nm,≥10,10,,3,1,,Pb,APD,Interval,Average_Pore_Diameter
+B.Pb.Soil.IS.Interval,B,Soil,Interlayer_Spacing,181,Soil,nm,<0.78,,0.78,1,1,,Pb,IS,Interval,Interlayer_Spacing
+B.Pb.Soil.IS.Interval,B,Soil,Interlayer_Spacing,181,Soil,nm,≥0.78,0.78,,2,1,,Pb,IS,Interval,Interlayer_Spacing
+B.Pb.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,182,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Pb,DTR,Interval,Divalent_Trivalent
+B.Pb.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,182,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Pb,DTR,Interval,Divalent_Trivalent
+B.Pb.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,182,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Pb,DTR,Interval,Divalent_Trivalent
+B.Pb.Soil.DTR.Interval,B,Soil,Divalent_Trivalent,182,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Pb,DTR,Interval,Divalent_Trivalent
+B.Pb.Soil.IPH.Interval,B,Soil,Initial_pH,183,Soil,pH,<5.5,,5.5,1,1,,Pb,IPH,Interval,Initial_pH
+B.Pb.Soil.IPH.Interval,B,Soil,Initial_pH,183,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Pb,IPH,Interval,Initial_pH
+B.Pb.Soil.IPH.Interval,B,Soil,Initial_pH,183,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Pb,IPH,Interval,Initial_pH
+B.Pb.Soil.IPH.Interval,B,Soil,Initial_pH,183,Soil,pH,≥7.5,7.5,,4,1,,Pb,IPH,Interval,Initial_pH
+B.Pb.Soil.RT.Interval,B,Soil,Reaction_Time,184,Soil,d,<1,,1,1,1,,Pb,RT,Interval,Time_d
+B.Pb.Soil.RT.Interval,B,Soil,Reaction_Time,184,Soil,d,1–<7,1,7,2,1,,Pb,RT,Interval,Time_d
+B.Pb.Soil.RT.Interval,B,Soil,Reaction_Time,184,Soil,d,7–<30,7,30,3,1,,Pb,RT,Interval,Time_d
+B.Pb.Soil.RT.Interval,B,Soil,Reaction_Time,184,Soil,d,30–<90,30,90,4,1,,Pb,RT,Interval,Time_d
+B.Pb.Soil.RT.Interval,B,Soil,Reaction_Time,184,Soil,d,≥90,90,,5,1,,Pb,RT,Interval,Time_d
+B.Pb.Soil.SMO.Interval,B,Soil,Soil_Moisture,185,Soil,%WHC,<60,,60,1,1,,Pb,SMO,Interval,Moisture_WHCPct
+B.Pb.Soil.SMO.Interval,B,Soil,Soil_Moisture,185,Soil,%WHC,60–<70,60,70,2,1,,Pb,SMO,Interval,Moisture_WHCPct
+B.Pb.Soil.SMO.Interval,B,Soil,Soil_Moisture,185,Soil,%WHC,≥70,70,,3,1,,Pb,SMO,Interval,Moisture_WHCPct
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,15,15.0,15.0,1,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,20,20.0,20.0,2,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,23,23.0,23.0,3,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,25,25.0,25.0,4,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,28,28.0,28.0,5,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,30,30.0,30.0,6,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.TEMP.Interval,B,Soil,Experimental_Temperature,186,Soil,°C,35,35.0,35.0,7,1,,Pb,TEMP,Interval,Experimental_Temperature
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,<0.5,,0.5,1,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,1–<2,1,2,3,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,2–<3,2,3,4,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,3–<5,3,5,5,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.MC.Interval,B,Soil,Material_Concentration,187,Soil,g/100 g soil,≥5,5,,6,1,,Pb,MC,Interval,Dose_numeric
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.d314534d,B,Soil,Initial_Concentration,188,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.15b32486,B,Soil,Initial_Concentration,189,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.ec7e3cf6,B,Soil,Initial_Concentration,190,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.33c25744,B,Soil,Initial_Concentration,191,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+B.Pb.Soil.C0.Interval.6d630af3,B,Soil,Initial_Concentration,192,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,193,Soil,m²/g,<10,,10,1,1,,Pb,SSA,Interval,Specific_Surface_Area
+C.Pb.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,193,Soil,m²/g,10–<50,10,50,2,1,,Pb,SSA,Interval,Specific_Surface_Area
+C.Pb.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,193,Soil,m²/g,50–<100,50,100,3,1,,Pb,SSA,Interval,Specific_Surface_Area
+C.Pb.Soil.SSA.Interval,C,Soil,Specific_Surface_Area,193,Soil,m²/g,≥100,100,,4,1,,Pb,SSA,Interval,Specific_Surface_Area
+C.Pb.Soil.PV.Interval,C,Soil,Pore_Volume,194,Soil,cm³/g,<0.05,,0.05,1,1,,Pb,PV,Interval,Pore_Volume
+C.Pb.Soil.PV.Interval,C,Soil,Pore_Volume,194,Soil,cm³/g,0.05–<0.2,0.05,0.2,2,1,,Pb,PV,Interval,Pore_Volume
+C.Pb.Soil.PV.Interval,C,Soil,Pore_Volume,194,Soil,cm³/g,≥0.2,0.2,,3,1,,Pb,PV,Interval,Pore_Volume
+C.Pb.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,195,Soil,nm,<5,,5,1,1,,Pb,APD,Interval,Average_Pore_Diameter
+C.Pb.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,195,Soil,nm,5–<10,5,10,2,1,,Pb,APD,Interval,Average_Pore_Diameter
+C.Pb.Soil.APD.Interval,C,Soil,Average_Pore_Diameter,195,Soil,nm,≥10,10,,3,1,,Pb,APD,Interval,Average_Pore_Diameter
+C.Pb.Soil.IS.Interval,C,Soil,Interlayer_Spacing,196,Soil,nm,<0.78,,0.78,1,1,,Pb,IS,Interval,Interlayer_Spacing
+C.Pb.Soil.IS.Interval,C,Soil,Interlayer_Spacing,196,Soil,nm,≥0.78,0.78,,2,1,,Pb,IS,Interval,Interlayer_Spacing
+C.Pb.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,197,Soil,mol M(II)/mol M(III),<2,,2,1,1,,Pb,DTR,Interval,Divalent_Trivalent
+C.Pb.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,197,Soil,mol M(II)/mol M(III),2–<3,2,3,2,1,,Pb,DTR,Interval,Divalent_Trivalent
+C.Pb.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,197,Soil,mol M(II)/mol M(III),3–<4,3,4,3,1,,Pb,DTR,Interval,Divalent_Trivalent
+C.Pb.Soil.DTR.Interval,C,Soil,Divalent_Trivalent,197,Soil,mol M(II)/mol M(III),≥4,4,,4,1,,Pb,DTR,Interval,Divalent_Trivalent
+C.Pb.Soil.IPH.Interval,C,Soil,Initial_pH,198,Soil,pH,<5.5,,5.5,1,1,,Pb,IPH,Interval,Initial_pH
+C.Pb.Soil.IPH.Interval,C,Soil,Initial_pH,198,Soil,pH,5.5–<6.5,5.5,6.5,2,1,,Pb,IPH,Interval,Initial_pH
+C.Pb.Soil.IPH.Interval,C,Soil,Initial_pH,198,Soil,pH,6.5–<7.5,6.5,7.5,3,1,,Pb,IPH,Interval,Initial_pH
+C.Pb.Soil.IPH.Interval,C,Soil,Initial_pH,198,Soil,pH,≥7.5,7.5,,4,1,,Pb,IPH,Interval,Initial_pH
+C.Pb.Soil.RT.Interval,C,Soil,Reaction_Time,199,Soil,d,<1,,1,1,1,,Pb,RT,Interval,Time_d
+C.Pb.Soil.RT.Interval,C,Soil,Reaction_Time,199,Soil,d,1–<7,1,7,2,1,,Pb,RT,Interval,Time_d
+C.Pb.Soil.RT.Interval,C,Soil,Reaction_Time,199,Soil,d,7–<30,7,30,3,1,,Pb,RT,Interval,Time_d
+C.Pb.Soil.RT.Interval,C,Soil,Reaction_Time,199,Soil,d,30–<90,30,90,4,1,,Pb,RT,Interval,Time_d
+C.Pb.Soil.RT.Interval,C,Soil,Reaction_Time,199,Soil,d,≥90,90,,5,1,,Pb,RT,Interval,Time_d
+C.Pb.Soil.SMO.Interval,C,Soil,Soil_Moisture,200,Soil,%WHC,<60,,60,1,1,,Pb,SMO,Interval,Moisture_WHCPct
+C.Pb.Soil.SMO.Interval,C,Soil,Soil_Moisture,200,Soil,%WHC,60–<70,60,70,2,1,,Pb,SMO,Interval,Moisture_WHCPct
+C.Pb.Soil.SMO.Interval,C,Soil,Soil_Moisture,200,Soil,%WHC,≥70,70,,3,1,,Pb,SMO,Interval,Moisture_WHCPct
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,15,15.0,15.0,1,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,20,20.0,20.0,2,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,23,23.0,23.0,3,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,25,25.0,25.0,4,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,28,28.0,28.0,5,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,30,30.0,30.0,6,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.TEMP.Interval,C,Soil,Experimental_Temperature,201,Soil,°C,35,35.0,35.0,7,1,,Pb,TEMP,Interval,Experimental_Temperature
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,<0.5,,0.5,1,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,0.5–<1,0.5,1,2,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,1–<2,1,2,3,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,2–<3,2,3,4,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,3–<5,3,5,5,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.MC.Interval,C,Soil,Material_Concentration,202,Soil,g/100 g soil,≥5,5,,6,1,,Pb,MC,Interval,Dose_numeric
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.d314534d,C,Soil,Initial_Concentration,203,Soil | Measured soil total,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.15b32486,C,Soil,Initial_Concentration,204,Soil | Nominal soil spike,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.ec7e3cf6,C,Soil,Initial_Concentration,205,Soil | Measured soil Cr(VI),mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,<1,,1,1,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,1–<10,1,10,2,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,10–<50,10,50,3,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,50–<200,50,200,4,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,200–<500,200,500,5,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.33c25744,C,Soil,Initial_Concentration,206,Soil | Unverified definition,mg/kg soil,≥500,500,,6,0,Initial concentration bases and units are not interchangeable,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,<1,,1,1,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,1–<10,1,10,2,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,10–<50,10,50,3,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,50–<200,50,200,4,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,200–<500,200,500,5,1,,Pb,C0,Interval,C0_mass_soil
+C.Pb.Soil.C0.Interval.6d630af3,C,Soil,Initial_Concentration,207,Soil | CaCl2-extractable soil Cd,mg/kg soil,≥500,500,,6,1,,Pb,C0,Interval,C0_mass_soil

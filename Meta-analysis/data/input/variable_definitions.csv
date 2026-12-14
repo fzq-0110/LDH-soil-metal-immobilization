@@ -1,0 +1,25 @@
+Factor,Field,Type,Unit
+Synthesis_Method,Synthesis_Method_std,cat,Category
+Intercalated_Ions,Intercalated_Ions_std,cat,Category
+Composite_Material_Type,Composite_Material_Type_std,cat,Category
+Divalent_Cation,Divalent_Cation_std,cat,Category
+Trivalent_Cation,Trivalent_Cation_std,cat,Category
+Divalent_Trivalent,Divalent_Trivalent,linear,MII:MIII
+Interlayer_Anion_Type,Interlayer_Anion_Type_std,cat,Category
+Specific_Surface_Area,Specific_Surface_Area,log,log10(m2/g)
+Pore_Volume,Pore_Volume,log,log10(cm3/g)
+Average_Pore_Diameter,Average_Pore_Diameter,log,log10(nm)
+Interlayer_Spacing,Interlayer_Spacing,linear,nm
+SYDX,Medium_3,cat,Category
+Material_Concentration,dose_adjust,linear,log10 dose centered within detailed medium
+Initial_Concentration,C0_mass_soil,log,log10(mg/kg soil)
+Initial_pH,Initial_pH,linear,pH
+Experimental_Temperature,Temperature_level,cat,Exact °C or ambient
+Competing_Ions,Competition_group_model,cat,Exclusive reported context
+Reaction_Time,time_log,linear,log10(days)
+Soil_Moisture,Moisture_WHCPct,linear,% WHC
+Metal,Metal,cat,Element
+Medium_2,Medium_2,cat,Category
+Initial_Concentration_Liquid,C0_mass_liquid,log,log10(mg/L liquid)
+Endpoint_family,Endpoint_family,cat,Documented endpoint family
+Publication_Year,year_c,linear,Year centered at 2024

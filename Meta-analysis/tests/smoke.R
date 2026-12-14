@@ -1,0 +1,12 @@
+if(.Platform$OS.type=='windows')invisible(try(Sys.setlocale('LC_CTYPE','.UTF-8'),silent=TRUE))
+# Syntax and formula checks, not a numerical audit of manuscript results.
+ff<-grep('^--file=',commandArgs(FALSE),value=TRUE)
+repo<-normalizePath(file.path(dirname(sub('^--file=','',ff[1])),'..'),winslash='/',mustWork=TRUE)
+files<-c(list.files(file.path(repo,'R'),pattern='\\.R$',full.names=TRUE),list.files(file.path(repo,'scripts'),pattern='\\.R$',full.names=TRUE))
+for(f in files)parse(f)
+e<-new.env(parent=globalenv());sys.source(file.path(repo,'R/01_effect_size_variance.R'),envir=e)
+stopifnot(e$ie_residual(10,4)==.6,abs(e$ie_variance_sd(10,4,1,2,5,5)-.00832)<1e-12)
+stopifnot(abs(e$ie_variance_se(10,4,1/sqrt(5),2/sqrt(5))-.00832)<1e-12)
+stopifnot(is.na(e$ie_residual(0,4)),e$ie_residual(10,12)<0,e$ie_variance_sd(10,0,0,0,3,3)==0)
+stopifnot(identical(e$capacity_to_residual(10,0,2,.5),list(ck=10,t=9)),abs(e$ie_reported_se_variance(5,TRUE)-.0025)<1e-12)
+cat('Parsed',length(files),'R scripts; basic IE, SD/SE, scale, and mass-balance checks passed.\n')

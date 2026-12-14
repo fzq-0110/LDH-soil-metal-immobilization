@@ -1,0 +1,3183 @@
+Observation_ID,Article_ID,Endpoint_operation,IE_path
+ID001_row2,1,Unknown,Unknown
+ID001_row3,1,CaCl2,Residual or extractable concentration
+ID001_row4,1,Unknown,Unknown
+ID001_row5,1,CaCl2,Residual or extractable concentration
+ID001_row6,1,Unknown,Unknown
+ID001_row7,1,Unknown,Unknown
+ID001_row8,1,Unknown,Unknown
+ID001_row9,1,Unknown,Unknown
+ID001_row10,1,Unknown,Unknown
+ID001_row11,1,CaCl2,Residual or extractable concentration
+ID001_row12,1,Unknown,Unknown
+ID001_row13,1,Unknown,Unknown
+ID001_row14,1,Unknown,Unknown
+ID001_row15,1,Unknown,Unknown
+ID001_row16,1,Soil-water extract outcome,Residual or extractable concentration
+ID001_row17,1,CaCl2,Residual or extractable concentration
+ID002_row18,2,DTPA,Residual or extractable concentration
+ID002_row19,2,DTPA,Residual or extractable concentration
+ID002_row20,2,DTPA,Residual or extractable concentration
+ID002_row21,2,DTPA,Residual or extractable concentration
+ID002_row22,2,DTPA,Residual or extractable concentration
+ID002_row23,2,DTPA,Residual or extractable concentration
+ID002_row24,2,DTPA,Residual or extractable concentration
+ID002_row25,2,DTPA,Residual or extractable concentration
+ID002_row26,2,DTPA,Residual or extractable concentration
+ID002_row27,2,DTPA,Residual or extractable concentration
+ID002_row28,2,DTPA,Residual or extractable concentration
+ID002_row29,2,DTPA,Residual or extractable concentration
+ID003_row30,3,Unknown,Unknown
+ID003_row31,3,Unknown,Unknown
+ID003_row32,3,Unknown,Unknown
+ID003_row33,3,Unknown,Unknown
+ID003_row34,3,Unknown,Unknown
+ID003_row35,3,Unknown,Unknown
+ID003_row36,3,Unknown,Unknown
+ID003_row37,3,Unknown,Unknown
+ID003_row38,3,Unknown,Unknown
+ID003_row39,3,Unknown,Unknown
+ID003_row40,3,Unknown,Unknown
+ID003_row41,3,Unknown,Unknown
+ID003_row42,3,Unknown,Unknown
+ID003_row43,3,Unknown,Unknown
+ID003_row44,3,Unknown,Unknown
+ID003_row45,3,Unknown,Unknown
+ID003_row46,3,Unknown,Unknown
+ID003_row47,3,Unknown,Unknown
+ID003_row48,3,Unknown,Unknown
+ID003_row49,3,Unknown,Unknown
+ID003_row50,3,Unknown,Unknown
+ID003_row51,3,Unknown,Unknown
+ID003_row52,3,Unknown,Unknown
+ID003_row53,3,Unknown,Unknown
+ID003_row54,3,Unknown,Unknown
+ID003_row55,3,Unknown,Unknown
+ID003_row56,3,Unknown,Unknown
+ID003_row57,3,Unknown,Unknown
+ID003_row58,3,Unknown,Unknown
+ID003_row59,3,Unknown,Unknown
+ID003_row60,3,Unknown,Unknown
+ID003_row61,3,Unknown,Unknown
+ID003_row62,3,Unknown,Unknown
+ID003_row63,3,Unknown,Unknown
+ID003_row64,3,Unknown,Unknown
+ID003_row65,3,Unknown,Unknown
+ID003_row66,3,Unknown,Unknown
+ID003_row67,3,Unknown,Unknown
+ID003_row68,3,Unknown,Unknown
+ID003_row69,3,Unknown,Unknown
+ID003_row70,3,Unknown,Unknown
+ID003_row71,3,Unknown,Unknown
+ID003_row72,3,Unknown,Unknown
+ID005_row73,5,Unknown,Unknown
+ID005_row74,5,Aqueous outcome,Directly reported IE
+ID005_row75,5,Unknown,Unknown
+ID005_row76,5,Unknown,Unknown
+ID005_row77,5,Unknown,Unknown
+ID005_row78,5,Unknown,Unknown
+ID005_row79,5,Unknown,Unknown
+ID005_row80,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row81,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row82,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row83,5,Aqueous outcome,Directly reported IE
+ID005_row84,5,Unknown,Unknown
+ID005_row85,5,Unknown,Unknown
+ID005_row86,5,Aqueous outcome,Directly reported IE
+ID005_row87,5,Unknown,Unknown
+ID005_row88,5,Unknown,Unknown
+ID005_row89,5,Unknown,Unknown
+ID005_row90,5,Unknown,Unknown
+ID005_row91,5,Unknown,Unknown
+ID005_row92,5,Unknown,Unknown
+ID005_row93,5,Unknown,Unknown
+ID005_row94,5,Unknown,Unknown
+ID005_row95,5,Unknown,Unknown
+ID005_row96,5,Unknown,Unknown
+ID005_row97,5,Unknown,Unknown
+ID005_row98,5,Unknown,Unknown
+ID005_row99,5,Unknown,Unknown
+ID005_row100,5,Unknown,Unknown
+ID005_row101,5,Unknown,Unknown
+ID005_row102,5,Unknown,Unknown
+ID005_row103,5,Unknown,Unknown
+ID005_row104,5,Unknown,Unknown
+ID005_row105,5,Unknown,Unknown
+ID005_row106,5,Unknown,Unknown
+ID005_row107,5,Unknown,Unknown
+ID005_row108,5,Unknown,Unknown
+ID005_row109,5,Unknown,Unknown
+ID005_row110,5,Unknown,Unknown
+ID005_row111,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row112,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row113,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row114,5,Unknown,Unknown
+ID005_row115,5,Unknown,Unknown
+ID005_row116,5,Unknown,Unknown
+ID005_row117,5,Unknown,Unknown
+ID005_row118,5,Unknown,Unknown
+ID005_row119,5,Unknown,Unknown
+ID005_row120,5,Unknown,Unknown
+ID005_row121,5,Unknown,Unknown
+ID005_row122,5,Unknown,Unknown
+ID005_row123,5,Unknown,Unknown
+ID005_row124,5,Unknown,Unknown
+ID005_row125,5,Unknown,Unknown
+ID005_row126,5,Unknown,Unknown
+ID005_row127,5,Unknown,Unknown
+ID005_row128,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row129,5,Multiple procedures documented; target not resolved,Unknown
+ID005_row130,5,Multiple procedures documented; target not resolved,Unknown
+ID006_row131,6,Unknown,Unknown
+ID006_row132,6,Sequential fraction,Other identifiable endpoint
+ID006_row133,6,Sequential fraction,Other identifiable endpoint
+ID006_row134,6,Sequential fraction,Other identifiable endpoint
+ID006_row135,6,Sequential fraction,Other identifiable endpoint
+ID006_row136,6,Sequential fraction,Other identifiable endpoint
+ID006_row137,6,Sequential fraction,Other identifiable endpoint
+ID006_row138,6,Sequential fraction,Other identifiable endpoint
+ID006_row139,6,Sequential fraction,Other identifiable endpoint
+ID006_row140,6,Sequential fraction,Other identifiable endpoint
+ID006_row141,6,Sequential fraction,Other identifiable endpoint
+ID006_row142,6,Sequential fraction,Other identifiable endpoint
+ID006_row143,6,Sequential fraction,Other identifiable endpoint
+ID006_row144,6,Sequential fraction,Other identifiable endpoint
+ID006_row145,6,Sequential fraction,Other identifiable endpoint
+ID006_row146,6,Sequential fraction,Other identifiable endpoint
+ID006_row147,6,Sequential fraction,Other identifiable endpoint
+ID006_row148,6,Sequential fraction,Other identifiable endpoint
+ID006_row149,6,Sequential fraction,Other identifiable endpoint
+ID006_row150,6,Other documented,Other identifiable endpoint
+ID006_row151,6,Sequential fraction,Other identifiable endpoint
+ID006_row152,6,Sequential fraction,Other identifiable endpoint
+ID006_row153,6,Sequential fraction,Other identifiable endpoint
+ID006_row154,6,Sequential fraction,Other identifiable endpoint
+ID006_row155,6,Sequential fraction,Other identifiable endpoint
+ID006_row156,6,Sequential fraction,Other identifiable endpoint
+ID007_row157,7,Unknown,Unknown
+ID007_row158,7,Unknown,Unknown
+ID007_row159,7,Unknown,Unknown
+ID007_row160,7,Unknown,Unknown
+ID007_row161,7,Unknown,Unknown
+ID007_row162,7,Unknown,Unknown
+ID008_row163,8,Unknown,Unknown
+ID008_row164,8,Unknown,Unknown
+ID008_row165,8,Unknown,Unknown
+ID008_row166,8,Unknown,Unknown
+ID008_row167,8,Unknown,Unknown
+ID008_row168,8,Unknown,Unknown
+ID008_row169,8,Unknown,Unknown
+ID008_row170,8,Unknown,Unknown
+ID008_row171,8,Unknown,Unknown
+ID008_row172,8,Unknown,Unknown
+ID008_row173,8,Unknown,Unknown
+ID008_row174,8,Unknown,Unknown
+ID008_row175,8,Unknown,Unknown
+ID008_row176,8,Unknown,Unknown
+ID008_row177,8,Unknown,Unknown
+ID008_row178,8,Unknown,Unknown
+ID008_row179,8,Unknown,Unknown
+ID008_row180,8,Unknown,Unknown
+ID008_row181,8,Unknown,Unknown
+ID008_row182,8,Unknown,Unknown
+ID008_row183,8,Unknown,Unknown
+ID008_row184,8,Unknown,Unknown
+ID008_row185,8,Unknown,Unknown
+ID008_row186,8,Unknown,Unknown
+ID008_row187,8,Unknown,Unknown
+ID008_row188,8,Unknown,Unknown
+ID008_row189,8,Unknown,Unknown
+ID008_row190,8,Unknown,Unknown
+ID008_row191,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row192,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row193,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row194,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row195,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row196,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row197,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row198,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row199,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row200,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row201,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row202,8,Multiple procedures documented; target not resolved,Unknown
+ID008_row203,8,Unknown,Unknown
+ID008_row204,8,Unknown,Unknown
+ID008_row205,8,Unknown,Unknown
+ID008_row206,8,Unknown,Unknown
+ID008_row207,8,Unknown,Unknown
+ID008_row208,8,Unknown,Unknown
+ID008_row209,8,Unknown,Unknown
+ID008_row210,8,Unknown,Unknown
+ID008_row211,8,Unknown,Unknown
+ID008_row212,8,Unknown,Unknown
+ID008_row213,8,Unknown,Unknown
+ID008_row214,8,Unknown,Unknown
+ID008_row215,8,Unknown,Unknown
+ID008_row216,8,Unknown,Unknown
+ID008_row217,8,Unknown,Unknown
+ID008_row218,8,Unknown,Unknown
+ID008_row219,8,Unknown,Unknown
+ID008_row220,8,Unknown,Unknown
+ID008_row221,8,Unknown,Unknown
+ID008_row222,8,Unknown,Unknown
+ID008_row223,8,Unknown,Unknown
+ID008_row224,8,Unknown,Unknown
+ID008_row225,8,Unknown,Unknown
+ID008_row226,8,Unknown,Unknown
+ID008_row227,8,Unknown,Unknown
+ID008_row228,8,Unknown,Unknown
+ID008_row229,8,Unknown,Unknown
+ID008_row230,8,Unknown,Unknown
+ID008_row231,8,Unknown,Unknown
+ID008_row232,8,Unknown,Unknown
+ID008_row233,8,Unknown,Unknown
+ID008_row234,8,Unknown,Unknown
+ID008_row235,8,Unknown,Unknown
+ID008_row236,8,Unknown,Unknown
+ID008_row237,8,Unknown,Unknown
+ID008_row238,8,Unknown,Unknown
+ID008_row239,8,Unknown,Unknown
+ID008_row240,8,Unknown,Unknown
+ID008_row241,8,Unknown,Unknown
+ID008_row242,8,Unknown,Unknown
+ID009_row243,9,Unknown,Unknown
+ID009_row244,9,Unknown,Unknown
+ID009_row245,9,Unknown,Unknown
+ID009_row246,9,Unknown,Unknown
+ID009_row247,9,Unknown,Unknown
+ID009_row248,9,Unknown,Unknown
+ID009_row249,9,Unknown,Unknown
+ID009_row250,9,Unknown,Unknown
+ID009_row251,9,Unknown,Unknown
+ID009_row252,9,Unknown,Unknown
+ID009_row253,9,Unknown,Unknown
+ID009_row254,9,Unknown,Unknown
+ID009_row255,9,Unknown,Unknown
+ID009_row256,9,Unknown,Unknown
+ID009_row257,9,Unknown,Unknown
+ID009_row258,9,Unknown,Unknown
+ID009_row259,9,Unknown,Unknown
+ID009_row260,9,Unknown,Unknown
+ID009_row261,9,Unknown,Unknown
+ID009_row262,9,Unknown,Unknown
+ID009_row263,9,Unknown,Unknown
+ID009_row264,9,Unknown,Unknown
+ID009_row265,9,Unknown,Unknown
+ID009_row266,9,Unknown,Unknown
+ID009_row267,9,Unknown,Unknown
+ID009_row268,9,Unknown,Unknown
+ID009_row269,9,Unknown,Unknown
+ID009_row270,9,Unknown,Unknown
+ID009_row271,9,Unknown,Unknown
+ID009_row272,9,Unknown,Unknown
+ID009_row273,9,Unknown,Unknown
+ID009_row274,9,Unknown,Unknown
+ID009_row275,9,Unknown,Unknown
+ID009_row276,9,Unknown,Unknown
+ID009_row277,9,Unknown,Unknown
+ID009_row278,9,Unknown,Unknown
+ID009_row279,9,Unknown,Unknown
+ID009_row280,9,Unknown,Unknown
+ID009_row281,9,Unknown,Unknown
+ID009_row282,9,Unknown,Unknown
+ID009_row283,9,Unknown,Unknown
+ID009_row284,9,Unknown,Unknown
+ID009_row285,9,Unknown,Unknown
+ID009_row286,9,Unknown,Unknown
+ID009_row287,9,Unknown,Unknown
+ID009_row288,9,Unknown,Unknown
+ID009_row289,9,Unknown,Unknown
+ID009_row290,9,Unknown,Unknown
+ID009_row291,9,Unknown,Unknown
+ID009_row292,9,Unknown,Unknown
+ID010_row293,10,Unknown,Unknown
+ID010_row294,10,Unknown,Unknown
+ID010_row295,10,Unknown,Unknown
+ID010_row296,10,Unknown,Unknown
+ID010_row297,10,Unknown,Unknown
+ID010_row298,10,Unknown,Unknown
+ID010_row299,10,Unknown,Unknown
+ID010_row300,10,Unknown,Unknown
+ID010_row301,10,Unknown,Unknown
+ID010_row302,10,Unknown,Unknown
+ID010_row303,10,Unknown,Unknown
+ID010_row304,10,Unknown,Unknown
+ID010_row305,10,Unknown,Unknown
+ID010_row306,10,Unknown,Unknown
+ID010_row307,10,Unknown,Unknown
+ID010_row308,10,Unknown,Unknown
+ID010_row309,10,Unknown,Unknown
+ID010_row310,10,Unknown,Unknown
+ID010_row311,10,Unknown,Unknown
+ID010_row312,10,Unknown,Unknown
+ID010_row313,10,Unknown,Unknown
+ID010_row314,10,Unknown,Unknown
+ID010_row315,10,Unknown,Unknown
+ID010_row316,10,Unknown,Unknown
+ID010_row317,10,Unknown,Unknown
+ID010_row318,10,Unknown,Unknown
+ID010_row319,10,Unknown,Unknown
+ID011_row320,11,Unknown,Unknown
+ID011_row321,11,TCLP,Residual or extractable concentration
+ID012_row322,12,Unknown,Unknown
+ID012_row323,12,Unknown,Unknown
+ID013_row324,13,Unknown,Unknown
+ID013_row325,13,Unknown,Unknown
+ID013_row326,13,Unknown,Unknown
+ID013_row327,13,Unknown,Unknown
+ID013_row328,13,Unknown,Unknown
+ID013_row329,13,Unknown,Unknown
+ID013_row330,13,Unknown,Unknown
+ID013_row331,13,Unknown,Unknown
+ID013_row332,13,Unknown,Unknown
+ID013_row333,13,Unknown,Unknown
+ID013_row334,13,Unknown,Unknown
+ID013_row335,13,Unknown,Unknown
+ID013_row336,13,Unknown,Unknown
+ID013_row337,13,Unknown,Unknown
+ID013_row338,13,Unknown,Unknown
+ID013_row339,13,Unknown,Unknown
+ID013_row340,13,Unknown,Unknown
+ID013_row341,13,Unknown,Unknown
+ID013_row342,13,Unknown,Unknown
+ID013_row343,13,Unknown,Unknown
+ID013_row344,13,Unknown,Unknown
+ID013_row345,13,Unknown,Unknown
+ID014_row346,14,Unknown,Unknown
+ID014_row347,14,CaCl2,Residual or extractable concentration
+ID014_row348,14,CaCl2,Residual or extractable concentration
+ID014_row349,14,CaCl2,Residual or extractable concentration
+ID014_row350,14,CaCl2,Residual or extractable concentration
+ID014_row351,14,CaCl2,Residual or extractable concentration
+ID014_row352,14,CaCl2,Residual or extractable concentration
+ID014_row353,14,CaCl2,Residual or extractable concentration
+ID014_row354,14,CaCl2,Residual or extractable concentration
+ID014_row355,14,CaCl2,Residual or extractable concentration
+ID014_row356,14,CaCl2,Residual or extractable concentration
+ID014_row357,14,CaCl2,Residual or extractable concentration
+ID014_row358,14,CaCl2,Residual or extractable concentration
+ID014_row359,14,CaCl2,Residual or extractable concentration
+ID014_row360,14,CaCl2,Residual or extractable concentration
+ID014_row361,14,CaCl2,Residual or extractable concentration
+ID014_row362,14,CaCl2,Residual or extractable concentration
+ID014_row363,14,CaCl2,Residual or extractable concentration
+ID015_row364,15,TCLP,Residual or extractable concentration
+ID015_row365,15,TCLP,Residual or extractable concentration
+ID015_row366,15,TCLP,Residual or extractable concentration
+ID015_row367,15,TCLP,Residual or extractable concentration
+ID015_row368,15,TCLP,Residual or extractable concentration
+ID015_row369,15,TCLP,Residual or extractable concentration
+ID015_row370,15,TCLP,Residual or extractable concentration
+ID015_row371,15,TCLP,Residual or extractable concentration
+ID015_row372,15,TCLP,Residual or extractable concentration
+ID015_row373,15,TCLP,Residual or extractable concentration
+ID015_row374,15,TCLP,Residual or extractable concentration
+ID015_row375,15,TCLP,Residual or extractable concentration
+ID015_row376,15,TCLP,Residual or extractable concentration
+ID015_row377,15,TCLP,Residual or extractable concentration
+ID015_row378,15,TCLP,Residual or extractable concentration
+ID015_row379,15,TCLP,Residual or extractable concentration
+ID015_row380,15,TCLP,Residual or extractable concentration
+ID015_row381,15,TCLP,Residual or extractable concentration
+ID015_row382,15,TCLP,Residual or extractable concentration
+ID015_row383,15,TCLP,Residual or extractable concentration
+ID015_row384,15,TCLP,Residual or extractable concentration
+ID015_row385,15,TCLP,Residual or extractable concentration
+ID015_row386,15,TCLP,Residual or extractable concentration
+ID015_row387,15,TCLP,Residual or extractable concentration
+ID015_row388,15,TCLP,Residual or extractable concentration
+ID015_row389,15,TCLP,Residual or extractable concentration
+ID015_row390,15,TCLP,Residual or extractable concentration
+ID015_row391,15,TCLP,Residual or extractable concentration
+ID015_row392,15,TCLP,Residual or extractable concentration
+ID015_row393,15,TCLP,Residual or extractable concentration
+ID015_row394,15,TCLP,Residual or extractable concentration
+ID015_row395,15,TCLP,Residual or extractable concentration
+ID015_row396,15,TCLP,Residual or extractable concentration
+ID015_row397,15,TCLP,Residual or extractable concentration
+ID015_row398,15,TCLP,Residual or extractable concentration
+ID015_row399,15,TCLP,Residual or extractable concentration
+ID015_row400,15,TCLP,Residual or extractable concentration
+ID015_row401,15,TCLP,Residual or extractable concentration
+ID015_row402,15,TCLP,Residual or extractable concentration
+ID015_row403,15,TCLP,Residual or extractable concentration
+ID015_row404,15,TCLP,Residual or extractable concentration
+ID015_row405,15,TCLP,Residual or extractable concentration
+ID015_row406,15,TCLP,Residual or extractable concentration
+ID015_row407,15,TCLP,Residual or extractable concentration
+ID015_row408,15,TCLP,Residual or extractable concentration
+ID015_row409,15,TCLP,Residual or extractable concentration
+ID015_row410,15,TCLP,Residual or extractable concentration
+ID015_row411,15,TCLP,Residual or extractable concentration
+ID015_row412,15,TCLP,Residual or extractable concentration
+ID015_row413,15,TCLP,Residual or extractable concentration
+ID015_row414,15,TCLP,Residual or extractable concentration
+ID015_row415,15,TCLP,Residual or extractable concentration
+ID015_row416,15,TCLP,Residual or extractable concentration
+ID015_row417,15,Unknown,Unknown
+ID016_row418,16,Unknown,Unknown
+ID016_row419,16,Unknown,Unknown
+ID016_row420,16,Unknown,Unknown
+ID016_row421,16,Unknown,Unknown
+ID016_row422,16,Unknown,Unknown
+ID016_row423,16,Unknown,Unknown
+ID016_row424,16,Unknown,Unknown
+ID016_row425,16,Unknown,Unknown
+ID016_row426,16,Unknown,Unknown
+ID016_row427,16,Unknown,Unknown
+ID016_row428,16,Unknown,Unknown
+ID016_row429,16,Unknown,Unknown
+ID016_row430,16,Unknown,Unknown
+ID016_row431,16,Unknown,Unknown
+ID016_row432,16,Unknown,Unknown
+ID016_row433,16,Unknown,Unknown
+ID016_row434,16,Unknown,Unknown
+ID016_row435,16,Unknown,Unknown
+ID017_row436,17,Unknown,Unknown
+ID017_row437,17,Unknown,Unknown
+ID017_row438,17,Unknown,Unknown
+ID017_row439,17,Unknown,Unknown
+ID017_row440,17,Unknown,Unknown
+ID017_row441,17,Unknown,Unknown
+ID017_row442,17,Unknown,Unknown
+ID017_row443,17,Unknown,Unknown
+ID017_row444,17,Unknown,Unknown
+ID018_row445,18,Unknown,Unknown
+ID018_row446,18,TCLP,Residual or extractable concentration
+ID019_row447,19,Unknown,Unknown
+ID019_row448,19,Unknown,Unknown
+ID019_row449,19,Unknown,Unknown
+ID019_row450,19,Unknown,Unknown
+ID019_row451,19,Unknown,Unknown
+ID019_row452,19,Unknown,Unknown
+ID022_row453,22,Unknown,Unknown
+ID022_row454,22,Unknown,Unknown
+ID022_row455,22,Unknown,Unknown
+ID022_row456,22,Unknown,Unknown
+ID022_row457,22,Unknown,Unknown
+ID022_row458,22,Unknown,Unknown
+ID022_row459,22,Unknown,Unknown
+ID022_row460,22,Unknown,Unknown
+ID022_row461,22,Unknown,Unknown
+ID022_row462,22,Unknown,Unknown
+ID022_row463,22,Unknown,Unknown
+ID022_row464,22,Unknown,Unknown
+ID022_row465,22,Unknown,Unknown
+ID022_row466,22,Unknown,Unknown
+ID022_row467,22,Unknown,Unknown
+ID022_row468,22,Unknown,Unknown
+ID022_row469,22,Unknown,Unknown
+ID022_row470,22,Unknown,Unknown
+ID022_row471,22,Unknown,Unknown
+ID022_row472,22,Unknown,Unknown
+ID022_row473,22,Unknown,Unknown
+ID022_row474,22,Unknown,Unknown
+ID022_row475,22,Unknown,Unknown
+ID022_row476,22,Unknown,Unknown
+ID022_row477,22,Unknown,Unknown
+ID022_row478,22,Unknown,Unknown
+ID022_row479,22,Unknown,Unknown
+ID022_row480,22,Unknown,Unknown
+ID022_row481,22,Unknown,Unknown
+ID022_row482,22,Unknown,Unknown
+ID022_row483,22,Unknown,Unknown
+ID022_row484,22,Unknown,Unknown
+ID022_row485,22,Unknown,Unknown
+ID022_row486,22,Unknown,Unknown
+ID022_row487,22,Unknown,Unknown
+ID022_row488,22,Unknown,Unknown
+ID022_row489,22,Unknown,Unknown
+ID022_row490,22,Unknown,Unknown
+ID022_row491,22,Unknown,Unknown
+ID022_row492,22,Unknown,Unknown
+ID022_row493,22,Unknown,Unknown
+ID022_row494,22,Unknown,Unknown
+ID022_row495,22,Unknown,Unknown
+ID022_row496,22,Unknown,Unknown
+ID022_row497,22,Unknown,Unknown
+ID022_row498,22,Unknown,Unknown
+ID022_row499,22,Unknown,Unknown
+ID022_row500,22,Unknown,Unknown
+ID022_row501,22,Unknown,Unknown
+ID022_row502,22,Unknown,Unknown
+ID022_row503,22,Unknown,Unknown
+ID023_row504,23,Unknown,Unknown
+ID023_row505,23,Unknown,Unknown
+ID023_row506,23,Unknown,Unknown
+ID023_row507,23,Unknown,Unknown
+ID023_row508,23,Unknown,Unknown
+ID023_row509,23,Unknown,Unknown
+ID023_row510,23,Unknown,Unknown
+ID023_row511,23,Unknown,Unknown
+ID023_row512,23,Unknown,Unknown
+ID023_row513,23,Unknown,Unknown
+ID023_row514,23,Unknown,Unknown
+ID023_row515,23,Unknown,Unknown
+ID023_row516,23,Unknown,Unknown
+ID023_row517,23,Unknown,Unknown
+ID023_row518,23,Unknown,Unknown
+ID023_row519,23,Unknown,Unknown
+ID023_row520,23,Unknown,Unknown
+ID023_row521,23,Unknown,Unknown
+ID023_row522,23,Unknown,Unknown
+ID023_row523,23,Unknown,Unknown
+ID023_row524,23,Unknown,Unknown
+ID023_row525,23,Unknown,Unknown
+ID023_row526,23,Unknown,Unknown
+ID023_row527,23,Unknown,Unknown
+ID023_row528,23,Unknown,Unknown
+ID023_row529,23,Unknown,Unknown
+ID023_row530,23,Unknown,Unknown
+ID023_row531,23,Unknown,Unknown
+ID023_row532,23,Unknown,Unknown
+ID023_row533,23,Unknown,Unknown
+ID023_row534,23,Unknown,Unknown
+ID023_row535,23,Unknown,Unknown
+ID023_row536,23,Unknown,Unknown
+ID023_row537,23,Unknown,Unknown
+ID023_row538,23,Unknown,Unknown
+ID023_row539,23,Unknown,Unknown
+ID023_row540,23,Unknown,Unknown
+ID023_row541,23,Unknown,Unknown
+ID023_row542,23,Unknown,Unknown
+ID023_row543,23,Unknown,Unknown
+ID023_row544,23,Unknown,Unknown
+ID023_row545,23,Unknown,Unknown
+ID023_row546,23,Unknown,Unknown
+ID023_row547,23,Unknown,Unknown
+ID023_row548,23,Unknown,Unknown
+ID023_row549,23,Unknown,Unknown
+ID023_row550,23,Unknown,Unknown
+ID023_row551,23,Unknown,Unknown
+ID023_row552,23,Unknown,Unknown
+ID023_row553,23,Unknown,Unknown
+ID023_row554,23,Unknown,Unknown
+ID023_row555,23,Unknown,Unknown
+ID023_row556,23,Unknown,Unknown
+ID023_row557,23,Unknown,Unknown
+ID023_row558,23,Unknown,Unknown
+ID023_row559,23,Unknown,Unknown
+ID023_row560,23,Unknown,Unknown
+ID023_row561,23,Unknown,Unknown
+ID023_row562,23,Unknown,Unknown
+ID023_row563,23,Unknown,Unknown
+ID023_row564,23,Unknown,Unknown
+ID023_row565,23,Unknown,Unknown
+ID023_row566,23,Unknown,Unknown
+ID023_row567,23,Unknown,Unknown
+ID023_row568,23,Unknown,Unknown
+ID023_row569,23,Unknown,Unknown
+ID023_row570,23,Unknown,Unknown
+ID023_row571,23,Unknown,Unknown
+ID023_row572,23,Unknown,Unknown
+ID023_row573,23,Unknown,Unknown
+ID023_row574,23,Unknown,Unknown
+ID023_row575,23,Unknown,Unknown
+ID023_row576,23,Unknown,Unknown
+ID023_row577,23,Unknown,Unknown
+ID023_row578,23,Unknown,Unknown
+ID023_row579,23,Unknown,Unknown
+ID023_row580,23,Unknown,Unknown
+ID023_row581,23,Unknown,Unknown
+ID023_row582,23,Unknown,Unknown
+ID023_row583,23,Unknown,Unknown
+ID023_row584,23,Unknown,Unknown
+ID023_row585,23,Unknown,Unknown
+ID023_row586,23,Unknown,Unknown
+ID023_row587,23,Unknown,Unknown
+ID023_row588,23,Unknown,Unknown
+ID023_row589,23,Unknown,Unknown
+ID023_row590,23,Unknown,Unknown
+ID023_row591,23,Unknown,Unknown
+ID023_row592,23,Unknown,Unknown
+ID023_row593,23,Unknown,Unknown
+ID023_row594,23,Unknown,Unknown
+ID023_row595,23,Unknown,Unknown
+ID023_row596,23,Unknown,Unknown
+ID023_row597,23,Unknown,Unknown
+ID023_row598,23,Unknown,Unknown
+ID023_row599,23,Unknown,Unknown
+ID023_row600,23,Unknown,Unknown
+ID023_row601,23,Unknown,Unknown
+ID023_row602,23,Unknown,Unknown
+ID024_row603,24,Unknown,Unknown
+ID024_row604,24,Unknown,Unknown
+ID024_row605,24,Unknown,Unknown
+ID024_row606,24,Unknown,Unknown
+ID024_row607,24,Unknown,Unknown
+ID024_row608,24,Unknown,Unknown
+ID024_row609,24,Unknown,Unknown
+ID024_row610,24,Unknown,Unknown
+ID024_row611,24,Unknown,Unknown
+ID024_row612,24,Unknown,Unknown
+ID024_row613,24,Unknown,Unknown
+ID024_row614,24,Unknown,Unknown
+ID024_row615,24,Unknown,Unknown
+ID024_row616,24,Unknown,Unknown
+ID024_row617,24,Unknown,Unknown
+ID024_row618,24,Unknown,Unknown
+ID024_row619,24,Unknown,Unknown
+ID024_row620,24,Unknown,Unknown
+ID024_row621,24,Unknown,Unknown
+ID024_row622,24,Unknown,Unknown
+ID024_row623,24,Unknown,Unknown
+ID024_row624,24,Unknown,Unknown
+ID024_row625,24,Unknown,Unknown
+ID024_row626,24,Unknown,Unknown
+ID024_row627,24,Unknown,Unknown
+ID024_row628,24,Unknown,Unknown
+ID024_row629,24,Unknown,Unknown
+ID024_row630,24,Unknown,Unknown
+ID024_row631,24,Unknown,Unknown
+ID024_row632,24,Unknown,Unknown
+ID024_row633,24,Unknown,Unknown
+ID024_row634,24,Unknown,Unknown
+ID024_row635,24,Unknown,Unknown
+ID024_row636,24,Unknown,Unknown
+ID024_row637,24,Unknown,Unknown
+ID024_row638,24,Unknown,Unknown
+ID024_row639,24,Unknown,Unknown
+ID024_row640,24,Unknown,Unknown
+ID024_row641,24,Unknown,Unknown
+ID024_row642,24,Unknown,Unknown
+ID024_row643,24,Unknown,Unknown
+ID024_row644,24,Unknown,Unknown
+ID024_row645,24,Unknown,Unknown
+ID024_row646,24,Unknown,Unknown
+ID024_row647,24,Unknown,Unknown
+ID024_row648,24,Unknown,Unknown
+ID024_row649,24,Unknown,Unknown
+ID024_row650,24,Unknown,Unknown
+ID024_row651,24,Unknown,Unknown
+ID024_row652,24,Unknown,Unknown
+ID024_row653,24,Unknown,Unknown
+ID024_row654,24,Unknown,Unknown
+ID024_row655,24,Unknown,Unknown
+ID024_row656,24,Unknown,Unknown
+ID024_row657,24,Unknown,Unknown
+ID024_row658,24,Unknown,Unknown
+ID024_row659,24,Unknown,Unknown
+ID024_row660,24,Unknown,Unknown
+ID024_row661,24,Unknown,Unknown
+ID024_row662,24,Unknown,Unknown
+ID024_row663,24,Unknown,Unknown
+ID024_row664,24,Unknown,Unknown
+ID024_row665,24,Unknown,Unknown
+ID024_row666,24,Unknown,Unknown
+ID026_row667,26,Unknown,Unknown
+ID026_row668,26,Unknown,Unknown
+ID026_row669,26,Unknown,Unknown
+ID026_row670,26,Unknown,Unknown
+ID026_row671,26,Unknown,Unknown
+ID026_row672,26,Unknown,Unknown
+ID026_row673,26,Unknown,Unknown
+ID026_row674,26,Unknown,Unknown
+ID026_row675,26,Unknown,Unknown
+ID026_row676,26,Unknown,Unknown
+ID026_row677,26,Unknown,Unknown
+ID026_row678,26,Unknown,Unknown
+ID026_row679,26,Unknown,Unknown
+ID026_row680,26,Unknown,Unknown
+ID026_row681,26,Unknown,Unknown
+ID026_row682,26,Unknown,Unknown
+ID027_row683,27,Unknown,Unknown
+ID027_row684,27,Unknown,Unknown
+ID027_row685,27,Unknown,Unknown
+ID027_row686,27,Unknown,Unknown
+ID027_row687,27,Unknown,Unknown
+ID027_row688,27,Unknown,Unknown
+ID027_row689,27,Unknown,Unknown
+ID027_row690,27,Unknown,Unknown
+ID027_row691,27,Unknown,Unknown
+ID027_row692,27,Unknown,Unknown
+ID027_row693,27,Unknown,Unknown
+ID027_row694,27,Unknown,Unknown
+ID027_row695,27,Unknown,Unknown
+ID027_row696,27,Unknown,Unknown
+ID027_row697,27,Unknown,Unknown
+ID027_row698,27,Unknown,Unknown
+ID027_row699,27,Unknown,Unknown
+ID027_row700,27,Unknown,Unknown
+ID027_row701,27,Unknown,Unknown
+ID027_row702,27,Unknown,Unknown
+ID027_row703,27,Unknown,Unknown
+ID027_row704,27,Unknown,Unknown
+ID027_row705,27,Unknown,Unknown
+ID027_row706,27,Unknown,Unknown
+ID027_row707,27,Unknown,Unknown
+ID027_row708,27,Unknown,Unknown
+ID027_row709,27,Unknown,Unknown
+ID029_row710,29,Unknown,Unknown
+ID029_row711,29,Unknown,Unknown
+ID029_row712,29,Unknown,Unknown
+ID029_row713,29,Unknown,Unknown
+ID029_row714,29,Unknown,Unknown
+ID029_row715,29,Unknown,Unknown
+ID029_row716,29,Unknown,Unknown
+ID029_row717,29,Unknown,Unknown
+ID029_row718,29,Unknown,Unknown
+ID029_row719,29,Unknown,Unknown
+ID029_row720,29,Unknown,Unknown
+ID029_row721,29,Unknown,Unknown
+ID029_row722,29,Unknown,Unknown
+ID029_row723,29,Unknown,Unknown
+ID029_row724,29,Unknown,Unknown
+ID029_row725,29,Unknown,Unknown
+ID029_row726,29,Unknown,Unknown
+ID029_row727,29,Unknown,Unknown
+ID029_row728,29,Unknown,Unknown
+ID029_row729,29,Unknown,Unknown
+ID029_row730,29,Unknown,Unknown
+ID029_row731,29,Unknown,Unknown
+ID029_row732,29,Unknown,Unknown
+ID029_row733,29,Unknown,Unknown
+ID029_row734,29,Unknown,Unknown
+ID029_row735,29,Unknown,Unknown
+ID029_row736,29,Unknown,Unknown
+ID029_row737,29,Unknown,Unknown
+ID029_row738,29,Unknown,Unknown
+ID029_row739,29,Unknown,Unknown
+ID029_row740,29,Unknown,Unknown
+ID029_row741,29,Unknown,Unknown
+ID029_row742,29,Unknown,Unknown
+ID029_row743,29,Unknown,Unknown
+ID029_row744,29,Unknown,Unknown
+ID029_row745,29,Unknown,Unknown
+ID029_row746,29,Unknown,Unknown
+ID029_row747,29,Unknown,Unknown
+ID029_row748,29,Unknown,Unknown
+ID029_row749,29,Unknown,Unknown
+ID029_row750,29,Unknown,Unknown
+ID029_row751,29,Unknown,Unknown
+ID029_row752,29,Unknown,Unknown
+ID029_row753,29,Unknown,Unknown
+ID029_row754,29,Unknown,Unknown
+ID029_row755,29,Unknown,Unknown
+ID029_row756,29,Unknown,Unknown
+ID029_row757,29,Unknown,Unknown
+ID029_row758,29,Unknown,Unknown
+ID029_row759,29,Unknown,Unknown
+ID029_row760,29,Unknown,Unknown
+ID029_row761,29,Unknown,Unknown
+ID029_row762,29,Unknown,Unknown
+ID029_row763,29,Unknown,Unknown
+ID029_row764,29,Unknown,Unknown
+ID029_row765,29,Unknown,Unknown
+ID029_row766,29,Unknown,Unknown
+ID029_row767,29,Unknown,Unknown
+ID029_row768,29,Unknown,Unknown
+ID029_row769,29,Unknown,Unknown
+ID029_row770,29,Unknown,Unknown
+ID029_row771,29,Unknown,Unknown
+ID029_row772,29,Unknown,Unknown
+ID030_row773,30,Unknown,Unknown
+ID030_row774,30,Unknown,Unknown
+ID030_row775,30,Unknown,Unknown
+ID030_row776,30,Unknown,Unknown
+ID030_row777,30,Unknown,Unknown
+ID030_row778,30,Unknown,Unknown
+ID030_row779,30,Unknown,Unknown
+ID030_row780,30,Unknown,Unknown
+ID030_row781,30,Unknown,Unknown
+ID030_row782,30,Unknown,Unknown
+ID030_row783,30,Unknown,Unknown
+ID030_row784,30,Unknown,Unknown
+ID030_row785,30,Unknown,Unknown
+ID030_row786,30,Unknown,Unknown
+ID030_row787,30,Unknown,Unknown
+ID030_row788,30,Unknown,Unknown
+ID030_row789,30,Unknown,Unknown
+ID030_row790,30,Unknown,Unknown
+ID030_row791,30,Unknown,Unknown
+ID030_row792,30,Unknown,Unknown
+ID030_row793,30,Unknown,Unknown
+ID030_row794,30,Unknown,Unknown
+ID030_row795,30,Unknown,Unknown
+ID030_row796,30,Unknown,Unknown
+ID030_row797,30,Unknown,Unknown
+ID030_row798,30,Unknown,Unknown
+ID030_row799,30,Unknown,Unknown
+ID030_row800,30,Unknown,Unknown
+ID030_row801,30,Unknown,Unknown
+ID030_row802,30,Unknown,Unknown
+ID030_row803,30,Unknown,Unknown
+ID030_row804,30,Unknown,Unknown
+ID030_row805,30,Unknown,Unknown
+ID030_row806,30,Unknown,Unknown
+ID030_row807,30,Unknown,Unknown
+ID030_row808,30,Unknown,Unknown
+ID030_row809,30,Unknown,Unknown
+ID030_row810,30,Unknown,Unknown
+ID030_row811,30,Unknown,Unknown
+ID030_row812,30,Unknown,Unknown
+ID030_row813,30,Unknown,Unknown
+ID030_row814,30,Unknown,Unknown
+ID030_row815,30,Unknown,Unknown
+ID030_row816,30,Unknown,Unknown
+ID030_row817,30,Unknown,Unknown
+ID030_row818,30,Unknown,Unknown
+ID030_row819,30,Unknown,Unknown
+ID030_row820,30,Unknown,Unknown
+ID030_row821,30,Unknown,Unknown
+ID030_row822,30,Unknown,Unknown
+ID030_row823,30,Unknown,Unknown
+ID030_row824,30,Unknown,Unknown
+ID030_row825,30,Unknown,Unknown
+ID030_row826,30,Unknown,Unknown
+ID030_row827,30,Unknown,Unknown
+ID030_row828,30,Unknown,Unknown
+ID030_row829,30,Unknown,Unknown
+ID030_row830,30,Unknown,Unknown
+ID032_row831,32,Unknown,Unknown
+ID032_row832,32,Unknown,Unknown
+ID032_row833,32,Unknown,Unknown
+ID032_row834,32,Unknown,Unknown
+ID032_row835,32,Unknown,Unknown
+ID032_row836,32,Unknown,Unknown
+ID032_row837,32,Unknown,Unknown
+ID032_row838,32,Unknown,Unknown
+ID032_row839,32,Unknown,Unknown
+ID032_row840,32,Unknown,Unknown
+ID032_row841,32,Unknown,Unknown
+ID032_row842,32,Unknown,Unknown
+ID032_row843,32,Unknown,Unknown
+ID032_row844,32,Unknown,Unknown
+ID032_row845,32,Unknown,Unknown
+ID032_row846,32,Unknown,Unknown
+ID032_row847,32,Unknown,Unknown
+ID032_row848,32,Unknown,Unknown
+ID032_row849,32,Unknown,Unknown
+ID032_row850,32,Unknown,Unknown
+ID032_row851,32,Unknown,Unknown
+ID033_row852,33,Unknown,Unknown
+ID033_row853,33,Unknown,Unknown
+ID033_row854,33,Unknown,Unknown
+ID033_row855,33,Unknown,Unknown
+ID033_row856,33,Unknown,Unknown
+ID033_row857,33,Unknown,Unknown
+ID033_row858,33,Unknown,Unknown
+ID033_row859,33,Unknown,Unknown
+ID033_row860,33,Unknown,Unknown
+ID033_row861,33,Unknown,Unknown
+ID033_row862,33,Unknown,Unknown
+ID033_row863,33,Unknown,Unknown
+ID033_row864,33,Unknown,Unknown
+ID033_row865,33,Unknown,Unknown
+ID033_row866,33,Unknown,Unknown
+ID033_row867,33,Unknown,Unknown
+ID033_row868,33,Unknown,Unknown
+ID033_row869,33,Unknown,Unknown
+ID033_row870,33,Unknown,Unknown
+ID033_row871,33,Unknown,Unknown
+ID033_row872,33,Unknown,Unknown
+ID033_row873,33,Unknown,Unknown
+ID033_row874,33,Unknown,Unknown
+ID033_row875,33,Unknown,Unknown
+ID033_row876,33,Unknown,Unknown
+ID033_row877,33,Unknown,Unknown
+ID033_row878,33,Unknown,Unknown
+ID033_row879,33,Unknown,Unknown
+ID033_row880,33,Unknown,Unknown
+ID034_row881,34,Unknown,Unknown
+ID034_row882,34,Unknown,Unknown
+ID034_row883,34,Unknown,Unknown
+ID034_row884,34,Unknown,Unknown
+ID034_row885,34,Unknown,Unknown
+ID034_row886,34,Unknown,Unknown
+ID034_row887,34,Unknown,Unknown
+ID034_row888,34,Unknown,Unknown
+ID035_row889,35,CaCl2,Residual or extractable concentration
+ID035_row890,35,CaCl2,Residual or extractable concentration
+ID035_row891,35,CaCl2,Residual or extractable concentration
+ID035_row892,35,CaCl2,Residual or extractable concentration
+ID035_row893,35,CaCl2,Residual or extractable concentration
+ID035_row894,35,CaCl2,Residual or extractable concentration
+ID035_row895,35,CaCl2,Residual or extractable concentration
+ID035_row896,35,Unknown,Unknown
+ID035_row897,35,Unknown,Unknown
+ID035_row898,35,Unknown,Unknown
+ID035_row899,35,Unknown,Unknown
+ID035_row900,35,Unknown,Unknown
+ID035_row901,35,Unknown,Unknown
+ID035_row902,35,Unknown,Unknown
+ID035_row903,35,Unknown,Unknown
+ID035_row904,35,Unknown,Unknown
+ID035_row905,35,Unknown,Unknown
+ID035_row906,35,Unknown,Unknown
+ID035_row907,35,Unknown,Unknown
+ID036_row908,36,Unknown,Unknown
+ID036_row909,36,Unknown,Unknown
+ID036_row910,36,Unknown,Unknown
+ID036_row911,36,Unknown,Unknown
+ID036_row912,36,Unknown,Unknown
+ID036_row913,36,Unknown,Unknown
+ID036_row914,36,Unknown,Unknown
+ID036_row915,36,Unknown,Unknown
+ID036_row916,36,Unknown,Unknown
+ID036_row917,36,Unknown,Unknown
+ID036_row918,36,Unknown,Unknown
+ID036_row919,36,Unknown,Unknown
+ID036_row920,36,Unknown,Unknown
+ID036_row921,36,Unknown,Unknown
+ID036_row922,36,Unknown,Unknown
+ID036_row923,36,Unknown,Unknown
+ID036_row924,36,Unknown,Unknown
+ID036_row925,36,Unknown,Unknown
+ID036_row926,36,Unknown,Unknown
+ID036_row927,36,Unknown,Unknown
+ID036_row928,36,Unknown,Unknown
+ID036_row929,36,Unknown,Unknown
+ID036_row930,36,Unknown,Unknown
+ID036_row931,36,Unknown,Unknown
+ID036_row932,36,Unknown,Unknown
+ID036_row933,36,Unknown,Unknown
+ID036_row934,36,Unknown,Unknown
+ID036_row935,36,Unknown,Unknown
+ID036_row936,36,Unknown,Unknown
+ID036_row937,36,Unknown,Unknown
+ID036_row938,36,Unknown,Unknown
+ID036_row939,36,Unknown,Unknown
+ID036_row940,36,Unknown,Unknown
+ID036_row941,36,Unknown,Unknown
+ID036_row942,36,Unknown,Unknown
+ID036_row943,36,Unknown,Unknown
+ID036_row944,36,Unknown,Unknown
+ID036_row945,36,Unknown,Unknown
+ID036_row946,36,Unknown,Unknown
+ID037_row947,37,CaCl2,Residual or extractable concentration
+ID037_row948,37,CaCl2,Residual or extractable concentration
+ID038_row949,38,Sequential fraction,Other identifiable endpoint
+ID038_row950,38,Sequential fraction,Other identifiable endpoint
+ID038_row951,38,Unknown,Unknown
+ID038_row952,38,Unknown,Unknown
+ID038_row953,38,Unknown,Unknown
+ID038_row954,38,Sequential fraction,Other identifiable endpoint
+ID038_row955,38,Sequential fraction,Other identifiable endpoint
+ID038_row956,38,Unknown,Unknown
+ID038_row957,38,Unknown,Unknown
+ID038_row958,38,Sequential fraction,Other identifiable endpoint
+ID038_row959,38,Sequential fraction,Other identifiable endpoint
+ID038_row960,38,Unknown,Unknown
+ID038_row961,38,Unknown,Unknown
+ID039_row962,39,Unknown,Unknown
+ID039_row963,39,Unknown,Unknown
+ID039_row964,39,Unknown,Unknown
+ID039_row965,39,Unknown,Unknown
+ID039_row966,39,Unknown,Unknown
+ID039_row967,39,Unknown,Unknown
+ID039_row968,39,Unknown,Unknown
+ID039_row969,39,Unknown,Unknown
+ID039_row970,39,Unknown,Unknown
+ID039_row971,39,Unknown,Unknown
+ID040_row972,40,Unknown,Unknown
+ID040_row973,40,Unknown,Unknown
+ID040_row974,40,Unknown,Unknown
+ID040_row975,40,Unknown,Unknown
+ID040_row976,40,Unknown,Unknown
+ID040_row977,40,Unknown,Unknown
+ID040_row978,40,Unknown,Unknown
+ID040_row979,40,Unknown,Unknown
+ID040_row980,40,Unknown,Unknown
+ID040_row981,40,Unknown,Unknown
+ID040_row982,40,Unknown,Unknown
+ID040_row983,40,Unknown,Unknown
+ID040_row984,40,Unknown,Unknown
+ID040_row985,40,Unknown,Unknown
+ID040_row986,40,Unknown,Unknown
+ID040_row987,40,Unknown,Unknown
+ID040_row988,40,Unknown,Unknown
+ID040_row989,40,Unknown,Unknown
+ID040_row990,40,Unknown,Unknown
+ID040_row991,40,Unknown,Unknown
+ID040_row992,40,Unknown,Unknown
+ID040_row993,40,Unknown,Unknown
+ID040_row994,40,Unknown,Unknown
+ID040_row995,40,Unknown,Unknown
+ID040_row996,40,Unknown,Unknown
+ID040_row997,40,Unknown,Unknown
+ID040_row998,40,Unknown,Unknown
+ID040_row999,40,Unknown,Unknown
+ID040_row1000,40,Unknown,Unknown
+ID040_row1001,40,Unknown,Unknown
+ID042_row1002,42,Unknown,Unknown
+ID042_row1003,42,Unknown,Unknown
+ID042_row1004,42,Unknown,Unknown
+ID042_row1005,42,Unknown,Unknown
+ID042_row1006,42,Unknown,Unknown
+ID042_row1007,42,Unknown,Unknown
+ID042_row1008,42,Unknown,Unknown
+ID042_row1009,42,Unknown,Unknown
+ID042_row1010,42,Unknown,Unknown
+ID042_row1011,42,Unknown,Unknown
+ID042_row1012,42,Unknown,Unknown
+ID042_row1013,42,Unknown,Unknown
+ID042_row1014,42,Unknown,Unknown
+ID042_row1015,42,Unknown,Unknown
+ID042_row1016,42,Unknown,Unknown
+ID042_row1017,42,Unknown,Unknown
+ID042_row1018,42,Unknown,Unknown
+ID042_row1019,42,Unknown,Unknown
+ID042_row1020,42,Unknown,Unknown
+ID042_row1021,42,Unknown,Unknown
+ID042_row1022,42,Unknown,Unknown
+ID042_row1023,42,Unknown,Unknown
+ID042_row1024,42,Unknown,Unknown
+ID042_row1025,42,Unknown,Unknown
+ID042_row1026,42,Unknown,Unknown
+ID042_row1027,42,Unknown,Unknown
+ID043_row1028,43,Unknown,Unknown
+ID043_row1029,43,Unknown,Unknown
+ID043_row1030,43,Unknown,Unknown
+ID043_row1031,43,Unknown,Unknown
+ID043_row1032,43,Unknown,Unknown
+ID043_row1033,43,Unknown,Unknown
+ID043_row1034,43,Unknown,Unknown
+ID043_row1035,43,Unknown,Unknown
+ID043_row1036,43,Unknown,Unknown
+ID043_row1037,43,Unknown,Unknown
+ID043_row1038,43,Unknown,Unknown
+ID043_row1039,43,Unknown,Unknown
+ID043_row1040,43,Unknown,Unknown
+ID043_row1041,43,Unknown,Unknown
+ID043_row1042,43,Unknown,Unknown
+ID043_row1043,43,Unknown,Unknown
+ID043_row1044,43,Unknown,Unknown
+ID043_row1045,43,Unknown,Unknown
+ID043_row1046,43,Unknown,Unknown
+ID043_row1047,43,Unknown,Unknown
+ID043_row1048,43,Unknown,Unknown
+ID043_row1049,43,Unknown,Unknown
+ID043_row1050,43,Unknown,Unknown
+ID043_row1051,43,Unknown,Unknown
+ID043_row1052,43,Unknown,Unknown
+ID043_row1053,43,Unknown,Unknown
+ID043_row1054,43,Unknown,Unknown
+ID043_row1055,43,Unknown,Unknown
+ID043_row1056,43,Unknown,Unknown
+ID043_row1057,43,Unknown,Unknown
+ID043_row1058,43,Unknown,Unknown
+ID043_row1059,43,Unknown,Unknown
+ID043_row1060,43,Unknown,Unknown
+ID043_row1061,43,Unknown,Unknown
+ID043_row1062,43,Unknown,Unknown
+ID043_row1063,43,Unknown,Unknown
+ID043_row1064,43,Unknown,Unknown
+ID043_row1065,43,Unknown,Unknown
+ID043_row1066,43,Unknown,Unknown
+ID043_row1067,43,Unknown,Unknown
+ID043_row1068,43,Unknown,Unknown
+ID043_row1069,43,Unknown,Unknown
+ID043_row1070,43,Unknown,Unknown
+ID043_row1071,43,Unknown,Unknown
+ID043_row1072,43,Unknown,Unknown
+ID043_row1073,43,Column leachate,Residual or extractable concentration
+ID043_row1074,43,Unknown,Unknown
+ID043_row1075,43,Unknown,Unknown
+ID043_row1076,43,Unknown,Unknown
+ID043_row1077,43,Unknown,Unknown
+ID043_row1078,43,Unknown,Unknown
+ID043_row1079,43,Unknown,Unknown
+ID043_row1080,43,Unknown,Unknown
+ID043_row1081,43,Unknown,Unknown
+ID043_row1082,43,Unknown,Unknown
+ID043_row1083,43,Unknown,Unknown
+ID043_row1084,43,Unknown,Unknown
+ID043_row1085,43,Unknown,Unknown
+ID043_row1086,43,Unknown,Unknown
+ID043_row1087,43,Unknown,Unknown
+ID043_row1088,43,Unknown,Unknown
+ID043_row1089,43,Unknown,Unknown
+ID043_row1090,43,Unknown,Unknown
+ID043_row1091,43,Unknown,Unknown
+ID043_row1092,43,Unknown,Unknown
+ID043_row1093,43,Unknown,Unknown
+ID043_row1094,43,Unknown,Unknown
+ID043_row1095,43,Unknown,Unknown
+ID043_row1096,43,Unknown,Unknown
+ID043_row1097,43,Unknown,Unknown
+ID043_row1098,43,Unknown,Unknown
+ID043_row1099,43,Unknown,Unknown
+ID043_row1100,43,Unknown,Unknown
+ID043_row1101,43,Unknown,Unknown
+ID043_row1102,43,Unknown,Unknown
+ID043_row1103,43,Unknown,Unknown
+ID043_row1104,43,Unknown,Unknown
+ID043_row1105,43,Unknown,Unknown
+ID043_row1106,43,Unknown,Unknown
+ID043_row1107,43,Unknown,Unknown
+ID043_row1108,43,Unknown,Unknown
+ID043_row1109,43,Unknown,Unknown
+ID043_row1110,43,Unknown,Unknown
+ID043_row1111,43,Unknown,Unknown
+ID043_row1112,43,Unknown,Unknown
+ID043_row1113,43,Unknown,Unknown
+ID043_row1114,43,Unknown,Unknown
+ID043_row1115,43,Unknown,Unknown
+ID043_row1116,43,Unknown,Unknown
+ID043_row1117,43,Unknown,Unknown
+ID043_row1118,43,Unknown,Unknown
+ID043_row1119,43,Unknown,Unknown
+ID043_row1120,43,Unknown,Unknown
+ID043_row1121,43,Unknown,Unknown
+ID043_row1122,43,Unknown,Unknown
+ID043_row1123,43,Unknown,Unknown
+ID043_row1124,43,Unknown,Unknown
+ID043_row1125,43,Unknown,Unknown
+ID043_row1126,43,Unknown,Unknown
+ID043_row1127,43,Unknown,Unknown
+ID043_row1128,43,Unknown,Unknown
+ID043_row1129,43,Unknown,Unknown
+ID043_row1130,43,Unknown,Unknown
+ID043_row1131,43,Unknown,Unknown
+ID043_row1132,43,Unknown,Unknown
+ID043_row1133,43,Unknown,Unknown
+ID043_row1134,43,Unknown,Unknown
+ID043_row1135,43,Unknown,Unknown
+ID043_row1136,43,Unknown,Unknown
+ID043_row1137,43,Unknown,Unknown
+ID043_row1138,43,Unknown,Unknown
+ID043_row1139,43,Unknown,Unknown
+ID043_row1140,43,Unknown,Unknown
+ID043_row1141,43,Unknown,Unknown
+ID043_row1142,43,Unknown,Unknown
+ID043_row1143,43,Unknown,Unknown
+ID043_row1144,43,Unknown,Unknown
+ID043_row1145,43,Unknown,Unknown
+ID043_row1146,43,Unknown,Unknown
+ID044_row1147,44,Unknown,Unknown
+ID044_row1148,44,Unknown,Unknown
+ID044_row1149,44,Unknown,Unknown
+ID044_row1150,44,Unknown,Unknown
+ID045_row1151,45,Unknown,Unknown
+ID045_row1152,45,Unknown,Unknown
+ID045_row1153,45,Unknown,Unknown
+ID045_row1154,45,Unknown,Unknown
+ID045_row1155,45,Unknown,Unknown
+ID045_row1156,45,Unknown,Unknown
+ID045_row1157,45,Unknown,Unknown
+ID045_row1158,45,Unknown,Unknown
+ID045_row1159,45,Unknown,Unknown
+ID045_row1160,45,Unknown,Unknown
+ID045_row1161,45,Unknown,Unknown
+ID045_row1162,45,Unknown,Unknown
+ID045_row1163,45,Unknown,Unknown
+ID045_row1164,45,Unknown,Unknown
+ID045_row1165,45,Unknown,Unknown
+ID046_row1166,46,Unknown,Unknown
+ID046_row1167,46,Unknown,Unknown
+ID046_row1168,46,Unknown,Unknown
+ID046_row1169,46,Unknown,Unknown
+ID046_row1170,46,Unknown,Unknown
+ID046_row1171,46,Unknown,Unknown
+ID046_row1172,46,Unknown,Unknown
+ID046_row1173,46,Unknown,Unknown
+ID046_row1174,46,Unknown,Unknown
+ID046_row1175,46,Unknown,Unknown
+ID046_row1176,46,Unknown,Unknown
+ID046_row1177,46,Unknown,Unknown
+ID046_row1178,46,Unknown,Unknown
+ID046_row1179,46,Unknown,Unknown
+ID046_row1180,46,Unknown,Unknown
+ID046_row1181,46,Unknown,Unknown
+ID046_row1182,46,Unknown,Unknown
+ID046_row1183,46,Unknown,Unknown
+ID046_row1184,46,Unknown,Unknown
+ID046_row1185,46,Unknown,Unknown
+ID047_row1186,47,Unknown,Unknown
+ID047_row1187,47,Unknown,Unknown
+ID048_row1188,48,Unknown,Unknown
+ID048_row1189,48,Unknown,Unknown
+ID048_row1190,48,Unknown,Unknown
+ID049_row1191,49,Unknown,Unknown
+ID049_row1192,49,Unknown,Unknown
+ID049_row1193,49,Unknown,Unknown
+ID049_row1194,49,Unknown,Unknown
+ID049_row1195,49,TCLP,Unknown
+ID049_row1196,49,Unknown,Unknown
+ID049_row1197,49,Unknown,Unknown
+ID049_row1198,49,Unknown,Unknown
+ID049_row1199,49,Unknown,Unknown
+ID049_row1200,49,TCLP,Unknown
+ID049_row1201,49,TCLP,Unknown
+ID049_row1202,49,Aqueous outcome,Unknown
+ID049_row1203,49,Aqueous outcome,Unknown
+ID049_row1204,49,Aqueous outcome,Unknown
+ID049_row1205,49,Aqueous outcome,Unknown
+ID050_row1206,50,Unknown,Unknown
+ID050_row1207,50,Unknown,Unknown
+ID051_row1208,51,Unknown,Unknown
+ID051_row1209,51,Unknown,Unknown
+ID051_row1210,51,Unknown,Unknown
+ID051_row1211,51,Unknown,Unknown
+ID051_row1212,51,Unknown,Unknown
+ID051_row1213,51,Unknown,Unknown
+ID051_row1214,51,Unknown,Unknown
+ID051_row1215,51,Unknown,Unknown
+ID051_row1216,51,Unknown,Unknown
+ID051_row1217,51,Unknown,Unknown
+ID051_row1218,51,Unknown,Unknown
+ID051_row1219,51,Unknown,Unknown
+ID052_row1220,52,Unknown,Unknown
+ID052_row1221,52,Unknown,Unknown
+ID052_row1222,52,Unknown,Unknown
+ID052_row1223,52,Unknown,Unknown
+ID052_row1224,52,Unknown,Unknown
+ID052_row1225,52,Unknown,Unknown
+ID052_row1226,52,Unknown,Unknown
+ID052_row1227,52,Unknown,Unknown
+ID052_row1228,52,Unknown,Unknown
+ID052_row1229,52,Unknown,Unknown
+ID052_row1230,52,Unknown,Unknown
+ID052_row1231,52,Unknown,Unknown
+ID052_row1232,52,Unknown,Unknown
+ID052_row1233,52,Unknown,Unknown
+ID053_row1234,53,Unknown,Unknown
+ID053_row1235,53,Unknown,Unknown
+ID053_row1236,53,Unknown,Unknown
+ID053_row1237,53,Unknown,Unknown
+ID053_row1238,53,Unknown,Unknown
+ID053_row1239,53,Unknown,Unknown
+ID053_row1240,53,Unknown,Unknown
+ID053_row1241,53,Unknown,Unknown
+ID053_row1242,53,Unknown,Unknown
+ID053_row1243,53,Unknown,Unknown
+ID053_row1244,53,Unknown,Unknown
+ID053_row1245,53,Unknown,Unknown
+ID053_row1246,53,Unknown,Unknown
+ID053_row1247,53,Unknown,Unknown
+ID053_row1248,53,Unknown,Unknown
+ID055_row1249,55,Unknown,Unknown
+ID056_row1250,56,Unknown,Unknown
+ID056_row1251,56,Unknown,Unknown
+ID056_row1252,56,Unknown,Unknown
+ID056_row1253,56,Unknown,Unknown
+ID056_row1254,56,Unknown,Unknown
+ID056_row1255,56,Unknown,Unknown
+ID056_row1256,56,Unknown,Unknown
+ID056_row1257,56,Unknown,Unknown
+ID056_row1258,56,Unknown,Unknown
+ID056_row1259,56,Unknown,Unknown
+ID056_row1260,56,Unknown,Unknown
+ID056_row1261,56,Unknown,Unknown
+ID056_row1262,56,Unknown,Unknown
+ID056_row1263,56,Unknown,Unknown
+ID056_row1264,56,Unknown,Unknown
+ID057_row1265,57,CaCl2,Residual or extractable concentration
+ID057_row1266,57,CaCl2,Residual or extractable concentration
+ID057_row1267,57,CaCl2,Residual or extractable concentration
+ID057_row1268,57,CaCl2,Residual or extractable concentration
+ID057_row1269,57,CaCl2,Residual or extractable concentration
+ID057_row1270,57,CaCl2,Residual or extractable concentration
+ID057_row1271,57,CaCl2,Residual or extractable concentration
+ID057_row1272,57,CaCl2,Residual or extractable concentration
+ID057_row1273,57,CaCl2,Unknown
+ID057_row1274,57,CaCl2,Unknown
+ID057_row1275,57,CaCl2,Residual or extractable concentration
+ID057_row1276,57,CaCl2,Residual or extractable concentration
+ID057_row1277,57,CaCl2,Unknown
+ID057_row1278,57,CaCl2,Unknown
+ID057_row1279,57,CaCl2,Unknown
+ID057_row1280,57,CaCl2,Unknown
+ID057_row1281,57,CaCl2,Residual or extractable concentration
+ID057_row1282,57,CaCl2,Residual or extractable concentration
+ID057_row1283,57,CaCl2,Residual or extractable concentration
+ID057_row1284,57,CaCl2,Residual or extractable concentration
+ID057_row1285,57,CaCl2,Residual or extractable concentration
+ID057_row1286,57,CaCl2,Residual or extractable concentration
+ID057_row1287,57,CaCl2,Residual or extractable concentration
+ID057_row1288,57,CaCl2,Residual or extractable concentration
+ID057_row1289,57,CaCl2,Residual or extractable concentration
+ID057_row1290,57,CaCl2,Residual or extractable concentration
+ID057_row1291,57,CaCl2,Residual or extractable concentration
+ID057_row1292,57,CaCl2,Residual or extractable concentration
+ID057_row1293,57,CaCl2,Residual or extractable concentration
+ID057_row1294,57,CaCl2,Residual or extractable concentration
+ID057_row1295,57,CaCl2,Residual or extractable concentration
+ID057_row1296,57,CaCl2,Residual or extractable concentration
+ID057_row1297,57,CaCl2,Residual or extractable concentration
+ID057_row1298,57,CaCl2,Residual or extractable concentration
+ID057_row1299,57,CaCl2,Residual or extractable concentration
+ID057_row1300,57,CaCl2,Residual or extractable concentration
+ID057_row1301,57,CaCl2,Residual or extractable concentration
+ID057_row1302,57,CaCl2,Residual or extractable concentration
+ID057_row1303,57,CaCl2,Residual or extractable concentration
+ID057_row1304,57,CaCl2,Residual or extractable concentration
+ID057_row1305,57,CaCl2,Residual or extractable concentration
+ID057_row1306,57,CaCl2,Residual or extractable concentration
+ID057_row1307,57,CaCl2,Residual or extractable concentration
+ID057_row1308,57,CaCl2,Residual or extractable concentration
+ID057_row1309,57,CaCl2,Residual or extractable concentration
+ID057_row1310,57,CaCl2,Residual or extractable concentration
+ID057_row1311,57,CaCl2,Residual or extractable concentration
+ID057_row1312,57,CaCl2,Residual or extractable concentration
+ID058_row1313,58,Unknown,Unknown
+ID059_row1314,59,DTPA,Residual or extractable concentration
+ID059_row1315,59,DTPA,Residual or extractable concentration
+ID059_row1316,59,DTPA,Residual or extractable concentration
+ID059_row1317,59,DTPA,Residual or extractable concentration
+ID059_row1318,59,DTPA,Residual or extractable concentration
+ID059_row1319,59,DTPA,Residual or extractable concentration
+ID059_row1320,59,DTPA,Residual or extractable concentration
+ID059_row1321,59,DTPA,Residual or extractable concentration
+ID059_row1322,59,DTPA,Residual or extractable concentration
+ID059_row1323,59,DTPA,Residual or extractable concentration
+ID059_row1324,59,DTPA,Residual or extractable concentration
+ID061_row1325,61,Unknown,Unknown
+ID061_row1326,61,Unknown,Unknown
+ID061_row1327,61,Unknown,Unknown
+ID061_row1328,61,Unknown,Unknown
+ID061_row1329,61,Unknown,Unknown
+ID061_row1330,61,Unknown,Unknown
+ID061_row1331,61,Unknown,Unknown
+ID061_row1332,61,Unknown,Unknown
+ID061_row1333,61,Unknown,Unknown
+ID061_row1334,61,Unknown,Unknown
+ID061_row1335,61,Unknown,Unknown
+ID061_row1336,61,Unknown,Unknown
+ID061_row1337,61,Unknown,Unknown
+ID061_row1338,61,Unknown,Unknown
+ID061_row1339,61,Unknown,Unknown
+ID061_row1340,61,Unknown,Unknown
+ID061_row1341,61,Unknown,Unknown
+ID061_row1342,61,Unknown,Unknown
+ID061_row1343,61,Unknown,Unknown
+ID061_row1344,61,Unknown,Unknown
+ID061_row1345,61,Unknown,Unknown
+ID061_row1346,61,Unknown,Unknown
+ID061_row1347,61,Unknown,Unknown
+ID061_row1348,61,Unknown,Unknown
+ID061_row1349,61,Unknown,Unknown
+ID061_row1350,61,Unknown,Unknown
+ID061_row1351,61,Unknown,Unknown
+ID061_row1352,61,Unknown,Unknown
+ID061_row1353,61,Unknown,Unknown
+ID061_row1354,61,Unknown,Unknown
+ID061_row1355,61,Unknown,Unknown
+ID061_row1356,61,Unknown,Unknown
+ID061_row1357,61,Unknown,Unknown
+ID061_row1358,61,Unknown,Unknown
+ID061_row1359,61,Unknown,Unknown
+ID061_row1360,61,Unknown,Unknown
+ID061_row1361,61,Unknown,Unknown
+ID061_row1362,61,Unknown,Unknown
+ID061_row1363,61,Unknown,Unknown
+ID061_row1364,61,Unknown,Unknown
+ID062_row1365,62,Unknown,Unknown
+ID062_row1366,62,Unknown,Unknown
+ID062_row1367,62,Unknown,Unknown
+ID062_row1368,62,Unknown,Unknown
+ID062_row1369,62,Unknown,Unknown
+ID062_row1370,62,Unknown,Unknown
+ID062_row1371,62,Unknown,Unknown
+ID062_row1372,62,Unknown,Unknown
+ID062_row1373,62,Unknown,Unknown
+ID062_row1374,62,Unknown,Unknown
+ID062_row1375,62,Unknown,Unknown
+ID062_row1376,62,Unknown,Unknown
+ID062_row1377,62,Unknown,Unknown
+ID062_row1378,62,Unknown,Unknown
+ID062_row1379,62,Unknown,Unknown
+ID062_row1380,62,Unknown,Unknown
+ID062_row1381,62,Unknown,Unknown
+ID062_row1382,62,Unknown,Unknown
+ID062_row1383,62,Unknown,Unknown
+ID062_row1384,62,Unknown,Unknown
+ID062_row1385,62,Unknown,Unknown
+ID062_row1386,62,Unknown,Unknown
+ID062_row1387,62,Unknown,Unknown
+ID062_row1388,62,Unknown,Unknown
+ID062_row1389,62,Unknown,Unknown
+ID062_row1390,62,Unknown,Unknown
+ID062_row1391,62,Unknown,Unknown
+ID062_row1392,62,Unknown,Unknown
+ID062_row1393,62,Unknown,Unknown
+ID062_row1394,62,Unknown,Unknown
+ID062_row1395,62,Unknown,Unknown
+ID062_row1396,62,Unknown,Unknown
+ID062_row1397,62,Unknown,Unknown
+ID062_row1398,62,Unknown,Unknown
+ID062_row1399,62,Unknown,Unknown
+ID062_row1400,62,Unknown,Unknown
+ID062_row1401,62,Unknown,Unknown
+ID062_row1402,62,Unknown,Unknown
+ID062_row1403,62,Unknown,Unknown
+ID062_row1404,62,Unknown,Unknown
+ID063_row1405,63,Unknown,Unknown
+ID063_row1406,63,Unknown,Unknown
+ID063_row1407,63,Unknown,Unknown
+ID063_row1408,63,Unknown,Unknown
+ID063_row1409,63,Unknown,Unknown
+ID063_row1410,63,Unknown,Unknown
+ID063_row1411,63,Unknown,Unknown
+ID063_row1412,63,Unknown,Unknown
+ID063_row1413,63,Unknown,Unknown
+ID065_row1414,65,Sequential fraction,Other identifiable endpoint
+ID065_row1415,65,Sequential fraction,Other identifiable endpoint
+ID065_row1416,65,Sequential fraction,Other identifiable endpoint
+ID065_row1417,65,Sequential fraction,Other identifiable endpoint
+ID065_row1418,65,Sequential fraction,Other identifiable endpoint
+ID065_row1419,65,Sequential fraction,Other identifiable endpoint
+ID065_row1420,65,Sequential fraction,Other identifiable endpoint
+ID065_row1421,65,Unknown,Unknown
+ID065_row1422,65,Sequential fraction,Other identifiable endpoint
+ID065_row1423,65,Sequential fraction,Other identifiable endpoint
+ID065_row1424,65,Sequential fraction,Other identifiable endpoint
+ID065_row1425,65,Sequential fraction,Other identifiable endpoint
+ID065_row1426,65,Unknown,Unknown
+ID065_row1427,65,Unknown,Unknown
+ID065_row1428,65,Unknown,Unknown
+ID065_row1429,65,Sequential fraction,Other identifiable endpoint
+ID065_row1430,65,Sequential fraction,Other identifiable endpoint
+ID065_row1431,65,Sequential fraction,Other identifiable endpoint
+ID066_row1432,66,Sequential fraction,Other identifiable endpoint
+ID066_row1433,66,Sequential fraction,Other identifiable endpoint
+ID066_row1434,66,Sequential fraction,Other identifiable endpoint
+ID067_row1435,67,Sequential fraction,Other identifiable endpoint
+ID067_row1436,67,Sequential fraction,Other identifiable endpoint
+ID067_row1437,67,Sequential fraction,Other identifiable endpoint
+ID067_row1438,67,Sequential fraction,Other identifiable endpoint
+ID067_row1439,67,Sequential fraction,Other identifiable endpoint
+ID067_row1440,67,Sequential fraction,Other identifiable endpoint
+ID067_row1441,67,Unknown,Unknown
+ID067_row1442,67,Sequential fraction,Other identifiable endpoint
+ID067_row1443,67,Sequential fraction,Other identifiable endpoint
+ID067_row1444,67,Unknown,Unknown
+ID067_row1445,67,Sequential fraction,Other identifiable endpoint
+ID068_row1446,68,Unknown,Unknown
+ID068_row1447,68,Unknown,Unknown
+ID068_row1448,68,Unknown,Unknown
+ID068_row1449,68,Unknown,Unknown
+ID068_row1450,68,Unknown,Unknown
+ID068_row1451,68,Unknown,Unknown
+ID068_row1452,68,Unknown,Unknown
+ID068_row1453,68,Unknown,Unknown
+ID068_row1454,68,Unknown,Unknown
+ID068_row1455,68,Unknown,Unknown
+ID068_row1456,68,Unknown,Unknown
+ID068_row1457,68,Unknown,Unknown
+ID068_row1458,68,Unknown,Unknown
+ID068_row1459,68,Unknown,Unknown
+ID068_row1460,68,Unknown,Unknown
+ID068_row1461,68,Unknown,Unknown
+ID069_row1462,69,DTPA,Residual or extractable concentration
+ID069_row1463,69,DTPA,Residual or extractable concentration
+ID069_row1464,69,DTPA,Residual or extractable concentration
+ID069_row1465,69,DTPA,Residual or extractable concentration
+ID069_row1466,69,DTPA,Residual or extractable concentration
+ID069_row1467,69,DTPA,Residual or extractable concentration
+ID069_row1468,69,DTPA,Residual or extractable concentration
+ID069_row1469,69,DTPA,Residual or extractable concentration
+ID069_row1470,69,DTPA,Residual or extractable concentration
+ID069_row1471,69,DTPA,Residual or extractable concentration
+ID069_row1472,69,DTPA,Residual or extractable concentration
+ID069_row1473,69,DTPA,Residual or extractable concentration
+ID069_row1474,69,DTPA,Residual or extractable concentration
+ID069_row1475,69,DTPA,Residual or extractable concentration
+ID069_row1476,69,DTPA,Residual or extractable concentration
+ID069_row1477,69,DTPA,Residual or extractable concentration
+ID069_row1478,69,DTPA,Residual or extractable concentration
+ID069_row1479,69,DTPA,Residual or extractable concentration
+ID069_row1480,69,DTPA,Residual or extractable concentration
+ID069_row1481,69,DTPA,Residual or extractable concentration
+ID069_row1482,69,DTPA,Residual or extractable concentration
+ID069_row1483,69,DTPA,Residual or extractable concentration
+ID069_row1484,69,DTPA,Residual or extractable concentration
+ID069_row1485,69,DTPA,Residual or extractable concentration
+ID070_row1486,70,Unknown,Unknown
+ID070_row1487,70,Unknown,Unknown
+ID070_row1488,70,Unknown,Unknown
+ID070_row1489,70,Unknown,Unknown
+ID070_row1490,70,Unknown,Unknown
+ID070_row1491,70,Unknown,Unknown
+ID070_row1492,70,Unknown,Unknown
+ID070_row1493,70,Unknown,Unknown
+ID070_row1494,70,Unknown,Unknown
+ID070_row1495,70,Unknown,Unknown
+ID070_row1496,70,Unknown,Unknown
+ID070_row1497,70,Unknown,Unknown
+ID070_row1498,70,Unknown,Unknown
+ID070_row1499,70,Unknown,Unknown
+ID070_row1500,70,Unknown,Unknown
+ID070_row1501,70,Unknown,Unknown
+ID070_row1502,70,Unknown,Unknown
+ID070_row1503,70,Unknown,Unknown
+ID070_row1504,70,Unknown,Unknown
+ID070_row1505,70,Unknown,Unknown
+ID070_row1506,70,Unknown,Unknown
+ID070_row1507,70,Unknown,Unknown
+ID070_row1508,70,Unknown,Unknown
+ID070_row1509,70,Unknown,Unknown
+ID070_row1510,70,Unknown,Unknown
+ID070_row1511,70,Unknown,Unknown
+ID070_row1512,70,Unknown,Unknown
+ID070_row1513,70,Unknown,Unknown
+ID070_row1514,70,Unknown,Unknown
+ID070_row1515,70,Unknown,Unknown
+ID070_row1516,70,Unknown,Unknown
+ID070_row1517,70,Unknown,Unknown
+ID070_row1518,70,Unknown,Unknown
+ID070_row1519,70,Unknown,Unknown
+ID070_row1520,70,Unknown,Unknown
+ID070_row1521,70,Unknown,Unknown
+ID070_row1522,70,Unknown,Unknown
+ID070_row1523,70,Unknown,Unknown
+ID070_row1524,70,Unknown,Unknown
+ID070_row1525,70,Unknown,Unknown
+ID070_row1526,70,Unknown,Unknown
+ID070_row1527,70,Unknown,Unknown
+ID070_row1528,70,Unknown,Unknown
+ID070_row1529,70,Unknown,Unknown
+ID070_row1530,70,Unknown,Unknown
+ID070_row1531,70,Unknown,Unknown
+ID070_row1532,70,Unknown,Unknown
+ID070_row1533,70,Unknown,Unknown
+ID070_row1534,70,Unknown,Unknown
+ID070_row1535,70,Unknown,Unknown
+ID070_row1536,70,Unknown,Unknown
+ID070_row1537,70,Unknown,Unknown
+ID070_row1538,70,Unknown,Unknown
+ID070_row1539,70,Unknown,Unknown
+ID070_row1540,70,Unknown,Unknown
+ID070_row1541,70,Unknown,Unknown
+ID070_row1542,70,Unknown,Unknown
+ID070_row1543,70,Unknown,Unknown
+ID070_row1544,70,Unknown,Unknown
+ID070_row1545,70,Unknown,Unknown
+ID070_row1546,70,Unknown,Unknown
+ID070_row1547,70,Unknown,Unknown
+ID070_row1548,70,Unknown,Unknown
+ID070_row1549,70,Unknown,Unknown
+ID070_row1550,70,Unknown,Unknown
+ID070_row1551,70,Unknown,Unknown
+ID070_row1552,70,Unknown,Unknown
+ID070_row1553,70,Unknown,Unknown
+ID070_row1554,70,Unknown,Unknown
+ID070_row1555,70,Unknown,Unknown
+ID070_row1556,70,Unknown,Unknown
+ID070_row1557,70,Unknown,Unknown
+ID070_row1558,70,Unknown,Unknown
+ID070_row1559,70,Unknown,Unknown
+ID070_row1560,70,Unknown,Unknown
+ID070_row1561,70,Unknown,Unknown
+ID070_row1562,70,Unknown,Unknown
+ID070_row1563,70,Unknown,Unknown
+ID070_row1564,70,Unknown,Unknown
+ID070_row1565,70,Unknown,Unknown
+ID070_row1566,70,Unknown,Unknown
+ID070_row1567,70,Unknown,Unknown
+ID070_row1568,70,Unknown,Unknown
+ID070_row1569,70,Unknown,Unknown
+ID070_row1570,70,Unknown,Unknown
+ID070_row1571,70,Unknown,Unknown
+ID070_row1572,70,Unknown,Unknown
+ID070_row1573,70,Unknown,Unknown
+ID070_row1574,70,Unknown,Unknown
+ID070_row1575,70,Unknown,Unknown
+ID070_row1576,70,Unknown,Unknown
+ID070_row1577,70,Unknown,Unknown
+ID070_row1578,70,Unknown,Unknown
+ID070_row1579,70,Unknown,Unknown
+ID070_row1580,70,Unknown,Unknown
+ID070_row1581,70,Unknown,Unknown
+ID070_row1582,70,Unknown,Unknown
+ID070_row1583,70,Unknown,Unknown
+ID070_row1584,70,Unknown,Unknown
+ID070_row1585,70,Unknown,Unknown
+ID070_row1586,70,Unknown,Unknown
+ID070_row1587,70,Unknown,Unknown
+ID070_row1588,70,Unknown,Unknown
+ID070_row1589,70,Unknown,Unknown
+ID070_row1590,70,Unknown,Unknown
+ID070_row1591,70,Unknown,Unknown
+ID070_row1592,70,Unknown,Unknown
+ID070_row1593,70,Unknown,Unknown
+ID070_row1594,70,Unknown,Unknown
+ID070_row1595,70,Unknown,Unknown
+ID070_row1596,70,Unknown,Unknown
+ID070_row1597,70,Unknown,Unknown
+ID070_row1598,70,Unknown,Unknown
+ID070_row1599,70,Unknown,Unknown
+ID070_row1600,70,Unknown,Unknown
+ID070_row1601,70,Unknown,Unknown
+ID070_row1602,70,Unknown,Unknown
+ID070_row1603,70,Unknown,Unknown
+ID070_row1604,70,Unknown,Unknown
+ID070_row1605,70,Unknown,Unknown
+ID070_row1606,70,Unknown,Unknown
+ID070_row1607,70,Unknown,Unknown
+ID070_row1608,70,Unknown,Unknown
+ID070_row1609,70,Unknown,Unknown
+ID070_row1610,70,Unknown,Unknown
+ID070_row1611,70,Unknown,Unknown
+ID070_row1612,70,Unknown,Unknown
+ID070_row1613,70,Unknown,Unknown
+ID070_row1614,70,Unknown,Unknown
+ID070_row1615,70,Unknown,Unknown
+ID070_row1616,70,Unknown,Unknown
+ID070_row1617,70,Unknown,Unknown
+ID070_row1618,70,Unknown,Unknown
+ID070_row1619,70,Unknown,Unknown
+ID070_row1620,70,Unknown,Unknown
+ID070_row1621,70,Unknown,Unknown
+ID070_row1622,70,Unknown,Unknown
+ID070_row1623,70,Unknown,Unknown
+ID070_row1624,70,Unknown,Unknown
+ID070_row1625,70,Unknown,Unknown
+ID070_row1626,70,Unknown,Unknown
+ID070_row1627,70,Unknown,Unknown
+ID070_row1628,70,Unknown,Unknown
+ID070_row1629,70,Unknown,Unknown
+ID070_row1630,70,Unknown,Unknown
+ID070_row1631,70,Unknown,Unknown
+ID070_row1632,70,Unknown,Unknown
+ID070_row1633,70,Unknown,Unknown
+ID070_row1634,70,Unknown,Unknown
+ID070_row1635,70,Unknown,Unknown
+ID070_row1636,70,Unknown,Unknown
+ID070_row1637,70,Unknown,Unknown
+ID070_row1638,70,Unknown,Unknown
+ID070_row1639,70,Unknown,Unknown
+ID070_row1640,70,Unknown,Unknown
+ID070_row1641,70,Unknown,Unknown
+ID070_row1642,70,Unknown,Unknown
+ID070_row1643,70,Unknown,Unknown
+ID070_row1644,70,Unknown,Unknown
+ID070_row1645,70,Unknown,Unknown
+ID070_row1646,70,Unknown,Unknown
+ID070_row1647,70,Unknown,Unknown
+ID070_row1648,70,Unknown,Unknown
+ID070_row1649,70,Unknown,Unknown
+ID070_row1650,70,Unknown,Unknown
+ID070_row1651,70,Unknown,Unknown
+ID070_row1652,70,Unknown,Unknown
+ID070_row1653,70,Unknown,Unknown
+ID070_row1654,70,Unknown,Unknown
+ID070_row1655,70,Unknown,Unknown
+ID070_row1656,70,Unknown,Unknown
+ID070_row1657,70,Unknown,Unknown
+ID070_row1658,70,Unknown,Unknown
+ID070_row1659,70,Unknown,Unknown
+ID070_row1660,70,Unknown,Unknown
+ID070_row1661,70,Unknown,Unknown
+ID070_row1662,70,Unknown,Unknown
+ID070_row1663,70,Unknown,Unknown
+ID070_row1664,70,Unknown,Unknown
+ID070_row1665,70,Unknown,Unknown
+ID071_row1666,71,Unknown,Unknown
+ID071_row1667,71,Unknown,Unknown
+ID071_row1668,71,Unknown,Unknown
+ID071_row1669,71,Unknown,Unknown
+ID071_row1670,71,Unknown,Unknown
+ID071_row1671,71,Unknown,Unknown
+ID071_row1672,71,Unknown,Unknown
+ID071_row1673,71,Unknown,Unknown
+ID071_row1674,71,Unknown,Unknown
+ID071_row1675,71,Unknown,Unknown
+ID071_row1676,71,Unknown,Unknown
+ID071_row1677,71,Unknown,Unknown
+ID071_row1678,71,Unknown,Unknown
+ID071_row1679,71,Unknown,Unknown
+ID071_row1680,71,Unknown,Unknown
+ID071_row1681,71,Unknown,Unknown
+ID071_row1682,71,Unknown,Unknown
+ID071_row1683,71,Unknown,Unknown
+ID071_row1684,71,Unknown,Unknown
+ID071_row1685,71,Unknown,Unknown
+ID071_row1686,71,Unknown,Unknown
+ID071_row1687,71,Unknown,Unknown
+ID071_row1688,71,Unknown,Unknown
+ID071_row1689,71,Unknown,Unknown
+ID071_row1690,71,Unknown,Unknown
+ID071_row1691,71,Unknown,Unknown
+ID071_row1692,71,Unknown,Unknown
+ID071_row1693,71,Unknown,Unknown
+ID071_row1694,71,Unknown,Unknown
+ID071_row1695,71,Unknown,Unknown
+ID071_row1696,71,Unknown,Unknown
+ID071_row1697,71,Unknown,Unknown
+ID072_row1698,72,Unknown,Unknown
+ID072_row1699,72,Unknown,Unknown
+ID072_row1700,72,Unknown,Unknown
+ID072_row1701,72,Unknown,Unknown
+ID072_row1702,72,Unknown,Unknown
+ID072_row1703,72,Unknown,Unknown
+ID072_row1704,72,Unknown,Unknown
+ID072_row1705,72,Unknown,Unknown
+ID072_row1706,72,Unknown,Unknown
+ID072_row1707,72,Unknown,Unknown
+ID072_row1708,72,Unknown,Unknown
+ID072_row1709,72,Unknown,Unknown
+ID072_row1710,72,Unknown,Unknown
+ID072_row1711,72,Unknown,Unknown
+ID072_row1712,72,Unknown,Unknown
+ID072_row1713,72,Unknown,Unknown
+ID072_row1714,72,Unknown,Unknown
+ID072_row1715,72,Unknown,Unknown
+ID072_row1716,72,Unknown,Unknown
+ID072_row1717,72,Unknown,Unknown
+ID072_row1718,72,Unknown,Unknown
+ID072_row1719,72,Unknown,Unknown
+ID072_row1720,72,Unknown,Unknown
+ID072_row1721,72,Unknown,Unknown
+ID072_row1722,72,Unknown,Unknown
+ID072_row1723,72,Unknown,Unknown
+ID072_row1724,72,Unknown,Unknown
+ID072_row1725,72,Unknown,Unknown
+ID073_row1726,73,Unknown,Unknown
+ID073_row1727,73,Unknown,Unknown
+ID073_row1728,73,Unknown,Unknown
+ID073_row1729,73,Unknown,Unknown
+ID073_row1730,73,Unknown,Unknown
+ID073_row1731,73,Unknown,Unknown
+ID073_row1732,73,Unknown,Unknown
+ID073_row1733,73,Unknown,Unknown
+ID073_row1734,73,Unknown,Unknown
+ID073_row1735,73,Unknown,Unknown
+ID073_row1736,73,Unknown,Unknown
+ID073_row1737,73,Unknown,Unknown
+ID073_row1738,73,Unknown,Unknown
+ID073_row1739,73,Unknown,Unknown
+ID073_row1740,73,Unknown,Unknown
+ID073_row1741,73,Unknown,Unknown
+ID073_row1742,73,Unknown,Unknown
+ID073_row1743,73,Unknown,Unknown
+ID073_row1744,73,Unknown,Unknown
+ID073_row1745,73,Unknown,Unknown
+ID073_row1746,73,Unknown,Unknown
+ID073_row1747,73,Unknown,Unknown
+ID073_row1748,73,Unknown,Unknown
+ID073_row1749,73,Unknown,Unknown
+ID073_row1750,73,Unknown,Unknown
+ID073_row1751,73,Unknown,Unknown
+ID073_row1752,73,Unknown,Unknown
+ID073_row1753,73,Unknown,Unknown
+ID073_row1754,73,Unknown,Unknown
+ID073_row1755,73,Unknown,Unknown
+ID073_row1756,73,Unknown,Unknown
+ID073_row1757,73,Unknown,Unknown
+ID073_row1758,73,Unknown,Unknown
+ID073_row1759,73,Unknown,Unknown
+ID073_row1760,73,Unknown,Unknown
+ID073_row1761,73,Unknown,Unknown
+ID074_row1762,74,Unknown,Unknown
+ID074_row1763,74,Unknown,Unknown
+ID074_row1764,74,Unknown,Unknown
+ID075_row1765,75,Unknown,Unknown
+ID075_row1766,75,Unknown,Unknown
+ID075_row1767,75,Unknown,Unknown
+ID075_row1768,75,Unknown,Unknown
+ID076_row1769,76,Unknown,Unknown
+ID076_row1770,76,Unknown,Unknown
+ID076_row1771,76,Unknown,Unknown
+ID076_row1772,76,Unknown,Unknown
+ID076_row1773,76,Unknown,Unknown
+ID076_row1774,76,Unknown,Unknown
+ID077_row1775,77,Unknown,Unknown
+ID077_row1776,77,Unknown,Unknown
+ID077_row1777,77,Unknown,Unknown
+ID077_row1778,77,Unknown,Unknown
+ID077_row1779,77,Unknown,Unknown
+ID077_row1780,77,Unknown,Unknown
+ID077_row1781,77,Unknown,Unknown
+ID077_row1782,77,Unknown,Unknown
+ID077_row1783,77,Unknown,Unknown
+ID077_row1784,77,Unknown,Unknown
+ID077_row1785,77,Unknown,Unknown
+ID077_row1786,77,Unknown,Unknown
+ID077_row1787,77,Unknown,Unknown
+ID077_row1788,77,Unknown,Unknown
+ID077_row1789,77,Unknown,Unknown
+ID077_row1790,77,Unknown,Unknown
+ID077_row1791,77,Unknown,Unknown
+ID077_row1792,77,Unknown,Unknown
+ID078_row1793,78,Unknown,Unknown
+ID078_row1794,78,Unknown,Unknown
+ID078_row1795,78,Unknown,Unknown
+ID078_row1796,78,Unknown,Unknown
+ID078_row1797,78,Unknown,Unknown
+ID078_row1798,78,Unknown,Unknown
+ID078_row1799,78,Unknown,Unknown
+ID078_row1800,78,Unknown,Unknown
+ID078_row1801,78,Unknown,Unknown
+ID078_row1802,78,Unknown,Unknown
+ID078_row1803,78,Unknown,Unknown
+ID078_row1804,78,Unknown,Unknown
+ID078_row1805,78,Unknown,Unknown
+ID078_row1806,78,Unknown,Unknown
+ID078_row1807,78,Unknown,Unknown
+ID078_row1808,78,Unknown,Unknown
+ID078_row1809,78,Unknown,Unknown
+ID078_row1810,78,Unknown,Unknown
+ID078_row1811,78,Unknown,Unknown
+ID078_row1812,78,Unknown,Unknown
+ID078_row1813,78,Unknown,Unknown
+ID078_row1814,78,Unknown,Unknown
+ID078_row1815,78,Unknown,Unknown
+ID078_row1816,78,Unknown,Unknown
+ID078_row1817,78,Unknown,Unknown
+ID078_row1818,78,Unknown,Unknown
+ID078_row1819,78,Unknown,Unknown
+ID078_row1820,78,Unknown,Unknown
+ID078_row1821,78,Unknown,Unknown
+ID078_row1822,78,Unknown,Unknown
+ID079_row1823,79,Unknown,Unknown
+ID080_row1824,80,NH4OAc,Residual or extractable concentration
+ID080_row1825,80,NH4OAc,Residual or extractable concentration
+ID080_row1826,80,NH4OAc,Residual or extractable concentration
+ID080_row1827,80,NH4OAc,Residual or extractable concentration
+ID080_row1828,80,NH4OAc,Residual or extractable concentration
+ID080_row1829,80,NH4OAc,Residual or extractable concentration
+ID080_row1830,80,NH4OAc,Residual or extractable concentration
+ID080_row1831,80,NH4OAc,Residual or extractable concentration
+ID080_row1832,80,NH4OAc,Residual or extractable concentration
+ID080_row1833,80,NH4OAc,Residual or extractable concentration
+ID080_row1834,80,NH4OAc,Residual or extractable concentration
+ID080_row1835,80,NH4OAc,Residual or extractable concentration
+ID080_row1836,80,NH4OAc,Residual or extractable concentration
+ID080_row1837,80,NH4OAc,Residual or extractable concentration
+ID080_row1838,80,NH4OAc,Residual or extractable concentration
+ID080_row1839,80,NH4OAc,Residual or extractable concentration
+ID080_row1840,80,NH4OAc,Residual or extractable concentration
+ID080_row1841,80,NH4OAc,Residual or extractable concentration
+ID080_row1842,80,NH4OAc,Residual or extractable concentration
+ID080_row1843,80,NH4OAc,Residual or extractable concentration
+ID080_row1844,80,NH4OAc,Residual or extractable concentration
+ID080_row1845,80,NH4OAc,Residual or extractable concentration
+ID080_row1846,80,NH4OAc,Residual or extractable concentration
+ID080_row1847,80,NH4OAc,Residual or extractable concentration
+ID080_row1848,80,NH4OAc,Residual or extractable concentration
+ID080_row1849,80,NH4OAc,Residual or extractable concentration
+ID080_row1850,80,NH4OAc,Residual or extractable concentration
+ID080_row1851,80,NH4OAc,Residual or extractable concentration
+ID080_row1852,80,NH4OAc,Residual or extractable concentration
+ID080_row1853,80,NH4OAc,Residual or extractable concentration
+ID080_row1854,80,Aqueous outcome,Unknown
+ID080_row1855,80,Aqueous outcome,Unknown
+ID080_row1856,80,Aqueous outcome,Unknown
+ID080_row1857,80,Aqueous outcome,Unknown
+ID080_row1858,80,Aqueous outcome,Unknown
+ID080_row1859,80,Aqueous outcome,Unknown
+ID080_row1860,80,Aqueous outcome,Unknown
+ID080_row1861,80,Aqueous outcome,Unknown
+ID080_row1862,80,Aqueous outcome,Unknown
+ID080_row1863,80,Aqueous outcome,Unknown
+ID080_row1864,80,Aqueous outcome,Unknown
+ID080_row1865,80,Aqueous outcome,Unknown
+ID080_row1866,80,Aqueous outcome,Unknown
+ID080_row1867,80,Aqueous outcome,Unknown
+ID080_row1868,80,Aqueous outcome,Unknown
+ID080_row1869,80,Aqueous outcome,Unknown
+ID080_row1870,80,Aqueous outcome,Unknown
+ID080_row1871,80,Aqueous outcome,Unknown
+ID080_row1872,80,Aqueous outcome,Unknown
+ID080_row1873,80,Aqueous outcome,Unknown
+ID080_row1874,80,Aqueous outcome,Unknown
+ID080_row1875,80,Aqueous outcome,Unknown
+ID080_row1876,80,Aqueous outcome,Unknown
+ID080_row1877,80,Aqueous outcome,Unknown
+ID080_row1878,80,Aqueous outcome,Unknown
+ID080_row1879,80,Aqueous outcome,Unknown
+ID080_row1880,80,Aqueous outcome,Unknown
+ID080_row1881,80,Aqueous outcome,Unknown
+ID080_row1882,80,Aqueous outcome,Unknown
+ID080_row1883,80,Aqueous outcome,Unknown
+ID080_row1884,80,Aqueous outcome,Unknown
+ID080_row1885,80,Aqueous outcome,Unknown
+ID080_row1886,80,Aqueous outcome,Unknown
+ID080_row1887,80,Aqueous outcome,Unknown
+ID080_row1888,80,Aqueous outcome,Unknown
+ID080_row1889,80,Aqueous outcome,Unknown
+ID080_row1890,80,Aqueous outcome,Unknown
+ID080_row1891,80,Aqueous outcome,Unknown
+ID080_row1892,80,Aqueous outcome,Unknown
+ID080_row1893,80,Aqueous outcome,Unknown
+ID080_row1894,80,Aqueous outcome,Unknown
+ID080_row1895,80,Aqueous outcome,Unknown
+ID080_row1896,80,Aqueous outcome,Unknown
+ID080_row1897,80,Aqueous outcome,Unknown
+ID080_row1898,80,Aqueous outcome,Unknown
+ID080_row1899,80,Aqueous outcome,Unknown
+ID080_row1900,80,Aqueous outcome,Unknown
+ID080_row1901,80,Aqueous outcome,Unknown
+ID080_row1902,80,Aqueous outcome,Unknown
+ID080_row1903,80,Aqueous outcome,Unknown
+ID080_row1904,80,Aqueous outcome,Unknown
+ID080_row1905,80,Aqueous outcome,Unknown
+ID080_row1906,80,Aqueous outcome,Unknown
+ID080_row1907,80,Aqueous outcome,Unknown
+ID080_row1908,80,Aqueous outcome,Unknown
+ID080_row1909,80,Aqueous outcome,Unknown
+ID080_row1910,80,Aqueous outcome,Unknown
+ID080_row1911,80,Aqueous outcome,Unknown
+ID080_row1912,80,Aqueous outcome,Unknown
+ID080_row1913,80,Aqueous outcome,Unknown
+ID080_row1914,80,Aqueous outcome,Unknown
+ID080_row1915,80,Aqueous outcome,Unknown
+ID080_row1916,80,Aqueous outcome,Unknown
+ID080_row1917,80,Aqueous outcome,Unknown
+ID080_row1918,80,Aqueous outcome,Unknown
+ID080_row1919,80,Aqueous outcome,Unknown
+ID080_row1920,80,Aqueous outcome,Unknown
+ID080_row1921,80,Aqueous outcome,Unknown
+ID080_row1922,80,Aqueous outcome,Unknown
+ID080_row1923,80,Aqueous outcome,Unknown
+ID080_row1924,80,Aqueous outcome,Unknown
+ID080_row1925,80,Aqueous outcome,Unknown
+ID080_row1926,80,Aqueous outcome,Unknown
+ID080_row1927,80,Aqueous outcome,Unknown
+ID080_row1928,80,Aqueous outcome,Unknown
+ID080_row1929,80,Aqueous outcome,Unknown
+ID080_row1930,80,Aqueous outcome,Unknown
+ID080_row1931,80,Aqueous outcome,Unknown
+ID080_row1932,80,Aqueous outcome,Unknown
+ID080_row1933,80,Aqueous outcome,Unknown
+ID080_row1934,80,Aqueous outcome,Unknown
+ID080_row1935,80,Aqueous outcome,Unknown
+ID080_row1936,80,Aqueous outcome,Unknown
+ID080_row1937,80,Aqueous outcome,Unknown
+ID080_row1938,80,Aqueous outcome,Unknown
+ID080_row1939,80,Aqueous outcome,Unknown
+ID081_row1940,81,DTPA,Residual or extractable concentration
+ID081_row1941,81,DTPA,Residual or extractable concentration
+ID081_row1942,81,DTPA,Residual or extractable concentration
+ID081_row1943,81,DTPA,Residual or extractable concentration
+ID081_row1944,81,DTPA,Residual or extractable concentration
+ID081_row1945,81,DTPA,Residual or extractable concentration
+ID082_row1946,82,TCLP,Residual or extractable concentration
+ID082_row1947,82,TCLP,Residual or extractable concentration
+ID082_row1948,82,TCLP,Residual or extractable concentration
+ID082_row1949,82,TCLP,Residual or extractable concentration
+ID082_row1950,82,TCLP,Residual or extractable concentration
+ID082_row1951,82,TCLP,Residual or extractable concentration
+ID082_row1952,82,TCLP,Residual or extractable concentration
+ID082_row1953,82,TCLP,Residual or extractable concentration
+ID082_row1954,82,TCLP,Residual or extractable concentration
+ID082_row1955,82,TCLP,Residual or extractable concentration
+ID082_row1956,82,TCLP,Residual or extractable concentration
+ID082_row1957,82,TCLP,Residual or extractable concentration
+ID082_row1958,82,CaCl2,Residual or extractable concentration
+ID082_row1959,82,CaCl2,Residual or extractable concentration
+ID082_row1960,82,CaCl2,Residual or extractable concentration
+ID082_row1961,82,CaCl2,Residual or extractable concentration
+ID082_row1962,82,CaCl2,Residual or extractable concentration
+ID082_row1963,82,CaCl2,Residual or extractable concentration
+ID082_row1964,82,CaCl2,Residual or extractable concentration
+ID082_row1965,82,CaCl2,Residual or extractable concentration
+ID082_row1966,82,CaCl2,Residual or extractable concentration
+ID082_row1967,82,CaCl2,Residual or extractable concentration
+ID082_row1968,82,CaCl2,Residual or extractable concentration
+ID082_row1969,82,CaCl2,Residual or extractable concentration
+ID083_row1970,83,HJ/T 299,Residual or extractable concentration
+ID083_row1971,83,HJ/T 299,Residual or extractable concentration
+ID083_row1972,83,HJ/T 299,Residual or extractable concentration
+ID083_row1973,83,HJ/T 299,Residual or extractable concentration
+ID083_row1974,83,HJ/T 299,Residual or extractable concentration
+ID083_row1975,83,HJ/T 299,Residual or extractable concentration
+ID083_row1976,83,HJ/T 299,Residual or extractable concentration
+ID083_row1977,83,HJ/T 299,Residual or extractable concentration
+ID083_row1978,83,HJ/T 299,Residual or extractable concentration
+ID083_row1979,83,HJ/T 299,Residual or extractable concentration
+ID083_row1980,83,HJ/T 299,Residual or extractable concentration
+ID083_row1981,83,HJ/T 299,Residual or extractable concentration
+ID083_row1982,83,HJ/T 299,Residual or extractable concentration
+ID083_row1983,83,HJ/T 299,Residual or extractable concentration
+ID083_row1984,83,HJ/T 299,Residual or extractable concentration
+ID083_row1985,83,HJ/T 299,Residual or extractable concentration
+ID083_row1986,83,HJ/T 299,Residual or extractable concentration
+ID083_row1987,83,HJ/T 299,Residual or extractable concentration
+ID083_row1988,83,HJ/T 299,Residual or extractable concentration
+ID083_row1989,83,HJ/T 299,Residual or extractable concentration
+ID083_row1990,83,HJ/T 299,Residual or extractable concentration
+ID083_row1991,83,HJ/T 299,Residual or extractable concentration
+ID083_row1992,83,HJ/T 299,Residual or extractable concentration
+ID083_row1993,83,HJ/T 299,Residual or extractable concentration
+ID083_row1994,83,HJ/T 299,Residual or extractable concentration
+ID083_row1995,83,HJ/T 299,Residual or extractable concentration
+ID083_row1996,83,HJ/T 299,Residual or extractable concentration
+ID083_row1997,83,Aqueous outcome,Unknown
+ID083_row1998,83,Aqueous outcome,Unknown
+ID083_row1999,83,Aqueous outcome,Unknown
+ID083_row2000,83,Aqueous outcome,Unknown
+ID083_row2001,83,Aqueous outcome,Unknown
+ID083_row2002,83,Aqueous outcome,Unknown
+ID083_row2003,83,Aqueous outcome,Unknown
+ID083_row2004,83,Aqueous outcome,Unknown
+ID083_row2005,83,Aqueous outcome,Unknown
+ID083_row2006,83,Aqueous outcome,Unknown
+ID083_row2007,83,Aqueous outcome,Unknown
+ID083_row2008,83,Aqueous outcome,Unknown
+ID083_row2009,83,Aqueous outcome,Unknown
+ID083_row2010,83,Aqueous outcome,Unknown
+ID083_row2011,83,Aqueous outcome,Unknown
+ID084_row2012,84,DTPA,Residual or extractable concentration
+ID084_row2013,84,DTPA,Residual or extractable concentration
+ID084_row2014,84,DTPA,Residual or extractable concentration
+ID084_row2015,84,DTPA,Residual or extractable concentration
+ID084_row2016,84,DTPA,Residual or extractable concentration
+ID084_row2017,84,DTPA,Residual or extractable concentration
+ID084_row2018,84,TCLP,Residual or extractable concentration
+ID084_row2019,84,TCLP,Residual or extractable concentration
+ID084_row2020,84,TCLP,Residual or extractable concentration
+ID084_row2021,84,TCLP,Residual or extractable concentration
+ID084_row2022,84,TCLP,Residual or extractable concentration
+ID084_row2023,84,TCLP,Residual or extractable concentration
+ID084_row2024,84,Total soil burden,Other identifiable endpoint
+ID084_row2025,84,Total soil burden,Other identifiable endpoint
+ID084_row2026,84,Total soil burden,Other identifiable endpoint
+ID084_row2027,84,Total soil burden,Other identifiable endpoint
+ID084_row2028,84,Total soil burden,Other identifiable endpoint
+ID084_row2029,84,Total soil burden,Other identifiable endpoint
+ID084_row2030,84,Total soil burden,Other identifiable endpoint
+ID084_row2031,84,Total soil burden,Other identifiable endpoint
+ID084_row2032,84,Total soil burden,Other identifiable endpoint
+ID084_row2033,84,Other named concentration,Residual or extractable concentration
+ID084_row2034,84,Unknown,Unknown
+ID084_row2035,84,Other named concentration,Residual or extractable concentration
+ID084_row2036,84,Other named concentration,Residual or extractable concentration
+ID084_row2037,84,Other named concentration,Residual or extractable concentration
+ID084_row2038,84,Unknown,Unknown
+ID084_row2039,84,Other named concentration,Residual or extractable concentration
+ID084_row2040,84,Other named concentration,Residual or extractable concentration
+ID085_row2041,85,DTPA,Residual or extractable concentration
+ID085_row2042,85,DTPA,Residual or extractable concentration
+ID085_row2043,85,DTPA,Residual or extractable concentration
+ID085_row2044,85,DTPA,Residual or extractable concentration
+ID085_row2045,85,DTPA,Unknown
+ID085_row2046,85,DTPA,Residual or extractable concentration
+ID085_row2047,85,DTPA,Residual or extractable concentration
+ID085_row2048,85,DTPA,Residual or extractable concentration
+ID085_row2049,85,DTPA,Residual or extractable concentration
+ID085_row2050,85,DTPA,Unknown
+ID085_row2051,85,DTPA,Residual or extractable concentration
+ID085_row2052,85,DTPA,Residual or extractable concentration
+ID085_row2053,85,DTPA,Residual or extractable concentration
+ID085_row2054,85,DTPA,Residual or extractable concentration
+ID085_row2055,85,DTPA,Unknown
+ID085_row2056,85,DTPA,Residual or extractable concentration
+ID085_row2057,85,DTPA,Residual or extractable concentration
+ID085_row2058,85,DTPA,Residual or extractable concentration
+ID085_row2059,85,DTPA,Residual or extractable concentration
+ID085_row2060,85,DTPA,Unknown
+ID085_row2061,85,Other named concentration,Residual or extractable concentration
+ID085_row2062,85,Other named concentration,Residual or extractable concentration
+ID085_row2063,85,Other named concentration,Residual or extractable concentration
+ID085_row2064,85,Other named concentration,Residual or extractable concentration
+ID085_row2065,85,Other documented,Other identifiable endpoint
+ID085_row2066,85,Other documented,Other identifiable endpoint
+ID085_row2067,85,Other documented,Other identifiable endpoint
+ID085_row2068,85,Other documented,Other identifiable endpoint
+ID085_row2069,85,Aqueous outcome,Unknown
+ID085_row2070,85,Aqueous outcome,Unknown
+ID086_row2071,86,DTPA,Residual or extractable concentration
+ID086_row2072,86,DTPA,Residual or extractable concentration
+ID086_row2073,86,DTPA,Residual or extractable concentration
+ID086_row2074,86,DTPA,Residual or extractable concentration
+ID086_row2075,86,DTPA,Residual or extractable concentration
+ID086_row2076,86,DTPA,Residual or extractable concentration
+ID086_row2077,86,DTPA,Residual or extractable concentration
+ID086_row2078,86,DTPA,Residual or extractable concentration
+ID086_row2079,86,DTPA,Residual or extractable concentration
+ID086_row2080,86,DTPA,Residual or extractable concentration
+ID086_row2081,86,DTPA,Residual or extractable concentration
+ID086_row2082,86,DTPA,Residual or extractable concentration
+ID086_row2083,86,DTPA,Residual or extractable concentration
+ID086_row2084,86,DTPA,Residual or extractable concentration
+ID086_row2085,86,DTPA,Residual or extractable concentration
+ID086_row2086,86,DTPA,Residual or extractable concentration
+ID086_row2087,86,DTPA,Residual or extractable concentration
+ID086_row2088,86,DTPA,Residual or extractable concentration
+ID086_row2089,86,DTPA,Residual or extractable concentration
+ID086_row2090,86,DTPA,Residual or extractable concentration
+ID086_row2091,86,DTPA,Residual or extractable concentration
+ID086_row2092,86,DTPA,Residual or extractable concentration
+ID086_row2093,86,DTPA,Residual or extractable concentration
+ID086_row2094,86,DTPA,Residual or extractable concentration
+ID086_row2095,86,DTPA,Residual or extractable concentration
+ID086_row2096,86,DTPA,Residual or extractable concentration
+ID086_row2097,86,DTPA,Residual or extractable concentration
+ID086_row2098,86,DTPA,Residual or extractable concentration
+ID086_row2099,86,DTPA,Residual or extractable concentration
+ID086_row2100,86,DTPA,Residual or extractable concentration
+ID086_row2101,86,DTPA,Residual or extractable concentration
+ID086_row2102,86,DTPA,Residual or extractable concentration
+ID086_row2103,86,DTPA,Residual or extractable concentration
+ID086_row2104,86,DTPA,Residual or extractable concentration
+ID086_row2105,86,DTPA,Residual or extractable concentration
+ID086_row2106,86,DTPA,Residual or extractable concentration
+ID086_row2107,86,DTPA,Residual or extractable concentration
+ID086_row2108,86,DTPA,Residual or extractable concentration
+ID086_row2109,86,DTPA,Residual or extractable concentration
+ID086_row2110,86,DTPA,Residual or extractable concentration
+ID086_row2111,86,DTPA,Residual or extractable concentration
+ID086_row2112,86,DTPA,Residual or extractable concentration
+ID086_row2113,86,DTPA,Residual or extractable concentration
+ID086_row2114,86,DTPA,Residual or extractable concentration
+ID086_row2115,86,DTPA,Residual or extractable concentration
+ID086_row2116,86,DTPA,Residual or extractable concentration
+ID086_row2117,86,TCLP,Residual or extractable concentration
+ID086_row2118,86,TCLP,Residual or extractable concentration
+ID086_row2119,86,TCLP,Residual or extractable concentration
+ID086_row2120,86,TCLP,Residual or extractable concentration
+ID086_row2121,86,TCLP,Residual or extractable concentration
+ID086_row2122,86,TCLP,Residual or extractable concentration
+ID086_row2123,86,TCLP,Unknown
+ID086_row2124,86,TCLP,Unknown
+ID086_row2125,86,TCLP,Residual or extractable concentration
+ID086_row2126,86,TCLP,Residual or extractable concentration
+ID086_row2127,86,TCLP,Residual or extractable concentration
+ID086_row2128,86,TCLP,Residual or extractable concentration
+ID086_row2129,86,TCLP,Residual or extractable concentration
+ID086_row2130,86,TCLP,Residual or extractable concentration
+ID086_row2131,86,TCLP,Residual or extractable concentration
+ID086_row2132,86,TCLP,Residual or extractable concentration
+ID086_row2133,86,TCLP,Residual or extractable concentration
+ID086_row2134,86,TCLP,Residual or extractable concentration
+ID086_row2135,86,TCLP,Residual or extractable concentration
+ID086_row2136,86,TCLP,Residual or extractable concentration
+ID087_row2137,87,Sequential fraction,Other identifiable endpoint
+ID087_row2138,87,Sequential fraction,Other identifiable endpoint
+ID087_row2139,87,Sequential fraction,Other identifiable endpoint
+ID087_row2140,87,Sequential fraction,Other identifiable endpoint
+ID088_row2141,88,DTPA,Residual or extractable concentration
+ID088_row2142,88,DTPA,Residual or extractable concentration
+ID088_row2143,88,DTPA,Residual or extractable concentration
+ID088_row2144,88,DTPA,Residual or extractable concentration
+ID088_row2145,88,DTPA,Residual or extractable concentration
+ID088_row2146,88,DTPA,Residual or extractable concentration
+ID088_row2147,88,DTPA,Residual or extractable concentration
+ID088_row2148,88,DTPA,Residual or extractable concentration
+ID088_row2149,88,DTPA,Residual or extractable concentration
+ID088_row2150,88,DTPA,Residual or extractable concentration
+ID088_row2151,88,DTPA,Residual or extractable concentration
+ID088_row2152,88,DTPA,Residual or extractable concentration
+ID088_row2153,88,DTPA,Residual or extractable concentration
+ID088_row2154,88,DTPA,Residual or extractable concentration
+ID088_row2155,88,DTPA,Residual or extractable concentration
+ID088_row2156,88,DTPA,Residual or extractable concentration
+ID088_row2157,88,DTPA,Residual or extractable concentration
+ID088_row2158,88,DTPA,Residual or extractable concentration
+ID088_row2159,88,DTPA,Residual or extractable concentration
+ID088_row2160,88,DTPA,Residual or extractable concentration
+ID088_row2161,88,DTPA,Residual or extractable concentration
+ID088_row2162,88,DTPA,Residual or extractable concentration
+ID088_row2163,88,DTPA,Residual or extractable concentration
+ID088_row2164,88,DTPA,Residual or extractable concentration
+ID088_row2165,88,DTPA,Residual or extractable concentration
+ID088_row2166,88,DTPA,Residual or extractable concentration
+ID088_row2167,88,DTPA,Residual or extractable concentration
+ID088_row2168,88,DTPA,Residual or extractable concentration
+ID088_row2169,88,DTPA,Residual or extractable concentration
+ID088_row2170,88,DTPA,Residual or extractable concentration
+ID088_row2171,88,DTPA,Residual or extractable concentration
+ID088_row2172,88,DTPA,Residual or extractable concentration
+ID088_row2173,88,DTPA,Residual or extractable concentration
+ID088_row2174,88,DTPA,Residual or extractable concentration
+ID088_row2175,88,DTPA,Residual or extractable concentration
+ID088_row2176,88,DTPA,Residual or extractable concentration
+ID088_row2177,88,DTPA,Residual or extractable concentration
+ID088_row2178,88,DTPA,Residual or extractable concentration
+ID088_row2179,88,DTPA,Residual or extractable concentration
+ID088_row2180,88,DTPA,Residual or extractable concentration
+ID088_row2181,88,DTPA,Residual or extractable concentration
+ID088_row2182,88,DTPA,Residual or extractable concentration
+ID088_row2183,88,DTPA,Residual or extractable concentration
+ID088_row2184,88,DTPA,Residual or extractable concentration
+ID088_row2185,88,DTPA,Residual or extractable concentration
+ID088_row2186,88,DTPA,Residual or extractable concentration
+ID088_row2187,88,DTPA,Residual or extractable concentration
+ID088_row2188,88,DTPA,Residual or extractable concentration
+ID088_row2189,88,DTPA,Residual or extractable concentration
+ID088_row2190,88,DTPA,Residual or extractable concentration
+ID088_row2191,88,DTPA,Residual or extractable concentration
+ID088_row2192,88,DTPA,Residual or extractable concentration
+ID088_row2193,88,DTPA,Residual or extractable concentration
+ID088_row2194,88,DTPA,Residual or extractable concentration
+ID088_row2195,88,DTPA,Residual or extractable concentration
+ID088_row2196,88,DTPA,Residual or extractable concentration
+ID088_row2197,88,DTPA,Residual or extractable concentration
+ID088_row2198,88,DTPA,Residual or extractable concentration
+ID088_row2199,88,DTPA,Residual or extractable concentration
+ID088_row2200,88,DTPA,Residual or extractable concentration
+ID088_row2201,88,DTPA,Residual or extractable concentration
+ID088_row2202,88,DTPA,Residual or extractable concentration
+ID088_row2203,88,DTPA,Residual or extractable concentration
+ID088_row2204,88,DTPA,Residual or extractable concentration
+ID088_row2205,88,DTPA,Residual or extractable concentration
+ID088_row2206,88,DTPA,Residual or extractable concentration
+ID088_row2207,88,DTPA,Residual or extractable concentration
+ID088_row2208,88,DTPA,Residual or extractable concentration
+ID088_row2209,88,DTPA,Residual or extractable concentration
+ID088_row2210,88,DTPA,Residual or extractable concentration
+ID088_row2211,88,DTPA,Residual or extractable concentration
+ID088_row2212,88,DTPA,Residual or extractable concentration
+ID088_row2213,88,TCLP,Residual or extractable concentration
+ID088_row2214,88,TCLP,Residual or extractable concentration
+ID088_row2215,88,TCLP,Residual or extractable concentration
+ID088_row2216,88,TCLP,Residual or extractable concentration
+ID088_row2217,88,TCLP,Residual or extractable concentration
+ID088_row2218,88,TCLP,Residual or extractable concentration
+ID088_row2219,88,TCLP,Residual or extractable concentration
+ID088_row2220,88,TCLP,Residual or extractable concentration
+ID088_row2221,88,TCLP,Residual or extractable concentration
+ID088_row2222,88,TCLP,Residual or extractable concentration
+ID088_row2223,88,TCLP,Residual or extractable concentration
+ID088_row2224,88,TCLP,Residual or extractable concentration
+ID088_row2225,88,TCLP,Residual or extractable concentration
+ID088_row2226,88,TCLP,Residual or extractable concentration
+ID088_row2227,88,TCLP,Residual or extractable concentration
+ID088_row2228,88,TCLP,Residual or extractable concentration
+ID088_row2229,88,TCLP,Residual or extractable concentration
+ID088_row2230,88,TCLP,Residual or extractable concentration
+ID088_row2231,88,TCLP,Residual or extractable concentration
+ID088_row2232,88,TCLP,Residual or extractable concentration
+ID088_row2233,88,TCLP,Residual or extractable concentration
+ID088_row2234,88,TCLP,Residual or extractable concentration
+ID088_row2235,88,TCLP,Residual or extractable concentration
+ID088_row2236,88,TCLP,Residual or extractable concentration
+ID088_row2237,88,TCLP,Residual or extractable concentration
+ID088_row2238,88,TCLP,Residual or extractable concentration
+ID088_row2239,88,TCLP,Residual or extractable concentration
+ID088_row2240,88,TCLP,Residual or extractable concentration
+ID088_row2241,88,TCLP,Residual or extractable concentration
+ID088_row2242,88,TCLP,Residual or extractable concentration
+ID088_row2243,88,TCLP,Residual or extractable concentration
+ID088_row2244,88,TCLP,Residual or extractable concentration
+ID088_row2245,88,TCLP,Residual or extractable concentration
+ID088_row2246,88,TCLP,Residual or extractable concentration
+ID088_row2247,88,TCLP,Residual or extractable concentration
+ID088_row2248,88,TCLP,Residual or extractable concentration
+ID088_row2249,88,TCLP,Residual or extractable concentration
+ID088_row2250,88,TCLP,Residual or extractable concentration
+ID088_row2251,88,TCLP,Residual or extractable concentration
+ID088_row2252,88,TCLP,Residual or extractable concentration
+ID088_row2253,88,TCLP,Residual or extractable concentration
+ID088_row2254,88,TCLP,Residual or extractable concentration
+ID088_row2255,88,TCLP,Residual or extractable concentration
+ID088_row2256,88,TCLP,Residual or extractable concentration
+ID088_row2257,88,TCLP,Residual or extractable concentration
+ID088_row2258,88,TCLP,Residual or extractable concentration
+ID088_row2259,88,TCLP,Residual or extractable concentration
+ID088_row2260,88,TCLP,Residual or extractable concentration
+ID088_row2261,88,TCLP,Residual or extractable concentration
+ID088_row2262,88,TCLP,Residual or extractable concentration
+ID088_row2263,88,TCLP,Residual or extractable concentration
+ID088_row2264,88,TCLP,Residual or extractable concentration
+ID088_row2265,88,TCLP,Residual or extractable concentration
+ID088_row2266,88,TCLP,Residual or extractable concentration
+ID088_row2267,88,TCLP,Residual or extractable concentration
+ID088_row2268,88,TCLP,Residual or extractable concentration
+ID088_row2269,88,TCLP,Residual or extractable concentration
+ID088_row2270,88,TCLP,Residual or extractable concentration
+ID088_row2271,88,TCLP,Residual or extractable concentration
+ID088_row2272,88,TCLP,Residual or extractable concentration
+ID088_row2273,88,TCLP,Residual or extractable concentration
+ID088_row2274,88,TCLP,Residual or extractable concentration
+ID088_row2275,88,TCLP,Residual or extractable concentration
+ID088_row2276,88,TCLP,Residual or extractable concentration
+ID088_row2277,88,TCLP,Residual or extractable concentration
+ID088_row2278,88,TCLP,Residual or extractable concentration
+ID088_row2279,88,TCLP,Residual or extractable concentration
+ID088_row2280,88,TCLP,Residual or extractable concentration
+ID088_row2281,88,TCLP,Residual or extractable concentration
+ID088_row2282,88,TCLP,Residual or extractable concentration
+ID088_row2283,88,TCLP,Residual or extractable concentration
+ID088_row2284,88,TCLP,Residual or extractable concentration
+ID088_row2285,88,Column leachate,Residual or extractable concentration
+ID088_row2286,88,Column leachate,Residual or extractable concentration
+ID088_row2287,88,Column leachate,Residual or extractable concentration
+ID088_row2288,88,Column leachate,Residual or extractable concentration
+ID088_row2289,88,Column leachate,Residual or extractable concentration
+ID088_row2290,88,Column leachate,Residual or extractable concentration
+ID088_row2291,88,Column leachate,Residual or extractable concentration
+ID088_row2292,88,Column leachate,Residual or extractable concentration
+ID088_row2293,88,Column leachate,Residual or extractable concentration
+ID088_row2294,88,Column leachate,Residual or extractable concentration
+ID088_row2295,88,Column leachate,Residual or extractable concentration
+ID088_row2296,88,Column leachate,Residual or extractable concentration
+ID088_row2297,88,Column leachate,Residual or extractable concentration
+ID088_row2298,88,Column leachate,Residual or extractable concentration
+ID088_row2299,88,Column leachate,Residual or extractable concentration
+ID088_row2300,88,Column leachate,Residual or extractable concentration
+ID088_row2301,88,Column leachate,Residual or extractable concentration
+ID088_row2302,88,Column leachate,Residual or extractable concentration
+ID088_row2303,88,Column leachate,Residual or extractable concentration
+ID088_row2304,88,Column leachate,Residual or extractable concentration
+ID088_row2305,88,Column leachate,Residual or extractable concentration
+ID088_row2306,88,Column leachate,Residual or extractable concentration
+ID088_row2307,88,Column leachate,Residual or extractable concentration
+ID088_row2308,88,Column leachate,Residual or extractable concentration
+ID088_row2309,88,Column leachate,Residual or extractable concentration
+ID088_row2310,88,Column leachate,Residual or extractable concentration
+ID088_row2311,88,Column leachate,Residual or extractable concentration
+ID088_row2312,88,Column leachate,Residual or extractable concentration
+ID088_row2313,88,Column leachate,Residual or extractable concentration
+ID088_row2314,88,Column leachate,Residual or extractable concentration
+ID088_row2315,88,Column leachate,Residual or extractable concentration
+ID088_row2316,88,Column leachate,Residual or extractable concentration
+ID088_row2317,88,Column leachate,Residual or extractable concentration
+ID088_row2318,88,Column leachate,Residual or extractable concentration
+ID088_row2319,88,Column leachate,Residual or extractable concentration
+ID088_row2320,88,Column leachate,Residual or extractable concentration
+ID088_row2321,88,Column leachate,Residual or extractable concentration
+ID088_row2322,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2323,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2324,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2325,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2326,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2327,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2328,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2329,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2330,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2331,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2332,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2333,88,Aqueous outcome,Unknown
+ID088_row2334,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2335,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2336,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2337,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2338,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2339,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2340,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2341,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2342,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2343,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2344,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2345,88,Aqueous outcome,Unknown
+ID088_row2346,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2347,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2348,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2349,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2350,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2351,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2352,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2353,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2354,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2355,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2356,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2357,88,Aqueous outcome,Unknown
+ID088_row2358,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2359,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2360,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2361,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2362,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2363,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2364,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2365,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2366,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2367,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2368,88,Aqueous outcome,Immobilized or removed amount conversion
+ID088_row2369,88,Aqueous outcome,Unknown
+ID089_row2370,89,Other named concentration,Residual or extractable concentration
+ID089_row2371,89,Other named concentration,Residual or extractable concentration
+ID089_row2372,89,Other named concentration,Residual or extractable concentration
+ID089_row2373,89,Other named concentration,Residual or extractable concentration
+ID089_row2374,89,Other named concentration,Residual or extractable concentration
+ID089_row2375,89,Other named concentration,Residual or extractable concentration
+ID089_row2376,89,Other named concentration,Residual or extractable concentration
+ID089_row2377,89,Other named concentration,Residual or extractable concentration
+ID089_row2378,89,Other named concentration,Residual or extractable concentration
+ID089_row2379,89,Other named concentration,Residual or extractable concentration
+ID089_row2380,89,Other named concentration,Residual or extractable concentration
+ID089_row2381,89,Other named concentration,Residual or extractable concentration
+ID089_row2382,89,Other named concentration,Residual or extractable concentration
+ID089_row2383,89,Other named concentration,Residual or extractable concentration
+ID089_row2384,89,Other named concentration,Residual or extractable concentration
+ID089_row2385,89,Other named concentration,Residual or extractable concentration
+ID089_row2386,89,Other named concentration,Residual or extractable concentration
+ID089_row2387,89,Other named concentration,Residual or extractable concentration
+ID089_row2388,89,Other named concentration,Residual or extractable concentration
+ID089_row2389,89,Other named concentration,Residual or extractable concentration
+ID089_row2390,89,Other named concentration,Residual or extractable concentration
+ID089_row2391,89,Other named concentration,Residual or extractable concentration
+ID089_row2392,89,Other named concentration,Residual or extractable concentration
+ID089_row2393,89,Other named concentration,Residual or extractable concentration
+ID089_row2394,89,Other named concentration,Residual or extractable concentration
+ID089_row2395,89,Other named concentration,Residual or extractable concentration
+ID089_row2396,89,Other named concentration,Residual or extractable concentration
+ID089_row2397,89,Other named concentration,Residual or extractable concentration
+ID089_row2398,89,Other named concentration,Residual or extractable concentration
+ID089_row2399,89,Other named concentration,Residual or extractable concentration
+ID089_row2400,89,Other named concentration,Residual or extractable concentration
+ID089_row2401,89,Other named concentration,Residual or extractable concentration
+ID089_row2402,89,TCLP,Residual or extractable concentration
+ID089_row2403,89,TCLP,Residual or extractable concentration
+ID089_row2404,89,TCLP,Residual or extractable concentration
+ID089_row2405,89,TCLP,Residual or extractable concentration
+ID089_row2406,89,TCLP,Residual or extractable concentration
+ID089_row2407,89,TCLP,Residual or extractable concentration
+ID089_row2408,89,TCLP,Residual or extractable concentration
+ID089_row2409,89,TCLP,Residual or extractable concentration
+ID089_row2410,89,TCLP,Residual or extractable concentration
+ID089_row2411,89,TCLP,Residual or extractable concentration
+ID089_row2412,89,TCLP,Residual or extractable concentration
+ID089_row2413,89,TCLP,Residual or extractable concentration
+ID089_row2414,89,TCLP,Residual or extractable concentration
+ID089_row2415,89,TCLP,Residual or extractable concentration
+ID089_row2416,89,TCLP,Residual or extractable concentration
+ID089_row2417,89,TCLP,Residual or extractable concentration
+ID089_row2418,89,TCLP,Residual or extractable concentration
+ID089_row2419,89,TCLP,Residual or extractable concentration
+ID089_row2420,89,TCLP,Residual or extractable concentration
+ID089_row2421,89,TCLP,Residual or extractable concentration
+ID089_row2422,89,TCLP,Residual or extractable concentration
+ID089_row2423,89,TCLP,Residual or extractable concentration
+ID089_row2424,89,TCLP,Residual or extractable concentration
+ID089_row2425,89,TCLP,Residual or extractable concentration
+ID089_row2426,89,TCLP,Residual or extractable concentration
+ID089_row2427,89,TCLP,Residual or extractable concentration
+ID089_row2428,89,TCLP,Residual or extractable concentration
+ID089_row2429,89,TCLP,Residual or extractable concentration
+ID089_row2430,89,TCLP,Residual or extractable concentration
+ID089_row2431,89,TCLP,Residual or extractable concentration
+ID089_row2432,89,TCLP,Residual or extractable concentration
+ID089_row2433,89,TCLP,Residual or extractable concentration
+ID089_row2434,89,Aqueous outcome,Unknown
+ID089_row2435,89,Aqueous outcome,Unknown
+ID089_row2436,89,Aqueous outcome,Unknown
+ID089_row2437,89,Aqueous outcome,Unknown
+ID089_row2438,89,Aqueous outcome,Unknown
+ID089_row2439,89,Aqueous outcome,Unknown
+ID089_row2440,89,Aqueous outcome,Unknown
+ID089_row2441,89,Aqueous outcome,Unknown
+ID090_row2442,90,TCLP,Residual or extractable concentration
+ID090_row2443,90,TCLP,Residual or extractable concentration
+ID090_row2444,90,TCLP,Residual or extractable concentration
+ID090_row2445,90,TCLP,Residual or extractable concentration
+ID090_row2446,90,TCLP,Residual or extractable concentration
+ID090_row2447,90,Other documented,Other identifiable endpoint
+ID090_row2448,90,Other documented,Other identifiable endpoint
+ID090_row2449,90,Other documented,Other identifiable endpoint
+ID090_row2450,90,Other documented,Other identifiable endpoint
+ID090_row2451,90,Other documented,Other identifiable endpoint
+ID090_row2452,90,Other documented,Other identifiable endpoint
+ID090_row2453,90,Other documented,Other identifiable endpoint
+ID090_row2454,90,Other documented,Other identifiable endpoint
+ID090_row2455,90,Other documented,Other identifiable endpoint
+ID090_row2456,90,Other documented,Other identifiable endpoint
+ID091_row2457,91,CaCl2,Residual or extractable concentration
+ID091_row2458,91,CaCl2,Residual or extractable concentration
+ID091_row2459,91,CaCl2,Residual or extractable concentration
+ID091_row2460,91,CaCl2,Residual or extractable concentration
+ID091_row2461,91,CaCl2,Residual or extractable concentration
+ID091_row2462,91,CaCl2,Residual or extractable concentration
+ID091_row2463,91,CaCl2,Residual or extractable concentration
+ID091_row2464,91,CaCl2,Residual or extractable concentration
+ID092_row2465,92,TCLP,Residual or extractable concentration
+ID092_row2466,92,TCLP,Residual or extractable concentration
+ID092_row2467,92,Aqueous outcome,Unknown
+ID092_row2468,92,Aqueous outcome,Unknown
+ID092_row2469,92,Aqueous outcome,Unknown
+ID092_row2470,92,Aqueous outcome,Unknown
+ID092_row2471,92,Aqueous outcome,Unknown
+ID092_row2472,92,Aqueous outcome,Unknown
+ID092_row2473,92,Aqueous outcome,Unknown
+ID092_row2474,92,Aqueous outcome,Unknown
+ID092_row2475,92,Aqueous outcome,Unknown
+ID092_row2476,92,Aqueous outcome,Unknown
+ID092_row2477,92,Aqueous outcome,Unknown
+ID092_row2478,92,Aqueous outcome,Unknown
+ID092_row2479,92,Aqueous outcome,Unknown
+ID092_row2480,92,Aqueous outcome,Unknown
+ID092_row2481,92,Aqueous outcome,Unknown
+ID092_row2482,92,Aqueous outcome,Unknown
+ID092_row2483,92,Aqueous outcome,Unknown
+ID092_row2484,92,Aqueous outcome,Unknown
+ID092_row2485,92,Aqueous outcome,Unknown
+ID092_row2486,92,Other documented,Other identifiable endpoint
+ID092_row2487,92,Other documented,Other identifiable endpoint
+ID092_row2488,92,Other documented,Other identifiable endpoint
+ID092_row2489,92,Other documented,Other identifiable endpoint
+ID093_row2490,93,DTPA,Residual or extractable concentration
+ID093_row2491,93,DTPA,Residual or extractable concentration
+ID093_row2492,93,DTPA,Residual or extractable concentration
+ID093_row2493,93,DTPA,Residual or extractable concentration
+ID093_row2494,93,DTPA,Residual or extractable concentration
+ID093_row2495,93,DTPA,Residual or extractable concentration
+ID093_row2496,93,DTPA,Residual or extractable concentration
+ID093_row2497,93,DTPA,Residual or extractable concentration
+ID093_row2498,93,DTPA,Residual or extractable concentration
+ID093_row2499,93,DTPA,Residual or extractable concentration
+ID093_row2500,93,DTPA,Residual or extractable concentration
+ID093_row2501,93,DTPA,Residual or extractable concentration
+ID093_row2502,93,NaHCO3,Residual or extractable concentration
+ID093_row2503,93,NaHCO3,Residual or extractable concentration
+ID093_row2504,93,NaHCO3,Residual or extractable concentration
+ID093_row2505,93,NaHCO3,Residual or extractable concentration
+ID093_row2506,93,NaHCO3,Residual or extractable concentration
+ID093_row2507,93,NaHCO3,Residual or extractable concentration
+ID094_row2508,94,Total soil burden,Other identifiable endpoint
+ID094_row2509,94,Sequential fraction,Other identifiable endpoint
+ID094_row2510,94,Other documented,Other identifiable endpoint
+ID094_row2511,94,Other documented,Other identifiable endpoint
+ID094_row2512,94,Total soil burden,Other identifiable endpoint
+ID094_row2513,94,Sequential fraction,Other identifiable endpoint
+ID094_row2514,94,Other documented,Other identifiable endpoint
+ID094_row2515,94,Other documented,Other identifiable endpoint
+ID094_row2516,94,Total soil burden,Other identifiable endpoint
+ID094_row2517,94,Sequential fraction,Other identifiable endpoint
+ID094_row2518,94,Other documented,Other identifiable endpoint
+ID094_row2519,94,Other documented,Other identifiable endpoint
+ID094_row2520,94,Total soil burden,Other identifiable endpoint
+ID094_row2521,94,Sequential fraction,Other identifiable endpoint
+ID094_row2522,94,Other documented,Other identifiable endpoint
+ID094_row2523,94,Other documented,Other identifiable endpoint
+ID094_row2524,94,Aqueous outcome,Unknown
+ID094_row2525,94,Aqueous outcome,Unknown
+ID094_row2526,94,Aqueous outcome,Unknown
+ID095_row2527,95,Total soil burden,Other identifiable endpoint
+ID095_row2528,95,Total soil burden,Other identifiable endpoint
+ID095_row2529,95,Aqueous outcome,Unknown
+ID095_row2530,95,Aqueous outcome,Unknown
+ID095_row2531,95,Aqueous outcome,Unknown
+ID095_row2532,95,Aqueous outcome,Unknown
+ID095_row2533,95,Unknown,Unknown
+ID095_row2534,95,Unknown,Unknown
+ID095_row2535,95,Aqueous outcome,Unknown
+ID095_row2536,95,Aqueous outcome,Unknown
+ID095_row2537,95,Aqueous outcome,Unknown
+ID095_row2538,95,Aqueous outcome,Unknown
+ID095_row2539,95,Aqueous outcome,Unknown
+ID095_row2540,95,Aqueous outcome,Unknown
+ID095_row2541,95,Aqueous outcome,Unknown
+ID095_row2542,95,Aqueous outcome,Unknown
+ID095_row2543,95,Aqueous outcome,Unknown
+ID095_row2544,95,Aqueous outcome,Unknown
+ID095_row2545,95,Aqueous outcome,Unknown
+ID095_row2546,95,Aqueous outcome,Unknown
+ID095_row2547,95,Aqueous outcome,Unknown
+ID095_row2548,95,Aqueous outcome,Unknown
+ID095_row2549,95,Aqueous outcome,Unknown
+ID095_row2550,95,Aqueous outcome,Unknown
+ID095_row2551,95,Aqueous outcome,Unknown
+ID095_row2552,95,Aqueous outcome,Unknown
+ID095_row2553,95,Aqueous outcome,Unknown
+ID095_row2554,95,Aqueous outcome,Unknown
+ID095_row2555,95,Other named concentration,Residual or extractable concentration
+ID095_row2556,95,Other named concentration,Residual or extractable concentration
+ID095_row2557,95,Other named concentration,Residual or extractable concentration
+ID095_row2558,95,Other named concentration,Residual or extractable concentration
+ID095_row2559,95,Other named concentration,Residual or extractable concentration
+ID095_row2560,95,Other named concentration,Residual or extractable concentration
+ID095_row2561,95,Other named concentration,Residual or extractable concentration
+ID095_row2562,95,Other named concentration,Residual or extractable concentration
+ID095_row2563,95,Other named concentration,Residual or extractable concentration
+ID095_row2564,95,Other named concentration,Residual or extractable concentration
+ID095_row2565,95,Other named concentration,Residual or extractable concentration
+ID095_row2566,95,Other named concentration,Residual or extractable concentration
+ID095_row2567,95,Other named concentration,Residual or extractable concentration
+ID095_row2568,95,Other documented,Other identifiable endpoint
+ID095_row2569,95,Other documented,Other identifiable endpoint
+ID095_row2570,95,Unknown,Unknown
+ID095_row2571,95,Unknown,Unknown
+ID095_row2572,95,Unknown,Unknown
+ID095_row2573,95,Unknown,Unknown
+ID095_row2574,95,Unknown,Unknown
+ID095_row2575,95,Unknown,Unknown
+ID095_row2576,95,Unknown,Unknown
+ID095_row2577,95,Other documented,Other identifiable endpoint
+ID095_row2578,95,Other documented,Other identifiable endpoint
+ID095_row2579,95,Other documented,Other identifiable endpoint
+ID095_row2580,95,Unknown,Unknown
+ID095_row2581,95,Unknown,Unknown
+ID095_row2582,95,Unknown,Unknown
+ID095_row2583,95,Unknown,Unknown
+ID095_row2584,95,Unknown,Unknown
+ID095_row2585,95,Unknown,Unknown
+ID095_row2586,95,Unknown,Unknown
+ID095_row2587,95,Unknown,Unknown
+ID095_row2588,95,Unknown,Unknown
+ID095_row2589,95,Unknown,Unknown
+ID095_row2590,95,Unknown,Unknown
+ID095_row2591,95,Unknown,Unknown
+ID095_row2592,95,Other documented,Other identifiable endpoint
+ID095_row2593,95,Other documented,Other identifiable endpoint
+ID095_row2594,95,Other documented,Other identifiable endpoint
+ID095_row2595,95,Other documented,Other identifiable endpoint
+ID095_row2596,95,Other documented,Other identifiable endpoint
+ID095_row2597,95,Other documented,Other identifiable endpoint
+ID095_row2598,95,Other documented,Other identifiable endpoint
+ID095_row2599,95,Other documented,Other identifiable endpoint
+ID096_row2600,96,TCLP,Directly reported IE
+ID096_row2601,96,TCLP,Unknown
+ID096_row2602,96,TCLP,Directly reported IE
+ID096_row2603,96,TCLP,Unknown
+ID096_row2604,96,TCLP,Directly reported IE
+ID096_row2605,96,TCLP,Directly reported IE
+ID096_row2606,96,TCLP,Unknown
+ID096_row2607,96,TCLP,Directly reported IE
+ID096_row2608,96,TCLP,Unknown
+ID096_row2609,96,TCLP,Directly reported IE
+ID096_row2610,96,TCLP,Directly reported IE
+ID096_row2611,96,TCLP,Unknown
+ID096_row2612,96,TCLP,Directly reported IE
+ID096_row2613,96,TCLP,Unknown
+ID096_row2614,96,TCLP,Directly reported IE
+ID096_row2615,96,TCLP,Directly reported IE
+ID096_row2616,96,TCLP,Unknown
+ID096_row2617,96,TCLP,Directly reported IE
+ID096_row2618,96,TCLP,Unknown
+ID096_row2619,96,TCLP,Directly reported IE
+ID096_row2620,96,TCLP,Directly reported IE
+ID096_row2621,96,TCLP,Unknown
+ID096_row2622,96,TCLP,Directly reported IE
+ID096_row2623,96,TCLP,Unknown
+ID096_row2624,96,TCLP,Directly reported IE
+ID096_row2625,96,TCLP,Directly reported IE
+ID096_row2626,96,TCLP,Unknown
+ID096_row2627,96,TCLP,Directly reported IE
+ID096_row2628,96,TCLP,Unknown
+ID096_row2629,96,TCLP,Directly reported IE
+ID096_row2630,96,TCLP,Directly reported IE
+ID096_row2631,96,TCLP,Unknown
+ID096_row2632,96,TCLP,Directly reported IE
+ID096_row2633,96,TCLP,Unknown
+ID096_row2634,96,TCLP,Directly reported IE
+ID096_row2635,96,TCLP,Directly reported IE
+ID096_row2636,96,TCLP,Unknown
+ID096_row2637,96,TCLP,Directly reported IE
+ID096_row2638,96,TCLP,Unknown
+ID096_row2639,96,TCLP,Directly reported IE
+ID096_row2640,96,TCLP,Directly reported IE
+ID096_row2641,96,TCLP,Unknown
+ID096_row2642,96,TCLP,Directly reported IE
+ID096_row2643,96,TCLP,Unknown
+ID096_row2644,96,TCLP,Directly reported IE
+ID096_row2645,96,TCLP,Directly reported IE
+ID096_row2646,96,TCLP,Unknown
+ID096_row2647,96,TCLP,Directly reported IE
+ID096_row2648,96,TCLP,Unknown
+ID096_row2649,96,TCLP,Directly reported IE
+ID096_row2650,96,TCLP,Directly reported IE
+ID096_row2651,96,TCLP,Unknown
+ID096_row2652,96,TCLP,Directly reported IE
+ID096_row2653,96,TCLP,Unknown
+ID096_row2654,96,TCLP,Directly reported IE
+ID096_row2655,96,TCLP,Directly reported IE
+ID096_row2656,96,TCLP,Unknown
+ID096_row2657,96,TCLP,Directly reported IE
+ID096_row2658,96,TCLP,Unknown
+ID096_row2659,96,TCLP,Directly reported IE
+ID097_row2660,97,NH4H2PO4,Residual or extractable concentration
+ID097_row2661,97,NH4H2PO4,Residual or extractable concentration
+ID097_row2662,97,NH4H2PO4,Residual or extractable concentration
+ID097_row2663,97,DTPA,Residual or extractable concentration
+ID097_row2664,97,DTPA,Residual or extractable concentration
+ID097_row2665,97,DTPA,Residual or extractable concentration
+ID097_row2666,97,Total soil burden,Other identifiable endpoint
+ID097_row2667,97,Total soil burden,Other identifiable endpoint
+ID097_row2668,97,Total soil burden,Other identifiable endpoint
+ID097_row2669,97,Total soil burden,Other identifiable endpoint
+ID097_row2670,97,Total soil burden,Other identifiable endpoint
+ID097_row2671,97,Total soil burden,Other identifiable endpoint
+ID098_row2672,98,DTPA,Residual or extractable concentration
+ID098_row2673,98,DTPA,Residual or extractable concentration
+ID098_row2674,98,DTPA,Residual or extractable concentration
+ID098_row2675,98,DTPA,Residual or extractable concentration
+ID098_row2676,98,DTPA,Unknown
+ID098_row2677,98,NaHCO3,Residual or extractable concentration
+ID098_row2678,98,NaHCO3,Residual or extractable concentration
+ID098_row2679,98,NaHCO3,Residual or extractable concentration
+ID098_row2680,98,NaHCO3,Residual or extractable concentration
+ID098_row2681,98,NaHCO3,Unknown
+ID098_row2682,98,Aqueous outcome,Unknown
+ID098_row2683,98,Aqueous outcome,Unknown
+ID098_row2684,98,Aqueous outcome,Unknown
+ID098_row2685,98,Aqueous outcome,Unknown
+ID098_row2686,98,Aqueous outcome,Unknown
+ID098_row2687,98,Aqueous outcome,Unknown
+ID098_row2688,98,Aqueous outcome,Unknown
+ID098_row2689,98,Aqueous outcome,Unknown
+ID098_row2690,98,Aqueous outcome,Unknown
+ID098_row2691,98,Aqueous outcome,Unknown
+ID098_row2692,98,Aqueous outcome,Unknown
+ID098_row2693,98,Aqueous outcome,Unknown
+ID098_row2694,98,Aqueous outcome,Unknown
+ID098_row2695,98,Aqueous outcome,Unknown
+ID098_row2696,98,Aqueous outcome,Unknown
+ID098_row2697,98,Aqueous outcome,Unknown
+ID098_row2698,98,Aqueous outcome,Unknown
+ID098_row2699,98,Aqueous outcome,Unknown
+ID098_row2700,98,Aqueous outcome,Unknown
+ID098_row2701,98,Aqueous outcome,Unknown
+ID098_row2702,98,Aqueous outcome,Unknown
+ID098_row2703,98,Aqueous outcome,Unknown
+ID098_row2704,98,Aqueous outcome,Unknown
+ID098_row2705,98,Aqueous outcome,Unknown
+ID098_row2706,98,Aqueous outcome,Unknown
+ID098_row2707,98,Aqueous outcome,Unknown
+ID098_row2708,98,Aqueous outcome,Unknown
+ID098_row2709,98,Aqueous outcome,Unknown
+ID098_row2710,98,Aqueous outcome,Unknown
+ID098_row2711,98,Aqueous outcome,Unknown
+ID098_row2712,98,Aqueous outcome,Unknown
+ID098_row2713,98,Aqueous outcome,Unknown
+ID098_row2714,98,Aqueous outcome,Unknown
+ID098_row2715,98,Aqueous outcome,Unknown
+ID098_row2716,98,Aqueous outcome,Unknown
+ID098_row2717,98,Aqueous outcome,Unknown
+ID098_row2718,98,Aqueous outcome,Unknown
+ID099_row2719,99,Other documented,Other identifiable endpoint
+ID099_row2720,99,Other documented,Other identifiable endpoint
+ID099_row2721,99,Other documented,Other identifiable endpoint
+ID099_row2722,99,Aqueous outcome,Unknown
+ID099_row2723,99,Aqueous outcome,Unknown
+ID099_row2724,99,Aqueous outcome,Unknown
+ID099_row2725,99,Other documented,Other identifiable endpoint
+ID099_row2726,99,Other documented,Other identifiable endpoint
+ID099_row2727,99,Other documented,Other identifiable endpoint
+ID099_row2728,99,Aqueous outcome,Unknown
+ID099_row2729,99,Unknown,Unknown
+ID099_row2730,99,Aqueous outcome,Unknown
+ID099_row2731,99,Unknown,Unknown
+ID099_row2732,99,Other documented,Other identifiable endpoint
+ID099_row2733,99,Other documented,Other identifiable endpoint
+ID099_row2734,99,Unknown,Unknown
+ID099_row2735,99,Aqueous outcome,Unknown
+ID099_row2736,99,Unknown,Unknown
+ID099_row2737,99,Other documented,Other identifiable endpoint
+ID099_row2738,99,Other documented,Other identifiable endpoint
+ID099_row2739,99,Other documented,Other identifiable endpoint
+ID099_row2740,99,Aqueous outcome,Unknown
+ID099_row2741,99,Aqueous outcome,Unknown
+ID099_row2742,99,Aqueous outcome,Unknown
+ID099_row2743,99,Other documented,Other identifiable endpoint
+ID099_row2744,99,Other documented,Other identifiable endpoint
+ID099_row2745,99,Other documented,Other identifiable endpoint
+ID099_row2746,99,Unknown,Unknown
+ID099_row2747,99,Aqueous outcome,Unknown
+ID099_row2748,99,Aqueous outcome,Unknown
+ID099_row2749,99,Other documented,Other identifiable endpoint
+ID099_row2750,99,Other documented,Other identifiable endpoint
+ID099_row2751,99,Other documented,Other identifiable endpoint
+ID099_row2752,99,Aqueous outcome,Unknown
+ID099_row2753,99,Unknown,Unknown
+ID099_row2754,99,Aqueous outcome,Unknown
+ID099_row2755,99,Unknown,Unknown
+ID099_row2756,99,Unknown,Unknown
+ID099_row2757,99,Unknown,Unknown
+ID099_row2758,99,Unknown,Unknown
+ID099_row2759,99,Unknown,Unknown
+ID099_row2760,99,Total soil burden,Other identifiable endpoint
+ID100_row2761,100,Other named concentration,Unknown
+ID100_row2762,100,Other named concentration,Unknown
+ID100_row2763,100,Other named concentration,Unknown
+ID100_row2764,100,Other named concentration,Unknown
+ID100_row2765,100,Other named concentration,Unknown
+ID100_row2766,100,Unknown,Unknown
+ID100_row2767,100,Unknown,Unknown
+ID100_row2768,100,Unknown,Unknown
+ID100_row2769,100,Unknown,Unknown
+ID100_row2770,100,Other named concentration,Unknown
+ID100_row2771,100,Other named concentration,Unknown
+ID100_row2772,100,Other named concentration,Unknown
+ID100_row2773,100,Unknown,Unknown
+ID100_row2774,100,Other named concentration,Unknown
+ID100_row2775,100,Other named concentration,Unknown
+ID100_row2776,100,Other documented,Other identifiable endpoint
+ID100_row2777,100,Other documented,Other identifiable endpoint
+ID100_row2778,100,Other documented,Other identifiable endpoint
+ID100_row2779,100,Other documented,Other identifiable endpoint
+ID100_row2780,100,Other documented,Other identifiable endpoint
+ID100_row2781,100,Other documented,Other identifiable endpoint
+ID100_row2782,100,Unknown,Unknown
+ID100_row2783,100,Unknown,Unknown
+ID100_row2784,100,Unknown,Unknown
+ID100_row2785,100,Unknown,Unknown
+ID100_row2786,100,Unknown,Unknown
+ID100_row2787,100,Unknown,Unknown
+ID100_row2788,100,Unknown,Unknown
+ID100_row2789,100,Unknown,Unknown
+ID100_row2790,100,Other documented,Other identifiable endpoint
+ID100_row2791,100,Other documented,Other identifiable endpoint
+ID100_row2792,100,Other documented,Other identifiable endpoint
+ID100_row2793,100,Other documented,Other identifiable endpoint
+ID100_row2794,100,Other documented,Other identifiable endpoint
+ID100_row2795,100,Other documented,Other identifiable endpoint
+ID100_row2796,100,Unknown,Unknown
+ID100_row2797,100,Unknown,Unknown
+ID100_row2798,100,Unknown,Unknown
+ID100_row2799,100,Unknown,Unknown
+ID100_row2800,100,Unknown,Unknown
+ID100_row2801,100,Unknown,Unknown
+ID100_row2802,100,Unknown,Unknown
+ID100_row2803,100,Unknown,Unknown
+ID100_row2804,100,Unknown,Unknown
+ID100_row2805,100,Unknown,Unknown
+ID100_row2806,100,TCLP,Residual or extractable concentration
+ID100_row2807,100,TCLP,Residual or extractable concentration
+ID100_row2808,100,TCLP,Residual or extractable concentration
+ID100_row2809,100,TCLP,Residual or extractable concentration
+ID100_row2810,100,TCLP,Residual or extractable concentration
+ID100_row2811,100,TCLP,Residual or extractable concentration
+ID100_row2812,100,TCLP,Residual or extractable concentration
+ID100_row2813,100,TCLP,Residual or extractable concentration
+ID100_row2814,100,TCLP,Residual or extractable concentration
+ID100_row2815,100,TCLP,Residual or extractable concentration
+ID100_row2816,100,TCLP,Residual or extractable concentration
+ID100_row2817,100,TCLP,Residual or extractable concentration
+ID100_row2818,100,TCLP,Residual or extractable concentration
+ID100_row2819,100,TCLP,Residual or extractable concentration
+ID100_row2820,100,TCLP,Residual or extractable concentration
+ID100_row2821,100,TCLP,Residual or extractable concentration
+ID100_row2822,100,TCLP,Residual or extractable concentration
+ID100_row2823,100,TCLP,Residual or extractable concentration
+ID100_row2824,100,TCLP,Residual or extractable concentration
+ID100_row2825,100,TCLP,Residual or extractable concentration
+ID100_row2826,100,TCLP,Residual or extractable concentration
+ID102_row2827,102,Other documented,Other identifiable endpoint
+ID102_row2828,102,Other documented,Other identifiable endpoint
+ID102_row2829,102,Other documented,Other identifiable endpoint
+ID102_row2830,102,Other documented,Other identifiable endpoint
+ID102_row2831,102,Other documented,Other identifiable endpoint
+ID102_row2832,102,Other documented,Other identifiable endpoint
+ID102_row2833,102,Other documented,Other identifiable endpoint
+ID102_row2834,102,Other documented,Other identifiable endpoint
+ID102_row2835,102,Other documented,Other identifiable endpoint
+ID102_row2836,102,Other documented,Other identifiable endpoint
+ID102_row2837,102,Other documented,Other identifiable endpoint
+ID102_row2838,102,Other documented,Other identifiable endpoint
+ID102_row2839,102,Other documented,Other identifiable endpoint
+ID102_row2840,102,Other documented,Other identifiable endpoint
+ID102_row2841,102,Other documented,Other identifiable endpoint
+ID102_row2842,102,Other documented,Other identifiable endpoint
+ID102_row2843,102,Other documented,Other identifiable endpoint
+ID102_row2844,102,Other documented,Other identifiable endpoint
+ID102_row2845,102,Other documented,Other identifiable endpoint
+ID102_row2846,102,Other documented,Other identifiable endpoint
+ID102_row2847,102,Other documented,Other identifiable endpoint
+ID102_row2848,102,Other documented,Other identifiable endpoint
+ID102_row2849,102,Other documented,Other identifiable endpoint
+ID102_row2850,102,Other documented,Other identifiable endpoint
+ID102_row2851,102,Other documented,Other identifiable endpoint
+ID102_row2852,102,Other named concentration,Unknown
+ID102_row2853,102,Other named concentration,Unknown
+ID102_row2854,102,Other named concentration,Unknown
+ID102_row2855,102,Other named concentration,Unknown
+ID102_row2856,102,Other named concentration,Unknown
+ID102_row2857,102,Other named concentration,Unknown
+ID102_row2858,102,Other named concentration,Unknown
+ID102_row2859,102,Other named concentration,Unknown
+ID102_row2860,102,Other named concentration,Unknown
+ID102_row2861,102,Other named concentration,Unknown
+ID102_row2862,102,Other named concentration,Unknown
+ID102_row2863,102,Other named concentration,Unknown
+ID102_row2864,102,Other named concentration,Unknown
+ID102_row2865,102,Other named concentration,Unknown
+ID102_row2866,102,Other named concentration,Unknown
+ID102_row2867,102,Other named concentration,Unknown
+ID102_row2868,102,Other named concentration,Unknown
+ID102_row2869,102,Other named concentration,Unknown
+ID102_row2870,102,Other named concentration,Unknown
+ID102_row2871,102,Other named concentration,Unknown
+ID102_row2872,102,Other documented,Other identifiable endpoint
+ID102_row2873,102,Other documented,Other identifiable endpoint
+ID102_row2874,102,Other documented,Other identifiable endpoint
+ID102_row2875,102,Other named concentration,Residual or extractable concentration
+ID103_row2876,103,Aqueous outcome,Unknown
+ID103_row2877,103,Aqueous outcome,Unknown
+ID103_row2878,103,Aqueous outcome,Unknown
+ID103_row2879,103,Aqueous outcome,Unknown
+ID103_row2880,103,Aqueous outcome,Unknown
+ID103_row2881,103,Aqueous outcome,Unknown
+ID103_row2882,103,Aqueous outcome,Unknown
+ID103_row2883,103,Aqueous outcome,Unknown
+ID103_row2884,103,Aqueous outcome,Unknown
+ID103_row2885,103,Aqueous outcome,Unknown
+ID103_row2886,103,Aqueous outcome,Unknown
+ID103_row2887,103,Aqueous outcome,Unknown
+ID103_row2888,103,Aqueous outcome,Unknown
+ID103_row2889,103,Aqueous outcome,Unknown
+ID103_row2890,103,Aqueous outcome,Unknown
+ID103_row2891,103,Aqueous outcome,Unknown
+ID103_row2892,103,Aqueous outcome,Unknown
+ID103_row2893,103,Aqueous outcome,Unknown
+ID103_row2894,103,Aqueous outcome,Unknown
+ID103_row2895,103,Aqueous outcome,Unknown
+ID103_row2896,103,Aqueous outcome,Unknown
+ID103_row2897,103,Aqueous outcome,Unknown
+ID103_row2898,103,Aqueous outcome,Unknown
+ID103_row2899,103,Aqueous outcome,Unknown
+ID103_row2900,103,Aqueous outcome,Unknown
+ID103_row2901,103,Aqueous outcome,Unknown
+ID103_row2902,103,Aqueous outcome,Unknown
+ID104_row2903,104,Other documented,Other identifiable endpoint
+ID104_row2904,104,Other documented,Other identifiable endpoint
+ID104_row2905,104,Other documented,Other identifiable endpoint
+ID104_row2906,104,Other documented,Other identifiable endpoint
+ID104_row2907,104,Other documented,Other identifiable endpoint
+ID104_row2908,104,Other documented,Other identifiable endpoint
+ID104_row2909,104,Other documented,Other identifiable endpoint
+ID104_row2910,104,Other documented,Other identifiable endpoint
+ID104_row2911,104,Other documented,Other identifiable endpoint
+ID104_row2912,104,Other documented,Other identifiable endpoint
+ID104_row2913,104,Other documented,Other identifiable endpoint
+ID104_row2914,104,Other documented,Other identifiable endpoint
+ID104_row2915,104,Other documented,Other identifiable endpoint
+ID104_row2916,104,Other documented,Other identifiable endpoint
+ID104_row2917,104,Other documented,Other identifiable endpoint
+ID104_row2918,104,Other documented,Other identifiable endpoint
+ID104_row2919,104,Other documented,Other identifiable endpoint
+ID104_row2920,104,Other documented,Other identifiable endpoint
+ID104_row2921,104,Other documented,Other identifiable endpoint
+ID104_row2922,104,Other documented,Other identifiable endpoint
+ID104_row2923,104,Other documented,Other identifiable endpoint
+ID104_row2924,104,Other documented,Other identifiable endpoint
+ID104_row2925,104,Other documented,Other identifiable endpoint
+ID104_row2926,104,Other documented,Other identifiable endpoint
+ID104_row2927,104,Other documented,Other identifiable endpoint
+ID104_row2928,104,Other documented,Other identifiable endpoint
+ID104_row2929,104,Other documented,Other identifiable endpoint
+ID104_row2930,104,Other documented,Other identifiable endpoint
+ID104_row2931,104,Other documented,Other identifiable endpoint
+ID104_row2932,104,Other documented,Other identifiable endpoint
+ID104_row2933,104,Other documented,Other identifiable endpoint
+ID104_row2934,104,Other documented,Other identifiable endpoint
+ID104_row2935,104,Other documented,Other identifiable endpoint
+ID104_row2936,104,Other documented,Other identifiable endpoint
+ID104_row2937,104,Other documented,Other identifiable endpoint
+ID104_row2938,104,Other documented,Other identifiable endpoint
+ID104_row2939,104,Other documented,Other identifiable endpoint
+ID104_row2940,104,Other documented,Other identifiable endpoint
+ID104_row2941,104,Other documented,Other identifiable endpoint
+ID104_row2942,104,Other documented,Other identifiable endpoint
+ID104_row2943,104,Other documented,Other identifiable endpoint
+ID104_row2944,104,Other documented,Other identifiable endpoint
+ID104_row2945,104,Other documented,Other identifiable endpoint
+ID104_row2946,104,Other documented,Other identifiable endpoint
+ID104_row2947,104,Other documented,Other identifiable endpoint
+ID104_row2948,104,Other documented,Other identifiable endpoint
+ID104_row2949,104,Other documented,Other identifiable endpoint
+ID104_row2950,104,Other documented,Other identifiable endpoint
+ID104_row2951,104,Other documented,Other identifiable endpoint
+ID104_row2952,104,Other documented,Other identifiable endpoint
+ID104_row2953,104,Other documented,Other identifiable endpoint
+ID104_row2954,104,Other documented,Other identifiable endpoint
+ID104_row2955,104,Other documented,Other identifiable endpoint
+ID104_row2956,104,Other documented,Other identifiable endpoint
+ID104_row2957,104,Other documented,Other identifiable endpoint
+ID104_row2958,104,Other documented,Other identifiable endpoint
+ID104_row2959,104,Other documented,Other identifiable endpoint
+ID104_row2960,104,Other documented,Other identifiable endpoint
+ID104_row2961,104,Other documented,Other identifiable endpoint
+ID104_row2962,104,Other documented,Other identifiable endpoint
+ID104_row2963,104,Other documented,Other identifiable endpoint
+ID104_row2964,104,Other documented,Other identifiable endpoint
+ID104_row2965,104,Other documented,Other identifiable endpoint
+ID104_row2966,104,Other documented,Other identifiable endpoint
+ID104_row2967,104,Other documented,Other identifiable endpoint
+ID104_row2968,104,Other documented,Other identifiable endpoint
+ID104_row2969,104,Other documented,Other identifiable endpoint
+ID104_row2970,104,Other documented,Other identifiable endpoint
+ID104_row2971,104,Other documented,Other identifiable endpoint
+ID104_row2972,104,Other documented,Other identifiable endpoint
+ID104_row2973,104,Other documented,Other identifiable endpoint
+ID104_row2974,104,Other documented,Other identifiable endpoint
+ID104_row2975,104,Other documented,Other identifiable endpoint
+ID104_row2976,104,Other documented,Other identifiable endpoint
+ID104_row2977,104,Other documented,Other identifiable endpoint
+ID104_row2978,104,Other documented,Other identifiable endpoint
+ID104_row2979,104,Other documented,Other identifiable endpoint
+ID104_row2980,104,Other documented,Other identifiable endpoint
+ID104_row2981,104,Other documented,Other identifiable endpoint
+ID104_row2982,104,Other documented,Other identifiable endpoint
+ID104_row2983,104,Other documented,Other identifiable endpoint
+ID104_row2984,104,Other documented,Other identifiable endpoint
+ID104_row2985,104,Other documented,Other identifiable endpoint
+ID104_row2986,104,Other documented,Other identifiable endpoint
+ID104_row2987,104,Other documented,Other identifiable endpoint
+ID104_row2988,104,Other documented,Other identifiable endpoint
+ID104_row2989,104,Unknown,Unknown
+ID104_row2990,104,Unknown,Unknown
+ID104_row2991,104,Other documented,Other identifiable endpoint
+ID104_row2992,104,Other documented,Other identifiable endpoint
+ID104_row2993,104,Other documented,Other identifiable endpoint
+ID104_row2994,104,Other documented,Other identifiable endpoint
+ID104_row2995,104,Other documented,Other identifiable endpoint
+ID104_row2996,104,Other documented,Other identifiable endpoint
+ID104_row2997,104,Other documented,Other identifiable endpoint
+ID104_row2998,104,Other documented,Other identifiable endpoint
+ID104_row2999,104,Other documented,Other identifiable endpoint
+ID104_row3000,104,Other documented,Other identifiable endpoint
+ID104_row3001,104,Other documented,Other identifiable endpoint
+ID104_row3002,104,Other documented,Other identifiable endpoint
+ID104_row3003,104,Other documented,Other identifiable endpoint
+ID104_row3004,104,Other documented,Other identifiable endpoint
+ID104_row3005,104,Other documented,Other identifiable endpoint
+ID104_row3006,104,Other documented,Other identifiable endpoint
+ID104_row3007,104,Other documented,Other identifiable endpoint
+ID104_row3008,104,Other documented,Other identifiable endpoint
+ID104_row3009,104,Other documented,Other identifiable endpoint
+ID104_row3010,104,Other documented,Other identifiable endpoint
+ID104_row3011,104,Other documented,Other identifiable endpoint
+ID104_row3012,104,Other documented,Other identifiable endpoint
+ID104_row3013,104,Other documented,Other identifiable endpoint
+ID104_row3014,104,Other documented,Other identifiable endpoint
+ID104_row3015,104,Other documented,Other identifiable endpoint
+ID104_row3016,104,Other documented,Other identifiable endpoint
+ID104_row3017,104,Other documented,Other identifiable endpoint
+ID104_row3018,104,Other documented,Other identifiable endpoint
+ID104_row3019,104,Other documented,Other identifiable endpoint
+ID104_row3020,104,Other documented,Other identifiable endpoint
+ID104_row3021,104,Other documented,Other identifiable endpoint
+ID104_row3022,104,Other documented,Other identifiable endpoint
+ID104_row3023,104,Other documented,Other identifiable endpoint
+ID104_row3024,104,Other documented,Other identifiable endpoint
+ID104_row3025,104,Other documented,Other identifiable endpoint
+ID104_row3026,104,Other documented,Other identifiable endpoint
+ID104_row3027,104,Other documented,Other identifiable endpoint
+ID104_row3028,104,Other documented,Other identifiable endpoint
+ID104_row3029,104,Other documented,Other identifiable endpoint
+ID104_row3030,104,Other documented,Other identifiable endpoint
+ID105_row3031,105,Other documented,Other identifiable endpoint
+ID105_row3032,105,Other documented,Other identifiable endpoint
+ID105_row3033,105,Other documented,Other identifiable endpoint
+ID105_row3034,105,Other documented,Other identifiable endpoint
+ID105_row3035,105,Other documented,Other identifiable endpoint
+ID105_row3036,105,Other documented,Other identifiable endpoint
+ID105_row3037,105,Other documented,Other identifiable endpoint
+ID105_row3038,105,Other documented,Other identifiable endpoint
+ID105_row3039,105,Other documented,Other identifiable endpoint
+ID105_row3040,105,Other documented,Other identifiable endpoint
+ID105_row3041,105,Other documented,Other identifiable endpoint
+ID105_row3042,105,Other documented,Other identifiable endpoint
+ID105_row3043,105,Total soil burden,Other identifiable endpoint
+ID105_row3044,105,Total soil burden,Other identifiable endpoint
+ID105_row3045,105,Total soil burden,Other identifiable endpoint
+ID105_row3046,105,Total soil burden,Other identifiable endpoint
+ID105_row3047,105,Other named concentration,Unknown
+ID105_row3048,105,Other named concentration,Unknown
+ID105_row3049,105,Other named concentration,Unknown
+ID105_row3050,105,Other named concentration,Unknown
+ID106_row3051,106,Other named concentration,Unknown
+ID106_row3052,106,Other named concentration,Unknown
+ID106_row3053,106,Other named concentration,Unknown
+ID106_row3054,106,Other named concentration,Unknown
+ID106_row3055,106,Other documented,Other identifiable endpoint
+ID106_row3056,106,Other documented,Other identifiable endpoint
+ID106_row3057,106,Other documented,Other identifiable endpoint
+ID106_row3058,106,Other documented,Other identifiable endpoint
+ID106_row3059,106,Other documented,Other identifiable endpoint
+ID106_row3060,106,Other documented,Other identifiable endpoint
+ID106_row3061,106,Other documented,Other identifiable endpoint
+ID106_row3062,106,Other documented,Other identifiable endpoint
+ID106_row3063,106,Other documented,Other identifiable endpoint
+ID106_row3064,106,Other documented,Other identifiable endpoint
+ID106_row3065,106,Other documented,Other identifiable endpoint
+ID106_row3066,106,Other documented,Other identifiable endpoint
+ID106_row3067,106,Other documented,Other identifiable endpoint
+ID106_row3068,106,Other documented,Other identifiable endpoint
+ID106_row3069,106,Other documented,Other identifiable endpoint
+ID106_row3070,106,Other documented,Other identifiable endpoint
+ID106_row3071,106,Other documented,Other identifiable endpoint
+ID106_row3072,106,Other documented,Other identifiable endpoint
+ID106_row3073,106,Other documented,Other identifiable endpoint
+ID106_row3074,106,TCLP,Residual or extractable concentration
+ID106_row3075,106,TCLP,Residual or extractable concentration
+ID106_row3076,106,TCLP,Residual or extractable concentration
+ID106_row3077,106,TCLP,Residual or extractable concentration
+ID106_row3078,106,TCLP,Residual or extractable concentration
+ID106_row3079,106,TCLP,Residual or extractable concentration
+ID106_row3080,106,TCLP,Residual or extractable concentration
+ID106_row3081,106,TCLP,Residual or extractable concentration
+ID106_row3082,106,TCLP,Residual or extractable concentration
+ID106_row3083,106,TCLP,Residual or extractable concentration
+ID106_row3084,106,TCLP,Residual or extractable concentration
+ID106_row3085,106,TCLP,Residual or extractable concentration
+ID106_row3086,106,TCLP,Residual or extractable concentration
+ID107_row3087,107,DTPA,Unknown
+ID107_row3088,107,DTPA,Unknown
+ID107_row3089,107,DTPA,Unknown
+ID107_row3090,107,DTPA,Unknown
+ID107_row3091,107,DTPA,Unknown
+ID107_row3092,107,DTPA,Unknown
+ID107_row3093,107,DTPA,Unknown
+ID107_row3094,107,DTPA,Unknown
+ID107_row3095,107,DTPA,Unknown
+ID107_row3096,107,DTPA,Unknown
+ID107_row3097,107,DTPA,Unknown
+ID107_row3098,107,DTPA,Unknown
+ID107_row3099,107,NaHCO3,Unknown
+ID107_row3100,107,NaHCO3,Unknown
+ID107_row3101,107,NaHCO3,Unknown
+ID107_row3102,107,NaHCO3,Unknown
+ID107_row3103,107,NaHCO3,Unknown
+ID107_row3104,107,NaHCO3,Unknown
+ID108_row3105,108,Other named concentration,Residual or extractable concentration
+ID108_row3106,108,Other named concentration,Residual or extractable concentration
+ID108_row3107,108,Other named concentration,Residual or extractable concentration
+ID108_row3108,108,Other named concentration,Residual or extractable concentration
+ID108_row3109,108,Other named concentration,Residual or extractable concentration
+ID108_row3110,108,Other named concentration,Residual or extractable concentration
+ID108_row3111,108,Other named concentration,Residual or extractable concentration
+ID108_row3112,108,Other named concentration,Residual or extractable concentration
+ID108_row3113,108,Other named concentration,Residual or extractable concentration
+ID108_row3114,108,Other named concentration,Residual or extractable concentration
+ID108_row3115,108,Other named concentration,Residual or extractable concentration
+ID108_row3116,108,Other named concentration,Residual or extractable concentration
+ID108_row3117,108,Other named concentration,Residual or extractable concentration
+ID108_row3118,108,Other named concentration,Residual or extractable concentration
+ID108_row3119,108,Other named concentration,Residual or extractable concentration
+ID108_row3120,108,Other named concentration,Residual or extractable concentration
+ID108_row3121,108,Other named concentration,Residual or extractable concentration
+ID108_row3122,108,Other named concentration,Residual or extractable concentration
+ID108_row3123,108,Other named concentration,Residual or extractable concentration
+ID108_row3124,108,Other named concentration,Residual or extractable concentration
+ID108_row3125,108,Other named concentration,Residual or extractable concentration
+ID108_row3126,108,Other named concentration,Residual or extractable concentration
+ID108_row3127,108,Other named concentration,Residual or extractable concentration
+ID108_row3128,108,Other named concentration,Residual or extractable concentration
+ID108_row3129,108,Other named concentration,Residual or extractable concentration
+ID108_row3130,108,Other named concentration,Residual or extractable concentration
+ID108_row3131,108,Other named concentration,Residual or extractable concentration
+ID108_row3132,108,Other named concentration,Residual or extractable concentration
+ID108_row3133,108,Other named concentration,Residual or extractable concentration
+ID108_row3134,108,Other named concentration,Residual or extractable concentration
+ID108_row3135,108,Other named concentration,Residual or extractable concentration
+ID108_row3136,108,Other named concentration,Residual or extractable concentration
+ID108_row3137,108,Other named concentration,Residual or extractable concentration
+ID108_row3138,108,Other named concentration,Residual or extractable concentration
+ID108_row3139,108,Other named concentration,Residual or extractable concentration
+ID108_row3140,108,Other named concentration,Residual or extractable concentration
+ID108_row3141,108,Other named concentration,Residual or extractable concentration
+ID108_row3142,108,Other named concentration,Residual or extractable concentration
+ID108_row3143,108,Other named concentration,Residual or extractable concentration
+ID108_row3144,108,Other named concentration,Residual or extractable concentration
+ID108_row3145,108,Other named concentration,Residual or extractable concentration
+ID108_row3146,108,Other named concentration,Residual or extractable concentration
+ID108_row3147,108,Other named concentration,Residual or extractable concentration
+ID108_row3148,108,Other named concentration,Residual or extractable concentration
+ID108_row3149,108,Other named concentration,Residual or extractable concentration
+ID108_row3150,108,Other named concentration,Residual or extractable concentration
+ID108_row3151,108,Other named concentration,Residual or extractable concentration
+ID108_row3152,108,Other named concentration,Residual or extractable concentration
+ID108_row3153,108,Other named concentration,Residual or extractable concentration
+ID108_row3154,108,Other named concentration,Residual or extractable concentration
+ID108_row3155,108,Other named concentration,Residual or extractable concentration
+ID108_row3156,108,Other named concentration,Residual or extractable concentration
+ID108_row3157,108,Other named concentration,Residual or extractable concentration
+ID108_row3158,108,Other named concentration,Residual or extractable concentration
+ID108_row3159,108,Other named concentration,Residual or extractable concentration
+ID108_row3160,108,Other named concentration,Residual or extractable concentration
+ID108_row3161,108,Other named concentration,Residual or extractable concentration
+ID108_row3162,108,Other named concentration,Residual or extractable concentration
+ID108_row3163,108,Other named concentration,Residual or extractable concentration
+ID108_row3164,108,Other named concentration,Residual or extractable concentration
+ID108_row3165,108,Other named concentration,Residual or extractable concentration
+ID108_row3166,108,Other named concentration,Residual or extractable concentration
+ID108_row3167,108,Other named concentration,Residual or extractable concentration
+ID108_row3168,108,Other named concentration,Residual or extractable concentration
+ID108_row3169,108,Other named concentration,Residual or extractable concentration
+ID108_row3170,108,Other named concentration,Residual or extractable concentration
+ID108_row3171,108,Other named concentration,Residual or extractable concentration
+ID108_row3172,108,Other named concentration,Residual or extractable concentration
+ID108_row3173,108,Other named concentration,Residual or extractable concentration
+ID108_row3174,108,Other named concentration,Residual or extractable concentration
+ID108_row3175,108,Other named concentration,Residual or extractable concentration
+ID108_row3176,108,Other named concentration,Residual or extractable concentration
+ID109_row3177,109,CaCl2,Unknown
+ID109_row3178,109,CaCl2,Residual or extractable concentration
+ID109_row3179,109,CaCl2,Unknown
+ID109_row3180,109,CaCl2,Residual or extractable concentration
+ID109_row3181,109,Sequential fraction,Other identifiable endpoint
+ID109_row3182,109,Sequential fraction,Other identifiable endpoint
+ID109_row3183,109,Aqueous outcome,Unknown
